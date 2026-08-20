@@ -1,0 +1,10 @@
+component,feature,loading
+PC1,credit_utilisation,0.50734841773832
+PC1,debt_to_income,0.4916246527589711
+PC1,portfolio_volatility,0.48232299167034615
+PC2,monthly_spend_sgd,0.5643612228549287
+PC2,annual_income_sgd,0.5636456654696909
+PC2,average_balance_sgd,0.5609908745205
+PC3,digital_engagement,0.5794295644043292
+PC3,app_sessions_30d,0.5788412073556642
+PC3,international_share,0.5687611332244294

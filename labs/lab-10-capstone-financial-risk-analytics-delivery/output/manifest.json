@@ -1,0 +1,25 @@
+{
+  "source_rows": 1600,
+  "prompt_version": "v13-capstone",
+  "python": "3.13.2",
+  "files": {
+    "output/portfolio_scores.csv": "f7cf789abe5e5572e3750289fbe29c1327013075408e66c15171187847fd3000",
+    "output/metrics.json": "eed0fb90edaa696d6839e6ef7ce651c14d7539c95ee84bf0523f82243c9fc875",
+    "output/model_card_segmentation.pdf": "284ed0658462e00f68e6abcd8e6b2720ec51261bbb860fe2b8574387ce2364d4",
+    "output/quality_report.json": "71aa123423e42b0090a589c0a9aa9ef9df32c0bbf372d16e53487f53d6f63609",
+    "output/executive_summary.pdf": "612dea0632b5fcc84bc1a061f077937174256f4b02971193f4da1512f376ce1c",
+    "output/model_card_classification.pdf": "cd2d895d860c5832f19ddb85e37adeba09bdd0aa192d8bc45493c403e43c5a9f",
+    "output/model_card_regression.md": "44943a72f53b6f1dbe17c4c3abb3a88bef53f69e523f6000d5aa89d59764bc76",
+    "output/executive_summary.md": "a27d9e1a9bf621d5ef8ee9103ddf228bd4b9628eb77b8ee016c72b12bfd6f9c1",
+    "output/model_card_anomaly.md": "2869a1a95bc2d5354f0d1b9ae412788c1cba4cd222eb0a92705506c0d81939e0",
+    "output/model_card_anomaly.pdf": "1ba45a15bb733243e11ea1ef9d139cb41279f47ce30b9596669273fe039b1482",
+    "output/model_card_segmentation.md": "ef1726df70eda8b6f75b41f336d91fd11dcbde22ad5365c8869c6c14a7ec8833",
+    "output/model_card_classification.md": "d4cf00c3f701c953bc7f54e5da7f2e924f44d1336b66272bfa034991785e46fd",
+    "output/model_card_pca.pdf": "a1cd0f8760d025409ba7e04686379acedacacd60eec2a87e2e25e9c5d72294d9",
+    "output/model_card_regression.pdf": "aabf44f5d03a16a9e8b7f2eebec876697f7c80c2498c66f93d3284a3069affb7",
+    "output/model_card_pca.md": "3d7dc8fa559515fef4650f208c46683e79e2643aeb91f2d179fd8861bcc70de7",
+    "output/charts/default_probability.png": "bdaab2c214b8276d480f399da60ee534d15f236b98e4f0eb5dcca11155ce2182",
+    "models/loss_pipeline.joblib": "11c30ff740e8b3e29fbf68a78c6575b81864a29f24e7b141103d2e143d99dbe8",
+    "models/default_pipeline.joblib": "223881d3fdd0cb3d348d6cca0470e7964128774526191db1f54542ed6971c290"
+  }
+}

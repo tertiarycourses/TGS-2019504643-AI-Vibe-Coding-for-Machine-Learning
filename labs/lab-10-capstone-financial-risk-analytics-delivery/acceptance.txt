@@ -1,0 +1,1 @@
+All pytest checks pass; manifest verification passes; outputs reconcile to source row counts; no leakage or identifiers appear in charts; every model has a card; the executive summary cites metrics and limitations; and the run is reproducible from a clean environment.

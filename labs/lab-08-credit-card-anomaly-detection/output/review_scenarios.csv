@@ -1,0 +1,4 @@
+review_share,cases,confirmed_fraud_recall,precision_for_retrospective_review
+0.01,24,0.53125,0.7083333333333334
+0.03,72,1.0,0.4444444444444444
+0.05,120,1.0,0.26666666666666666

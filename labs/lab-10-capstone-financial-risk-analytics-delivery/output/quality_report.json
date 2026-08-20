@@ -1,0 +1,21 @@
+{
+  "rows": 1600,
+  "duplicate_ids": 0,
+  "missing_by_column": {
+    "customer_id": 0,
+    "age": 0,
+    "income_sgd": 35,
+    "credit_utilisation": 0,
+    "debt_to_income": 0,
+    "late_payments_12m": 0,
+    "employment_years": 0,
+    "product_type": 0,
+    "region": 0,
+    "default_90d": 0,
+    "expected_loss_sgd": 0,
+    "monthly_spend_sgd": 35,
+    "digital_engagement": 0,
+    "transactions_30d": 0,
+    "anomaly_seed": 0
+  }
+}

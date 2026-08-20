@@ -1,0 +1,14 @@
+.DS_Store
+.env
+courseware/.env
+.claude/
+assessment/
+course_application/
+courseware/reference/
+courseware/build/
+courseware/assets/
+scratch/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc

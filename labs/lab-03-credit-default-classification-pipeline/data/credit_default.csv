@@ -1,0 +1,1601 @@
+customer_id,age,annual_income_sgd,credit_utilisation,debt_to_income,late_payments_12m,employment_years,product_type,region,post_outcome_collection_status,default_90d
+C00000,61,100250.26,0.3556,0.3466,1,27,Personal Loan,East,Not applicable,0
+C00001,36,67981.4,0.6006,0.4774,1,10,Personal Loan,North,Recovered,1
+C00002,37,29621.86,0.5222,0.1794,0,17,Personal Loan,Central,Not applicable,0
+C00003,54,29565.43,0.4181,0.1647,0,32,Card,North,Not applicable,0
+C00004,25,121589.8,0.8045,0.2659,3,0,Card,North,Open,1
+C00005,51,22298.89,0.2829,0.3732,4,20,Mortgage,North,Not applicable,0
+C00006,66,26696.9,0.0947,0.4011,2,33,Personal Loan,West,Not applicable,0
+C00007,68,55143.41,0.2778,0.3515,0,43,Card,Central,Not applicable,0
+C00008,40,47441.63,0.1465,0.3969,1,10,Card,Central,Not applicable,0
+C00009,28,55930.51,0.4081,0.0627,0,4,Card,West,Not applicable,0
+C00010,21,49524.62,0.7626,0.3686,2,0,Personal Loan,Central,Not applicable,0
+C00011,24,37994.82,0.2255,0.2078,0,0,Personal Loan,West,Not applicable,0
+C00012,24,29364.32,0.0867,0.3334,1,0,Card,East,Not applicable,0
+C00013,56,48623.04,0.6558,0.5679,0,31,Card,Central,Not applicable,0
+C00014,32,8973.82,0.1899,0.3293,1,5,Card,North,Not applicable,0
+C00015,34,111259.65,0.7347,0.3251,0,4,Card,North,Not applicable,0
+C00016,61,55254.81,0.4704,0.7715,0,41,Personal Loan,East,Not applicable,0
+C00017,66,24173.47,0.4865,0.1853,1,33,Card,Central,Not applicable,0
+C00018,40,60901.84,0.623,0.1286,1,16,Card,West,Not applicable,0
+C00019,22,43459.74,0.6133,0.4076,0,0,Card,Central,Not applicable,0
+C00020,44,76522.0,0.6223,0.3969,0,18,Card,Central,Not applicable,0
+C00021,24,41699.81,0.807,0.1761,0,0,Card,North,Not applicable,0
+C00022,39,77097.38,0.4655,0.515,3,7,Card,Central,Not applicable,0
+C00023,45,64875.18,0.1589,0.5263,0,18,Card,North,Not applicable,0
+C00024,58,,0.7152,0.6561,1,25,Card,North,Not applicable,0
+C00025,39,47875.77,0.6853,0.5759,1,15,Mortgage,East,Not applicable,0
+C00026,37,52998.78,0.495,0.6202,0,12,Card,East,Not applicable,0
+C00027,36,60936.08,0.2561,0.3905,0,2,Card,North,Not applicable,0
+C00028,50,62348.55,0.1225,0.2738,2,25,Card,West,Not applicable,0
+C00029,39,39634.0,0.5885,0.156,1,12,Mortgage,East,Not applicable,0
+C00030,59,96369.92,0.4694,0.1977,1,30,Card,West,Not applicable,0
+C00031,27,49260.92,0.2884,0.2731,2,0,Card,West,Not applicable,0
+C00032,53,22421.97,0.5108,0.0269,0,33,Card,West,Not applicable,0
+C00033,23,36343.14,0.4123,0.5803,1,2,Card,East,Not applicable,0
+C00034,54,55950.7,0.2997,0.3622,0,34,Personal Loan,Central,Not applicable,0
+C00035,56,58269.58,0.1768,0.3216,2,34,Mortgage,East,Not applicable,0
+C00036,50,76429.46,0.508,0.3125,3,28,Card,West,Not applicable,0
+C00037,57,54217.35,0.239,0.3769,1,25,Mortgage,West,Not applicable,0
+C00038,64,77362.41,0.4577,0.6481,1,42,Personal Loan,West,Not applicable,0
+C00039,28,42476.4,0.5573,0.0332,1,0,Personal Loan,East,Not applicable,0
+C00040,31,75188.02,0.282,0.1875,0,9,Card,Central,Not applicable,0
+C00041,38,41765.75,0.8153,0.4941,0,7,Mortgage,Central,Recovered,1
+C00042,49,105628.75,0.4272,0.3433,1,22,Card,East,Not applicable,0
+C00043,59,44145.68,0.749,0.0283,1,30,Card,North,Not applicable,0
+C00044,67,27659.27,0.3381,0.3494,0,42,Card,North,Not applicable,0
+C00045,57,49825.34,0.5323,0.4391,1,32,Personal Loan,West,Not applicable,0
+C00046,30,44087.23,0.4846,0.1217,1,9,Personal Loan,North,Recovered,1
+C00047,51,56152.22,0.2156,0.0212,1,19,Mortgage,North,Not applicable,0
+C00048,49,99649.02,0.727,0.4213,1,19,Card,East,Not applicable,0
+C00049,46,33346.2,0.3715,0.2937,0,23,Mortgage,North,Open,1
+C00050,29,98119.55,0.4207,0.6135,4,0,Personal Loan,East,Open,1
+C00051,35,39138.35,0.6558,0.3629,0,6,Card,Central,Open,1
+C00052,40,88811.76,0.3301,0.2854,0,7,Personal Loan,West,Not applicable,0
+C00053,64,35538.19,0.5703,0.1225,1,43,Card,North,Not applicable,0
+C00054,51,41551.94,0.2444,0.2197,2,31,Card,Central,Not applicable,0
+C00055,67,46181.66,0.4478,0.4075,1,44,Mortgage,West,Not applicable,0
+C00056,37,46355.87,0.2809,0.3557,1,7,Card,North,Not applicable,0
+C00057,61,47513.89,0.5531,0.2993,3,30,Mortgage,East,Recovered,1
+C00058,63,44599.73,0.6234,0.27,0,43,Mortgage,Central,Not applicable,0
+C00059,27,33403.73,0.5695,0.2143,1,0,Card,East,Not applicable,0
+C00060,47,30678.19,0.4235,0.2414,1,21,Card,West,Not applicable,0
+C00061,22,33510.3,0.3346,0.0757,1,0,Card,West,Not applicable,0
+C00062,36,25105.59,0.2842,0.5683,0,9,Mortgage,Central,Not applicable,0
+C00063,46,105725.92,0.3521,0.2544,2,13,Personal Loan,West,Not applicable,0
+C00064,54,30716.09,0.483,0.2144,1,21,Card,East,Not applicable,0
+C00065,46,79460.77,0.4038,0.1984,1,20,Card,East,Not applicable,0
+C00066,26,52253.28,0.1596,0.219,1,0,Card,West,Not applicable,0
+C00067,65,24649.95,0.2541,0.564,2,39,Personal Loan,Central,Not applicable,0
+C00068,43,42101.87,0.5033,0.1562,1,17,Personal Loan,East,Not applicable,0
+C00069,23,27580.86,0.4654,0.0961,0,0,Card,West,Not applicable,0
+C00070,49,40618.31,0.5354,0.6078,0,25,Card,North,Not applicable,0
+C00071,58,23744.88,0.5876,0.6303,2,25,Personal Loan,West,Recovered,1
+C00072,43,64422.4,0.6052,0.0235,1,20,Mortgage,Central,Not applicable,0
+C00073,51,35609.0,0.3532,0.144,0,31,Card,North,Not applicable,0
+C00074,55,100016.87,0.4571,0.4073,0,30,Card,Central,Not applicable,0
+C00075,51,114672.93,0.2197,0.3187,2,28,Mortgage,East,Not applicable,0
+C00076,39,37944.86,0.8279,0.5189,1,9,Card,East,Open,1
+C00077,59,90653.24,0.3037,0.3062,1,38,Card,Central,Not applicable,0
+C00078,36,60410.49,0.288,0.1931,0,12,Card,West,Not applicable,0
+C00079,36,40062.11,0.4745,0.5023,0,2,Personal Loan,North,Not applicable,0
+C00080,29,56909.88,0.7182,0.2305,1,0,Personal Loan,East,Not applicable,0
+C00081,66,26127.09,0.5813,0.2458,1,34,Mortgage,Central,Not applicable,0
+C00082,68,32698.24,0.2592,0.4605,1,36,Mortgage,Central,Not applicable,0
+C00083,22,49940.93,0.195,0.3997,0,0,Personal Loan,Central,Not applicable,0
+C00084,28,24618.0,0.286,0.4287,0,0,Personal Loan,North,Not applicable,0
+C00085,57,52785.74,0.5241,0.3193,1,25,Card,North,Not applicable,0
+C00086,57,57385.62,0.4928,0.0715,0,34,Card,East,Not applicable,0
+C00087,64,50771.73,0.4593,0.218,1,31,Mortgage,West,Not applicable,0
+C00088,22,79521.48,0.4307,0.2678,1,0,Personal Loan,West,Not applicable,0
+C00089,46,,0.4222,0.1292,2,12,Card,West,Recovered,1
+C00090,46,32080.86,0.1259,0.3865,1,22,Mortgage,North,Not applicable,0
+C00091,56,27888.18,0.2813,0.1735,1,28,Card,West,Not applicable,0
+C00092,33,59975.62,0.4078,0.1482,1,7,Personal Loan,North,Not applicable,0
+C00093,29,28663.21,0.392,0.3489,1,0,Mortgage,Central,Not applicable,0
+C00094,32,90917.24,0.3531,0.0707,2,10,Personal Loan,West,Open,1
+C00095,51,36337.91,0.2742,0.5964,0,21,Card,East,Not applicable,0
+C00096,52,50680.14,0.093,0.6215,1,23,Card,North,Not applicable,0
+C00097,26,30483.84,0.5074,0.2188,2,4,Personal Loan,North,Not applicable,0
+C00098,70,50980.08,0.2687,0.438,0,46,Mortgage,East,Not applicable,0
+C00099,57,24750.05,0.2845,0.4958,3,23,Card,North,Not applicable,0
+C00100,25,78606.45,0.4439,0.1104,3,4,Personal Loan,North,Open,1
+C00101,52,84499.13,0.6597,0.3524,1,20,Mortgage,Central,Not applicable,0
+C00102,33,37051.12,0.7152,0.2265,1,1,Card,North,Not applicable,0
+C00103,42,27859.37,0.3609,0.1775,3,21,Personal Loan,Central,Not applicable,0
+C00104,37,26142.05,0.6314,0.2636,2,17,Card,North,Not applicable,0
+C00105,63,46120.28,0.2951,0.3472,1,37,Card,North,Not applicable,0
+C00106,21,24453.63,0.6002,0.5593,4,0,Card,East,Not applicable,0
+C00107,58,59539.3,0.4386,0.1823,3,27,Card,North,Not applicable,0
+C00108,67,65231.52,0.3369,0.1469,0,34,Personal Loan,East,Not applicable,0
+C00109,56,51620.2,0.3313,0.0726,0,32,Card,East,Not applicable,0
+C00110,55,43188.28,0.3572,0.3778,2,31,Personal Loan,West,Not applicable,0
+C00111,48,86070.78,0.2483,0.1177,1,23,Personal Loan,Central,Not applicable,0
+C00112,45,73435.21,0.5477,0.3002,0,15,Personal Loan,West,Not applicable,0
+C00113,28,36584.34,0.4708,0.1121,1,0,Personal Loan,North,Not applicable,0
+C00114,38,48871.52,0.1267,0.0858,2,7,Card,East,Not applicable,0
+C00115,54,51121.93,0.548,0.6226,0,30,Card,North,Not applicable,0
+C00116,61,47068.45,0.5026,0.141,2,28,Card,Central,Not applicable,0
+C00117,45,28973.63,0.3527,0.5913,1,22,Card,Central,Not applicable,0
+C00118,24,40138.98,0.4647,0.3069,1,0,Personal Loan,Central,Not applicable,0
+C00119,43,67031.14,0.134,0.3887,5,16,Mortgage,North,Recovered,1
+C00120,31,67849.78,0.5817,0.4448,2,5,Card,West,Not applicable,0
+C00121,32,47144.96,0.4533,0.2561,1,0,Card,Central,Not applicable,0
+C00122,35,61048.2,0.3303,0.2444,0,7,Card,West,Not applicable,0
+C00123,47,63705.81,0.503,0.1327,2,24,Card,East,Not applicable,0
+C00124,30,120694.61,0.8234,0.4864,3,5,Personal Loan,West,Not applicable,0
+C00125,24,66598.51,0.5629,0.3647,0,0,Personal Loan,West,Not applicable,0
+C00126,50,60995.09,0.9133,0.1758,0,25,Mortgage,North,Not applicable,0
+C00127,65,44274.28,0.2646,0.7099,0,34,Card,West,Not applicable,0
+C00128,34,45831.26,0.5805,0.3504,1,2,Card,East,Recovered,1
+C00129,37,21445.92,0.8241,0.1919,0,13,Personal Loan,Central,Not applicable,0
+C00130,58,41674.07,0.2228,0.4617,2,24,Personal Loan,West,Not applicable,0
+C00131,37,29282.66,0.3935,0.3244,2,7,Personal Loan,Central,Not applicable,0
+C00132,66,27213.59,0.4527,0.0955,3,44,Card,Central,Not applicable,0
+C00133,49,47738.13,0.621,0.1295,2,22,Personal Loan,North,Not applicable,0
+C00134,70,55381.31,0.1682,0.1263,0,44,Card,Central,Not applicable,0
+C00135,45,46808.53,0.819,0.1931,1,18,Card,Central,Open,1
+C00136,62,64978.08,0.4196,0.3041,3,37,Mortgage,North,Not applicable,0
+C00137,39,44977.63,0.7117,0.409,0,12,Personal Loan,East,Not applicable,0
+C00138,33,37501.61,0.3028,0.0409,0,12,Personal Loan,West,Not applicable,0
+C00139,39,91268.13,0.1414,0.4643,1,6,Mortgage,North,Not applicable,0
+C00140,33,105802.1,0.5182,0.0941,2,7,Mortgage,East,Not applicable,0
+C00141,41,63021.6,0.2966,0.5354,0,14,Mortgage,East,Recovered,1
+C00142,54,137600.06,0.2714,0.2358,1,23,Mortgage,North,Not applicable,0
+C00143,50,63903.45,0.5984,0.0238,0,16,Card,North,Not applicable,0
+C00144,24,39153.79,0.4915,0.2919,1,3,Mortgage,East,Not applicable,0
+C00145,47,64808.48,0.5977,0.2455,0,22,Card,North,Not applicable,0
+C00146,22,37354.28,0.4741,0.1331,2,0,Mortgage,West,Not applicable,0
+C00147,21,28420.16,0.6719,0.2128,4,0,Card,North,Open,1
+C00148,26,48526.39,0.6014,0.1112,0,0,Card,West,Not applicable,0
+C00149,46,63809.63,0.1807,0.247,1,23,Card,East,Not applicable,0
+C00150,41,26890.88,0.6064,0.4836,2,13,Card,West,Not applicable,0
+C00151,24,62747.91,0.1405,0.1861,0,0,Card,North,Not applicable,0
+C00152,34,35620.28,0.3995,0.1982,0,10,Card,Central,Not applicable,0
+C00153,33,116555.57,0.4787,0.2691,0,10,Card,North,Not applicable,0
+C00154,42,74202.38,0.293,0.1593,2,9,Card,West,Not applicable,0
+C00155,34,27066.62,0.5461,0.1317,2,9,Personal Loan,West,Not applicable,0
+C00156,56,26351.48,0.6919,0.4591,0,30,Card,West,Not applicable,0
+C00157,29,29846.26,0.5679,0.6372,0,0,Card,Central,Not applicable,0
+C00158,63,44704.77,0.1452,0.1108,1,40,Mortgage,West,Not applicable,0
+C00159,58,66611.27,0.2548,0.6519,1,31,Card,North,Not applicable,0
+C00160,70,108795.55,0.5151,0.0856,0,46,Personal Loan,North,Not applicable,0
+C00161,57,44293.89,0.6701,0.2027,1,37,Mortgage,North,Not applicable,0
+C00162,36,114466.0,0.4511,0.4417,3,16,Personal Loan,North,Not applicable,0
+C00163,49,70239.12,0.7139,0.5162,1,18,Card,West,Not applicable,0
+C00164,37,116774.78,0.2747,0.1445,1,5,Card,North,Not applicable,0
+C00165,39,55351.73,0.2338,0.3991,1,16,Card,East,Not applicable,0
+C00166,42,50112.28,0.4081,0.0155,1,16,Card,East,Not applicable,0
+C00167,34,42541.41,0.29,0.3703,2,1,Card,North,Not applicable,0
+C00168,64,49800.9,0.3633,0.3018,1,39,Mortgage,North,Not applicable,0
+C00169,55,36358.49,0.0771,0.0634,0,35,Card,East,Not applicable,0
+C00170,62,62134.53,0.206,0.2904,0,36,Card,Central,Not applicable,0
+C00171,65,25994.55,0.2993,0.1147,1,44,Personal Loan,Central,Recovered,1
+C00172,42,74190.0,0.534,0.1351,2,11,Card,East,Recovered,1
+C00173,30,93287.01,0.5872,0.2196,1,9,Card,West,Not applicable,0
+C00174,31,56726.2,0.5542,0.1707,2,9,Card,East,Not applicable,0
+C00175,63,48531.11,0.2911,0.3873,1,32,Card,North,Not applicable,0
+C00176,49,62342.22,0.2278,0.5634,0,23,Personal Loan,North,Not applicable,0
+C00177,45,55806.37,0.3522,0.464,0,25,Card,West,Not applicable,0
+C00178,32,92878.46,0.4271,0.0494,1,0,Card,Central,Not applicable,0
+C00179,66,48426.38,0.6127,0.1574,3,37,Card,North,Not applicable,0
+C00180,65,41351.65,0.6061,0.1365,0,43,Personal Loan,Central,Not applicable,0
+C00181,39,45535.51,0.0632,0.1992,0,19,Card,North,Not applicable,0
+C00182,39,47133.22,0.832,0.1444,0,8,Personal Loan,Central,Open,1
+C00183,66,59953.45,0.0227,0.4144,0,35,Card,Central,Not applicable,0
+C00184,69,113976.05,0.8278,0.1222,1,38,Mortgage,North,Not applicable,0
+C00185,54,51274.33,0.8642,0.3216,1,33,Card,East,Not applicable,0
+C00186,69,14656.36,0.6666,0.5142,2,42,Card,East,Not applicable,0
+C00187,30,35988.22,0.1313,0.4561,0,0,Card,North,Not applicable,0
+C00188,51,61437.6,0.3066,0.3815,4,29,Card,East,Not applicable,0
+C00189,21,37546.08,0.8324,0.6896,1,0,Mortgage,West,Open,1
+C00190,69,38004.72,0.4484,0.5719,2,40,Card,West,Not applicable,0
+C00191,33,72206.52,0.7138,0.353,0,3,Mortgage,West,Not applicable,0
+C00192,40,37665.41,0.2376,0.2832,0,19,Card,West,Open,1
+C00193,39,23183.43,0.2505,0.2387,0,6,Card,East,Not applicable,0
+C00194,25,,0.6058,0.2889,2,4,Card,Central,Not applicable,0
+C00195,46,41860.76,0.3621,0.4488,0,26,Card,West,Not applicable,0
+C00196,48,43574.73,0.4331,0.2891,0,23,Personal Loan,North,Not applicable,0
+C00197,55,64535.79,0.6115,0.4793,0,30,Card,Central,Not applicable,0
+C00198,43,23579.36,0.2899,0.1441,1,19,Card,North,Not applicable,0
+C00199,21,49802.07,0.5594,0.1279,1,0,Personal Loan,East,Not applicable,0
+C00200,66,59195.78,0.1349,0.3958,3,33,Personal Loan,Central,Not applicable,0
+C00201,62,63429.64,0.3109,0.3562,0,40,Personal Loan,East,Not applicable,0
+C00202,49,43444.12,0.6723,0.489,2,24,Personal Loan,East,Not applicable,0
+C00203,51,21607.49,0.4387,0.2192,2,19,Personal Loan,Central,Not applicable,0
+C00204,60,57146.1,0.4276,0.2555,0,36,Personal Loan,West,Not applicable,0
+C00205,35,80211.9,0.841,0.4122,1,12,Personal Loan,Central,Recovered,1
+C00206,26,62646.42,0.2175,0.6165,2,0,Personal Loan,Central,Not applicable,0
+C00207,59,77050.11,0.4731,0.147,0,37,Mortgage,Central,Not applicable,0
+C00208,35,66577.37,0.6515,0.4423,0,4,Card,North,Not applicable,0
+C00209,31,19927.41,0.281,0.4078,1,4,Personal Loan,North,Not applicable,0
+C00210,65,42256.86,0.2712,0.2948,3,43,Personal Loan,East,Not applicable,0
+C00211,30,41008.55,0.3649,0.4997,4,0,Card,East,Not applicable,0
+C00212,52,76548.09,0.5606,0.4656,2,30,Card,West,Not applicable,0
+C00213,21,32175.86,0.8312,0.0986,2,0,Mortgage,North,Not applicable,0
+C00214,39,36606.72,0.1832,0.42,0,9,Card,East,Not applicable,0
+C00215,33,21840.72,0.671,0.3041,0,8,Personal Loan,East,Not applicable,0
+C00216,37,46704.08,0.2964,0.2882,2,9,Card,East,Open,1
+C00217,22,33165.65,0.0173,0.2424,0,0,Card,North,Not applicable,0
+C00218,50,60202.38,0.3235,0.4445,1,26,Personal Loan,North,Recovered,1
+C00219,23,72726.62,0.5791,0.082,0,0,Mortgage,North,Not applicable,0
+C00220,58,23005.34,0.4951,0.5034,0,30,Personal Loan,East,Not applicable,0
+C00221,34,87001.06,0.5148,0.4363,1,3,Card,North,Not applicable,0
+C00222,29,,0.4918,0.4888,2,3,Personal Loan,East,Recovered,1
+C00223,38,106684.4,0.6066,0.2612,5,16,Mortgage,Central,Not applicable,0
+C00224,60,48348.12,0.1274,0.2368,1,36,Card,East,Not applicable,0
+C00225,39,64007.77,0.7047,0.1183,0,5,Mortgage,North,Not applicable,0
+C00226,32,56210.71,0.3714,0.382,0,0,Card,North,Not applicable,0
+C00227,29,49889.71,0.7786,0.1165,1,5,Card,East,Recovered,1
+C00228,59,49610.22,0.5353,0.1545,2,25,Card,Central,Not applicable,0
+C00229,62,96889.19,0.4541,0.5483,0,29,Card,North,Not applicable,0
+C00230,42,88175.27,0.3419,0.2542,1,16,Mortgage,West,Not applicable,0
+C00231,25,36276.79,0.5847,0.3096,1,0,Mortgage,West,Open,1
+C00232,23,74806.49,0.5236,0.0278,1,0,Personal Loan,East,Not applicable,0
+C00233,52,50291.74,0.6399,0.1922,0,31,Card,West,Not applicable,0
+C00234,55,44390.28,0.7777,0.2694,1,34,Card,West,Not applicable,0
+C00235,24,33597.93,0.594,0.1837,0,0,Personal Loan,Central,Not applicable,0
+C00236,37,53155.79,0.5209,0.188,1,6,Mortgage,Central,Not applicable,0
+C00237,49,78183.35,0.4025,0.0389,3,24,Card,North,Not applicable,0
+C00238,51,37596.35,0.5033,0.166,2,20,Personal Loan,East,Not applicable,0
+C00239,39,38005.29,0.7134,0.3496,3,14,Personal Loan,East,Not applicable,0
+C00240,61,56702.23,0.8205,0.042,2,39,Personal Loan,East,Not applicable,0
+C00241,52,121173.71,0.7869,0.1281,1,25,Personal Loan,West,Not applicable,0
+C00242,64,32041.92,0.3229,0.0875,0,38,Mortgage,East,Not applicable,0
+C00243,55,61139.61,0.5771,0.1473,2,27,Card,Central,Not applicable,0
+C00244,40,52047.21,0.3651,0.462,0,12,Card,North,Not applicable,0
+C00245,56,47311.49,0.491,0.1524,2,26,Personal Loan,East,Not applicable,0
+C00246,62,68204.12,0.5495,0.4762,1,32,Personal Loan,North,Not applicable,0
+C00247,31,40431.87,0.7922,0.5087,2,0,Mortgage,Central,Not applicable,0
+C00248,60,72614.41,0.6532,0.5259,1,29,Card,North,Not applicable,0
+C00249,36,39128.8,0.7527,0.486,1,3,Card,East,Recovered,1
+C00250,24,103976.53,0.9002,0.5354,1,0,Personal Loan,East,Not applicable,0
+C00251,63,44971.63,0.4011,0.5181,4,33,Card,East,Not applicable,0
+C00252,25,56360.49,0.141,0.1604,1,0,Card,West,Not applicable,0
+C00253,27,50042.44,0.2866,0.0995,0,0,Card,North,Not applicable,0
+C00254,61,23963.92,0.1847,0.0243,1,29,Card,North,Not applicable,0
+C00255,39,63569.36,0.1332,0.6012,1,17,Personal Loan,North,Not applicable,0
+C00256,25,69814.12,0.3539,0.5526,0,0,Card,Central,Not applicable,0
+C00257,32,,0.5142,0.1242,0,0,Personal Loan,West,Not applicable,0
+C00258,51,56299.45,0.1264,0.4736,2,24,Card,West,Not applicable,0
+C00259,60,61654.87,0.3438,0.1099,3,34,Card,North,Not applicable,0
+C00260,23,44024.12,0.8438,0.4215,1,1,Card,East,Open,1
+C00261,41,12309.62,0.5479,0.1726,2,8,Card,East,Not applicable,0
+C00262,27,59683.26,0.1849,0.1556,0,0,Card,West,Not applicable,0
+C00263,66,71533.43,0.7098,0.5427,2,36,Card,East,Open,1
+C00264,64,79102.9,0.5446,0.5876,1,43,Card,West,Not applicable,0
+C00265,32,45110.75,0.2424,0.0162,1,0,Personal Loan,East,Not applicable,0
+C00266,67,,0.5721,0.2669,1,47,Mortgage,East,Not applicable,0
+C00267,68,90899.79,0.5662,0.2148,1,39,Personal Loan,West,Not applicable,0
+C00268,40,93161.07,0.1565,0.3704,0,7,Card,West,Not applicable,0
+C00269,64,44091.46,0.2869,0.1533,0,36,Card,North,Not applicable,0
+C00270,44,48814.55,0.4837,0.2483,0,22,Personal Loan,North,Not applicable,0
+C00271,53,39285.62,0.622,0.2139,1,29,Card,North,Not applicable,0
+C00272,38,113750.74,0.4857,0.487,3,17,Card,Central,Open,1
+C00273,27,57927.62,0.126,0.1503,3,0,Card,East,Not applicable,0
+C00274,31,68676.56,0.8248,0.4198,0,8,Mortgage,East,Not applicable,0
+C00275,26,33961.04,0.6854,0.0102,0,0,Mortgage,Central,Not applicable,0
+C00276,70,44612.92,0.585,0.1746,2,43,Card,North,Not applicable,0
+C00277,27,50296.7,0.5343,0.3157,1,0,Mortgage,East,Open,1
+C00278,29,34179.15,0.4662,0.2807,1,0,Mortgage,Central,Not applicable,0
+C00279,69,56982.18,0.1286,0.6262,4,35,Card,East,Not applicable,0
+C00280,57,105588.02,0.1813,0.0815,0,34,Mortgage,North,Not applicable,0
+C00281,65,42843.05,0.0887,0.5164,1,35,Card,East,Not applicable,0
+C00282,58,65987.02,0.4653,0.3879,0,38,Card,Central,Not applicable,0
+C00283,67,68187.25,0.2311,0.4922,1,38,Card,North,Not applicable,0
+C00284,35,48704.6,0.4422,0.3036,1,14,Mortgage,Central,Not applicable,0
+C00285,45,26505.87,0.2674,0.4646,4,18,Personal Loan,West,Recovered,1
+C00286,32,45414.84,0.7023,0.333,1,7,Mortgage,Central,Not applicable,0
+C00287,25,67052.34,0.2465,0.3889,0,0,Card,North,Not applicable,0
+C00288,43,32118.56,0.3498,0.7085,0,18,Card,East,Not applicable,0
+C00289,39,19534.0,0.4467,0.1676,0,6,Card,North,Not applicable,0
+C00290,36,35458.96,0.4563,0.2272,2,15,Mortgage,North,Not applicable,0
+C00291,28,62713.68,0.3491,0.1444,3,0,Personal Loan,Central,Open,1
+C00292,30,81295.96,0.2748,0.5348,0,2,Card,Central,Not applicable,0
+C00293,70,31904.45,0.8212,0.1634,1,48,Mortgage,East,Not applicable,0
+C00294,60,19529.67,0.6937,0.5497,2,26,Personal Loan,North,Not applicable,0
+C00295,58,29427.12,0.4006,0.0322,1,35,Card,North,Not applicable,0
+C00296,37,25594.65,0.6388,0.4675,4,16,Card,East,Not applicable,0
+C00297,59,42302.51,0.3178,0.6079,0,28,Card,East,Not applicable,0
+C00298,27,42048.99,0.3709,0.2945,1,7,Card,North,Not applicable,0
+C00299,46,81121.98,0.5133,0.5344,2,15,Card,Central,Not applicable,0
+C00300,58,34773.4,0.5364,0.2962,0,31,Personal Loan,East,Not applicable,0
+C00301,28,71456.29,0.5155,0.2478,0,0,Personal Loan,West,Not applicable,0
+C00302,52,74103.18,0.1105,0.3326,3,28,Mortgage,North,Not applicable,0
+C00303,64,76564.11,0.3435,0.3336,1,36,Personal Loan,Central,Not applicable,0
+C00304,49,50867.35,0.688,0.1118,1,21,Card,Central,Not applicable,0
+C00305,47,28293.81,0.3351,0.5909,2,25,Personal Loan,West,Not applicable,0
+C00306,44,54433.17,0.3433,0.5147,0,16,Card,Central,Not applicable,0
+C00307,62,,0.8041,0.3147,0,34,Card,West,Open,1
+C00308,68,28738.82,0.4174,0.5516,2,38,Card,West,Not applicable,0
+C00309,46,61287.05,0.5301,0.3812,4,16,Mortgage,West,Recovered,1
+C00310,63,,0.4499,0.3536,0,34,Card,East,Not applicable,0
+C00311,46,59894.5,0.2793,0.1461,2,15,Mortgage,West,Not applicable,0
+C00312,31,71411.32,0.2364,0.1162,0,7,Personal Loan,Central,Not applicable,0
+C00313,24,41999.15,0.3948,0.1564,0,4,Mortgage,West,Not applicable,0
+C00314,54,33080.06,0.0913,0.42,1,23,Card,East,Not applicable,0
+C00315,31,156187.19,0.579,0.3679,1,0,Mortgage,East,Not applicable,0
+C00316,38,94572.46,0.2982,0.4911,1,6,Card,West,Not applicable,0
+C00317,57,94493.39,0.582,0.1915,2,23,Card,Central,Not applicable,0
+C00318,69,30442.94,0.2007,0.5247,0,39,Personal Loan,West,Not applicable,0
+C00319,34,25671.81,0.602,0.1225,0,10,Mortgage,West,Not applicable,0
+C00320,45,49438.7,0.3121,0.172,0,22,Card,Central,Not applicable,0
+C00321,24,35475.5,0.1153,0.3766,2,0,Card,Central,Open,1
+C00322,49,43951.09,0.7113,0.6439,1,28,Mortgage,Central,Not applicable,0
+C00323,31,24340.88,0.5454,0.4032,1,4,Card,North,Not applicable,0
+C00324,63,47397.28,0.4642,0.0345,1,34,Card,West,Not applicable,0
+C00325,42,43171.73,0.5714,0.4526,0,22,Card,East,Not applicable,0
+C00326,48,42360.66,0.3464,0.5432,1,22,Card,West,Not applicable,0
+C00327,60,37200.38,0.6614,0.2196,1,26,Card,East,Not applicable,0
+C00328,39,34972.1,0.3904,0.234,3,12,Card,East,Not applicable,0
+C00329,30,89505.21,0.2167,0.2159,1,3,Personal Loan,Central,Not applicable,0
+C00330,44,61978.06,0.9503,0.1713,0,21,Personal Loan,West,Recovered,1
+C00331,70,82506.76,0.4466,0.0476,1,50,Personal Loan,Central,Not applicable,0
+C00332,60,66951.94,0.5475,0.4328,1,37,Card,West,Not applicable,0
+C00333,29,39118.2,0.6233,0.3331,1,7,Mortgage,Central,Not applicable,0
+C00334,60,,0.3431,0.2308,0,35,Card,Central,Not applicable,0
+C00335,42,26641.71,0.4229,0.3516,0,19,Mortgage,Central,Not applicable,0
+C00336,65,39067.09,0.6153,0.6531,0,35,Personal Loan,East,Not applicable,0
+C00337,55,52700.58,0.4348,0.3698,0,33,Personal Loan,East,Not applicable,0
+C00338,27,52213.2,0.6468,0.3018,2,0,Card,West,Not applicable,0
+C00339,51,62428.57,0.4278,0.3741,0,26,Mortgage,Central,Not applicable,0
+C00340,54,59082.98,0.5161,0.5154,0,27,Mortgage,East,Not applicable,0
+C00341,43,38395.4,0.3662,0.4165,1,15,Mortgage,East,Not applicable,0
+C00342,30,27901.33,0.9108,0.3652,1,0,Card,East,Not applicable,0
+C00343,28,67242.83,0.7496,0.0593,1,0,Personal Loan,Central,Not applicable,0
+C00344,38,90719.78,0.2438,0.5985,1,5,Card,North,Not applicable,0
+C00345,46,55570.95,0.6266,0.1165,3,18,Card,North,Not applicable,0
+C00346,23,62564.23,0.5969,0.2877,1,0,Card,East,Not applicable,0
+C00347,37,38959.8,0.2055,0.1771,2,12,Mortgage,West,Not applicable,0
+C00348,35,68496.13,0.1106,0.2635,1,6,Card,West,Not applicable,0
+C00349,51,86841.91,0.4071,0.4258,1,31,Card,North,Not applicable,0
+C00350,28,,0.5363,0.1731,1,0,Card,Central,Not applicable,0
+C00351,37,49436.56,0.2093,0.3047,1,15,Card,West,Not applicable,0
+C00352,21,38301.6,0.3421,0.4224,4,0,Card,North,Not applicable,0
+C00353,41,30040.52,0.3631,0.1594,1,18,Personal Loan,North,Not applicable,0
+C00354,56,62061.59,0.3137,0.2343,1,35,Card,North,Not applicable,0
+C00355,57,60575.54,0.5611,0.1899,1,25,Card,North,Not applicable,0
+C00356,26,58622.34,0.5903,0.0472,1,2,Card,North,Not applicable,0
+C00357,60,96184.79,0.3534,0.0816,0,29,Card,West,Not applicable,0
+C00358,38,136593.31,0.1466,0.1757,4,6,Card,East,Not applicable,0
+C00359,30,71190.67,0.1247,0.2054,1,3,Card,East,Not applicable,0
+C00360,55,64848.06,0.3817,0.6256,0,35,Personal Loan,East,Not applicable,0
+C00361,67,36017.22,0.4524,0.0545,1,37,Card,West,Not applicable,0
+C00362,35,188746.46,0.4669,0.3455,5,2,Personal Loan,Central,Not applicable,0
+C00363,63,38891.2,0.4387,0.3438,2,37,Personal Loan,West,Recovered,1
+C00364,33,37553.05,0.7827,0.2533,2,4,Mortgage,East,Not applicable,0
+C00365,64,57658.06,0.8037,0.5607,1,43,Personal Loan,East,Not applicable,0
+C00366,56,46109.29,0.5078,0.1661,0,28,Card,East,Not applicable,0
+C00367,29,47982.48,0.2008,0.0879,1,0,Card,North,Not applicable,0
+C00368,65,56421.97,0.8017,0.4601,0,34,Mortgage,West,Recovered,1
+C00369,31,79756.57,0.3716,0.4934,0,10,Card,North,Not applicable,0
+C00370,39,82967.74,0.3385,0.1957,1,15,Card,North,Not applicable,0
+C00371,66,23468.21,0.2342,0.4969,2,39,Card,West,Not applicable,0
+C00372,66,42297.42,0.7643,0.0677,0,42,Card,East,Not applicable,0
+C00373,30,83267.7,0.5155,0.5308,1,0,Mortgage,Central,Not applicable,0
+C00374,61,55658.79,0.6685,0.2861,1,35,Card,East,Not applicable,0
+C00375,37,38060.06,0.7733,0.5207,3,10,Personal Loan,Central,Open,1
+C00376,39,22744.83,0.5049,0.3554,0,12,Card,East,Not applicable,0
+C00377,39,43257.61,0.4385,0.1108,2,17,Card,East,Not applicable,0
+C00378,26,122933.1,0.4768,0.2898,1,0,Card,North,Not applicable,0
+C00379,51,88210.46,0.3853,0.2785,2,27,Card,Central,Not applicable,0
+C00380,32,47127.19,0.4592,0.3421,1,9,Card,North,Recovered,1
+C00381,31,62975.8,0.6158,0.5088,2,11,Mortgage,North,Not applicable,0
+C00382,23,32645.2,0.1564,0.667,2,0,Mortgage,West,Not applicable,0
+C00383,44,39849.22,0.6387,0.1112,2,17,Card,Central,Not applicable,0
+C00384,29,32481.15,0.1031,0.7646,1,0,Personal Loan,West,Open,1
+C00385,70,88774.7,0.433,0.0201,2,48,Card,Central,Not applicable,0
+C00386,31,30876.79,0.6116,0.1846,1,0,Card,North,Not applicable,0
+C00387,60,76974.9,0.552,0.3305,1,27,Card,East,Not applicable,0
+C00388,21,59218.26,0.5811,0.3027,4,1,Mortgage,West,Recovered,1
+C00389,48,14934.45,0.1691,0.4353,2,26,Card,West,Not applicable,0
+C00390,25,51537.73,0.4866,0.1139,1,0,Card,Central,Not applicable,0
+C00391,26,45044.56,0.27,0.2852,3,0,Personal Loan,North,Not applicable,0
+C00392,22,48947.71,0.2949,0.2677,1,0,Personal Loan,North,Not applicable,0
+C00393,36,55273.39,0.0311,0.3956,2,14,Card,East,Not applicable,0
+C00394,37,70613.46,0.407,0.1074,1,13,Card,North,Not applicable,0
+C00395,58,50018.11,0.7105,0.3932,0,32,Card,West,Not applicable,0
+C00396,54,29991.84,0.7086,0.5488,1,34,Card,West,Not applicable,0
+C00397,21,54676.68,0.6757,0.2888,0,0,Card,North,Recovered,1
+C00398,56,34997.77,0.7073,0.137,1,30,Card,Central,Not applicable,0
+C00399,25,20608.53,0.3351,0.327,0,0,Personal Loan,West,Not applicable,0
+C00400,35,66803.9,0.461,0.5171,1,12,Personal Loan,Central,Recovered,1
+C00401,56,,0.3437,0.1392,2,30,Mortgage,West,Not applicable,0
+C00402,58,96304.1,0.3824,0.148,0,38,Card,West,Not applicable,0
+C00403,35,41437.29,0.4684,0.2766,0,8,Card,North,Not applicable,0
+C00404,55,83935.3,0.2847,0.2531,0,24,Card,East,Not applicable,0
+C00405,34,78768.78,0.5367,0.2216,0,8,Card,North,Not applicable,0
+C00406,65,,0.1643,0.272,0,41,Card,North,Not applicable,0
+C00407,28,48664.58,0.7963,0.6842,1,0,Card,West,Not applicable,0
+C00408,21,36667.56,0.6557,0.2821,4,0,Card,North,Open,1
+C00409,48,76194.0,0.2794,0.0928,0,22,Card,East,Not applicable,0
+C00410,31,47480.9,0.4445,0.8072,0,6,Personal Loan,Central,Recovered,1
+C00411,52,39379.03,0.239,0.1578,0,25,Card,East,Not applicable,0
+C00412,44,71488.18,0.1773,0.2856,2,22,Card,East,Not applicable,0
+C00413,58,18335.92,0.5345,0.3411,0,30,Card,North,Not applicable,0
+C00414,22,38073.81,0.2675,0.2924,0,0,Mortgage,North,Not applicable,0
+C00415,58,115189.92,0.2867,0.2486,0,25,Personal Loan,North,Not applicable,0
+C00416,28,74632.63,0.7515,0.2658,0,0,Card,Central,Not applicable,0
+C00417,22,35133.17,0.535,0.2126,1,0,Mortgage,Central,Not applicable,0
+C00418,43,44610.67,0.4933,0.0452,3,19,Mortgage,East,Not applicable,0
+C00419,36,78797.51,0.6625,0.6476,0,7,Card,North,Not applicable,0
+C00420,69,48818.45,0.771,0.124,1,42,Card,North,Open,1
+C00421,37,91145.03,0.3371,0.3399,0,3,Mortgage,North,Not applicable,0
+C00422,28,67496.62,0.3744,0.2363,0,0,Personal Loan,East,Not applicable,0
+C00423,22,76378.16,0.8328,0.5921,0,0,Mortgage,West,Open,1
+C00424,50,51486.43,0.6288,0.421,1,27,Personal Loan,East,Not applicable,0
+C00425,69,24088.8,0.2955,0.3615,1,43,Card,East,Not applicable,0
+C00426,34,120807.93,0.6005,0.2363,1,3,Card,Central,Not applicable,0
+C00427,67,44711.37,0.5198,0.1945,2,33,Card,East,Not applicable,0
+C00428,63,27930.78,0.2158,0.3595,2,32,Card,North,Not applicable,0
+C00429,32,31610.69,0.3004,0.5753,0,0,Card,Central,Not applicable,0
+C00430,31,42027.28,0.2726,0.4525,1,5,Card,North,Not applicable,0
+C00431,27,47965.85,0.453,0.2379,1,0,Personal Loan,Central,Not applicable,0
+C00432,64,20308.79,0.4814,0.69,1,41,Mortgage,West,Not applicable,0
+C00433,56,45416.18,0.5157,0.1787,1,25,Card,North,Not applicable,0
+C00434,32,33662.26,0.7857,0.7343,3,2,Personal Loan,West,Not applicable,0
+C00435,24,64307.65,0.4125,0.1652,0,1,Personal Loan,West,Not applicable,0
+C00436,32,54409.32,0.5638,0.2694,1,11,Personal Loan,North,Not applicable,0
+C00437,21,33331.68,0.3043,0.348,0,0,Mortgage,West,Not applicable,0
+C00438,25,38536.04,0.1007,0.1879,0,4,Personal Loan,North,Not applicable,0
+C00439,69,74696.61,0.5201,0.1425,1,42,Personal Loan,Central,Not applicable,0
+C00440,55,62581.25,0.1912,0.0865,3,24,Personal Loan,North,Not applicable,0
+C00441,22,25231.29,0.543,0.3608,0,0,Card,East,Not applicable,0
+C00442,34,51435.15,0.5175,0.0617,2,4,Personal Loan,North,Recovered,1
+C00443,69,43257.35,0.3881,0.1991,2,39,Card,Central,Not applicable,0
+C00444,54,79546.63,0.5561,0.1975,0,21,Card,East,Not applicable,0
+C00445,41,50738.32,0.3765,0.6071,4,18,Card,North,Not applicable,0
+C00446,34,50384.58,0.465,0.5813,0,11,Card,Central,Not applicable,0
+C00447,70,29814.65,0.6347,0.3935,0,38,Mortgage,Central,Not applicable,0
+C00448,62,67911.62,0.3891,0.1769,1,29,Card,North,Not applicable,0
+C00449,22,123312.87,0.3963,0.0102,0,0,Personal Loan,North,Not applicable,0
+C00450,67,66622.36,0.0804,0.2099,1,42,Card,East,Not applicable,0
+C00451,60,18097.29,0.4953,0.0998,1,40,Personal Loan,East,Not applicable,0
+C00452,23,55026.61,0.5997,0.1986,1,0,Personal Loan,East,Not applicable,0
+C00453,33,56420.3,0.3471,0.141,1,8,Personal Loan,East,Not applicable,0
+C00454,68,28253.85,0.6024,0.357,1,37,Card,Central,Not applicable,0
+C00455,24,25092.33,0.0372,0.5177,1,0,Card,Central,Open,1
+C00456,45,21548.44,0.3831,0.1451,0,25,Mortgage,West,Not applicable,0
+C00457,21,51655.51,0.2208,0.1119,0,0,Personal Loan,North,Not applicable,0
+C00458,66,43606.56,0.6854,0.0643,3,44,Personal Loan,Central,Open,1
+C00459,64,32094.65,0.6111,0.0694,2,30,Card,Central,Not applicable,0
+C00460,39,79513.12,0.6387,0.2813,1,17,Card,West,Not applicable,0
+C00461,60,41369.22,0.7848,0.0359,0,36,Personal Loan,Central,Not applicable,0
+C00462,23,92739.13,0.6692,0.2394,2,0,Personal Loan,East,Open,1
+C00463,25,33786.77,0.3988,0.4412,1,2,Mortgage,East,Not applicable,0
+C00464,67,74734.32,0.3531,0.1134,0,46,Mortgage,East,Not applicable,0
+C00465,44,14217.14,0.0771,0.1526,1,23,Personal Loan,Central,Not applicable,0
+C00466,21,80586.67,0.4874,0.2106,1,0,Card,Central,Not applicable,0
+C00467,50,97102.08,0.1817,0.414,0,22,Mortgage,West,Not applicable,0
+C00468,49,117010.32,0.1083,0.0693,2,15,Card,West,Not applicable,0
+C00469,22,35138.69,0.7164,0.3196,3,0,Personal Loan,West,Open,1
+C00470,41,43530.8,0.592,0.2991,1,17,Card,West,Recovered,1
+C00471,30,52831.96,0.6464,0.4636,0,0,Card,West,Not applicable,0
+C00472,52,64732.18,0.5596,0.6892,1,20,Personal Loan,Central,Recovered,1
+C00473,32,63750.67,0.1188,0.6673,0,12,Personal Loan,Central,Not applicable,0
+C00474,29,77792.49,0.8042,0.2254,0,3,Card,West,Not applicable,0
+C00475,70,58449.9,0.6108,0.0771,0,39,Personal Loan,West,Not applicable,0
+C00476,64,60636.26,0.8471,0.1786,1,41,Card,East,Not applicable,0
+C00477,21,48354.83,0.4236,0.6457,0,0,Card,Central,Not applicable,0
+C00478,40,51115.26,0.4066,0.058,0,14,Personal Loan,Central,Not applicable,0
+C00479,42,49941.56,0.2078,0.4675,2,15,Personal Loan,Central,Open,1
+C00480,26,52880.26,0.2029,0.1633,4,1,Card,Central,Not applicable,0
+C00481,34,46182.47,0.4671,0.1824,0,8,Personal Loan,North,Not applicable,0
+C00482,25,29201.06,0.2482,0.1535,0,0,Card,Central,Not applicable,0
+C00483,35,78425.3,0.2628,0.3581,1,9,Personal Loan,North,Not applicable,0
+C00484,38,67425.68,0.2429,0.3159,0,18,Mortgage,West,Not applicable,0
+C00485,51,47597.42,0.5319,0.3015,0,18,Card,East,Not applicable,0
+C00486,37,26704.51,0.5382,0.5913,1,6,Card,West,Not applicable,0
+C00487,50,75283.25,0.6492,0.1226,0,25,Card,West,Not applicable,0
+C00488,22,47531.69,0.2364,0.0736,1,0,Personal Loan,West,Not applicable,0
+C00489,63,78132.07,0.729,0.2505,4,33,Personal Loan,Central,Recovered,1
+C00490,58,45824.7,0.4856,0.0679,0,35,Personal Loan,East,Not applicable,0
+C00491,31,75882.89,0.1469,0.2074,0,0,Card,North,Not applicable,0
+C00492,21,64739.09,0.6575,0.4818,2,0,Mortgage,East,Not applicable,0
+C00493,34,47984.64,0.7325,0.1174,0,5,Mortgage,Central,Not applicable,0
+C00494,54,89283.87,0.895,0.3024,1,21,Card,West,Not applicable,0
+C00495,65,35148.29,0.7808,0.4002,1,41,Card,West,Not applicable,0
+C00496,63,91828.55,0.6567,0.3649,0,43,Mortgage,West,Not applicable,0
+C00497,58,22194.72,0.3067,0.3179,2,26,Card,East,Not applicable,0
+C00498,31,24495.27,0.6459,0.2749,0,3,Card,Central,Not applicable,0
+C00499,37,77788.33,0.2623,0.0391,0,9,Card,East,Not applicable,0
+C00500,23,82646.24,0.1034,0.0882,1,1,Mortgage,East,Not applicable,0
+C00501,54,24315.16,0.132,0.4108,1,32,Personal Loan,North,Not applicable,0
+C00502,48,34406.28,0.2986,0.4295,1,16,Card,Central,Not applicable,0
+C00503,45,46988.87,0.5298,0.3225,2,19,Card,East,Not applicable,0
+C00504,23,55449.66,0.5126,0.082,0,0,Card,Central,Not applicable,0
+C00505,45,40265.53,0.3792,0.3452,0,16,Card,Central,Not applicable,0
+C00506,21,27343.48,0.7492,0.4787,0,0,Card,East,Not applicable,0
+C00507,22,33538.95,0.7654,0.5918,2,0,Card,East,Not applicable,0
+C00508,38,34945.62,0.283,0.3112,0,10,Card,East,Not applicable,0
+C00509,24,57403.08,0.6937,0.3713,1,0,Card,Central,Not applicable,0
+C00510,60,40921.51,0.7799,0.0909,0,37,Card,West,Not applicable,0
+C00511,62,44343.68,0.2164,0.0957,1,30,Mortgage,West,Not applicable,0
+C00512,66,34748.07,0.1682,0.4198,2,40,Card,East,Not applicable,0
+C00513,50,48569.73,0.2757,0.4746,1,21,Mortgage,Central,Not applicable,0
+C00514,52,33748.9,0.422,0.6367,3,18,Mortgage,East,Recovered,1
+C00515,68,105203.89,0.6156,0.3866,0,45,Personal Loan,North,Not applicable,0
+C00516,50,63678.32,0.1511,0.0913,1,22,Personal Loan,North,Not applicable,0
+C00517,58,57586.86,0.8849,0.1242,2,30,Mortgage,Central,Not applicable,0
+C00518,46,41429.69,0.6857,0.2847,1,14,Mortgage,West,Not applicable,0
+C00519,48,66466.15,0.7757,0.3723,0,21,Mortgage,Central,Not applicable,0
+C00520,48,36317.42,0.4522,0.3273,2,20,Personal Loan,Central,Not applicable,0
+C00521,47,48259.84,0.2126,0.2477,0,24,Card,East,Not applicable,0
+C00522,22,61946.15,0.2802,0.4152,1,0,Card,Central,Not applicable,0
+C00523,42,30350.71,0.2709,0.6403,0,21,Mortgage,North,Not applicable,0
+C00524,41,96780.92,0.4178,0.2485,2,15,Card,East,Not applicable,0
+C00525,53,37687.71,0.5184,0.4943,1,23,Personal Loan,East,Not applicable,0
+C00526,70,62797.83,0.236,0.1202,1,37,Mortgage,East,Not applicable,0
+C00527,23,47736.23,0.0792,0.4061,0,0,Card,Central,Not applicable,0
+C00528,62,47861.57,0.344,0.3192,2,32,Personal Loan,West,Not applicable,0
+C00529,35,74633.53,0.1277,0.0737,1,14,Personal Loan,Central,Not applicable,0
+C00530,48,42614.06,0.3602,0.4499,2,17,Mortgage,Central,Not applicable,0
+C00531,70,40815.03,0.3243,0.6399,0,48,Card,West,Not applicable,0
+C00532,25,34733.6,0.3281,0.0721,1,0,Mortgage,East,Open,1
+C00533,54,54691.5,0.1758,0.2691,2,28,Personal Loan,Central,Not applicable,0
+C00534,46,51272.9,0.2781,0.3139,1,14,Card,East,Not applicable,0
+C00535,24,41766.27,0.2464,0.2761,1,0,Card,Central,Not applicable,0
+C00536,52,49626.82,0.3932,0.1278,0,28,Card,West,Not applicable,0
+C00537,26,124647.31,0.2501,0.2657,2,0,Card,East,Not applicable,0
+C00538,70,139248.45,0.8195,0.2846,1,36,Mortgage,North,Open,1
+C00539,51,70749.1,0.7252,0.4936,2,23,Card,North,Not applicable,0
+C00540,56,17448.61,0.6167,0.4819,2,32,Personal Loan,Central,Not applicable,0
+C00541,70,36983.57,0.4406,0.1491,0,50,Card,North,Not applicable,0
+C00542,59,50652.14,0.3816,0.2164,0,26,Card,East,Not applicable,0
+C00543,44,25630.11,0.1639,0.5949,1,20,Personal Loan,West,Not applicable,0
+C00544,23,20933.63,0.376,0.3066,1,0,Personal Loan,West,Not applicable,0
+C00545,50,52580.03,0.3066,0.1185,1,17,Mortgage,East,Not applicable,0
+C00546,54,18199.87,0.6838,0.1032,1,22,Personal Loan,North,Not applicable,0
+C00547,27,29623.8,0.2695,0.2938,1,4,Card,East,Open,1
+C00548,53,70058.62,0.5083,0.3709,1,20,Card,North,Not applicable,0
+C00549,70,107818.63,0.5823,0.3764,0,50,Card,West,Not applicable,0
+C00550,69,48984.51,0.7093,0.6367,2,41,Mortgage,North,Not applicable,0
+C00551,55,46261.4,0.4809,0.0576,4,24,Personal Loan,West,Open,1
+C00552,26,36935.89,0.2826,0.0311,2,0,Personal Loan,North,Not applicable,0
+C00553,44,40167.12,0.1924,0.2107,1,19,Card,West,Not applicable,0
+C00554,57,60865.29,0.4031,0.461,0,26,Personal Loan,West,Not applicable,0
+C00555,44,16350.48,0.2168,0.3928,1,17,Personal Loan,West,Not applicable,0
+C00556,33,26412.57,0.2231,0.5185,2,0,Personal Loan,Central,Not applicable,0
+C00557,48,56658.82,0.7911,0.3557,0,24,Personal Loan,North,Not applicable,0
+C00558,24,,0.2285,0.023,0,0,Personal Loan,East,Not applicable,0
+C00559,24,78866.98,0.5415,0.3754,1,0,Personal Loan,East,Not applicable,0
+C00560,64,59506.04,0.4498,0.4599,0,39,Card,West,Not applicable,0
+C00561,59,42806.24,0.1888,0.3486,2,37,Card,West,Not applicable,0
+C00562,53,50421.3,0.4758,0.4464,0,22,Personal Loan,North,Not applicable,0
+C00563,40,57079.48,0.311,0.0731,1,15,Personal Loan,East,Not applicable,0
+C00564,40,55247.71,0.6952,0.024,0,13,Personal Loan,North,Not applicable,0
+C00565,48,37374.39,0.6783,0.7501,4,27,Card,West,Recovered,1
+C00566,60,55196.95,0.7895,0.3239,1,39,Card,North,Not applicable,0
+C00567,42,81960.39,0.3231,0.1899,0,18,Card,West,Not applicable,0
+C00568,29,27268.03,0.7136,0.5246,0,5,Personal Loan,North,Not applicable,0
+C00569,27,26316.84,0.6103,0.1958,0,0,Personal Loan,East,Not applicable,0
+C00570,25,64918.04,0.2234,0.1093,1,5,Personal Loan,Central,Not applicable,0
+C00571,69,136914.26,0.5937,0.1594,1,48,Personal Loan,North,Not applicable,0
+C00572,26,25487.33,0.4857,0.0495,0,0,Card,West,Not applicable,0
+C00573,28,26115.29,0.615,0.2233,2,3,Card,Central,Not applicable,0
+C00574,25,57229.94,0.6574,0.4568,1,0,Card,North,Not applicable,0
+C00575,39,106336.1,0.69,0.3994,0,6,Mortgage,East,Not applicable,0
+C00576,44,38997.93,0.4074,0.3392,1,17,Mortgage,West,Not applicable,0
+C00577,66,30383.42,0.5098,0.2672,0,45,Mortgage,West,Not applicable,0
+C00578,45,45866.33,0.5946,0.0814,2,13,Card,North,Not applicable,0
+C00579,23,56055.88,0.8111,0.2789,0,0,Personal Loan,West,Not applicable,0
+C00580,64,48308.87,0.5282,0.0899,3,31,Card,North,Not applicable,0
+C00581,58,17892.51,0.688,0.1051,2,28,Card,West,Not applicable,0
+C00582,29,75135.78,0.8299,0.4943,1,2,Personal Loan,West,Recovered,1
+C00583,42,73900.01,0.364,0.2373,1,16,Mortgage,North,Not applicable,0
+C00584,65,32459.7,0.9198,0.2537,1,39,Card,West,Open,1
+C00585,52,82367.87,0.3907,0.1591,0,20,Personal Loan,Central,Not applicable,0
+C00586,65,52424.14,0.4981,0.6511,0,42,Mortgage,North,Not applicable,0
+C00587,58,29985.0,0.2744,0.1113,1,27,Mortgage,East,Not applicable,0
+C00588,67,37541.53,0.4733,0.2905,1,34,Card,Central,Not applicable,0
+C00589,28,54640.99,0.7165,0.144,2,0,Personal Loan,West,Not applicable,0
+C00590,55,89538.88,0.6941,0.2287,3,25,Card,Central,Not applicable,0
+C00591,53,33910.81,0.0434,0.4066,0,26,Card,East,Not applicable,0
+C00592,54,61315.59,0.4271,0.3241,1,20,Card,North,Not applicable,0
+C00593,42,55081.28,0.3151,0.1002,2,10,Mortgage,North,Not applicable,0
+C00594,31,46402.71,0.7173,0.5844,0,0,Mortgage,North,Not applicable,0
+C00595,55,32814.65,0.8355,0.2735,1,29,Card,North,Not applicable,0
+C00596,23,49098.44,0.4875,0.3651,5,0,Personal Loan,West,Not applicable,0
+C00597,38,99220.99,0.8898,0.1971,0,4,Card,West,Open,1
+C00598,56,56886.84,0.6568,0.1447,1,24,Personal Loan,East,Not applicable,0
+C00599,58,31312.63,0.7273,0.2924,0,36,Personal Loan,North,Not applicable,0
+C00600,55,62443.68,0.7111,0.2496,2,33,Personal Loan,North,Not applicable,0
+C00601,61,20901.86,0.3259,0.1775,0,30,Personal Loan,East,Not applicable,0
+C00602,58,18784.84,0.6206,0.2393,1,30,Card,East,Open,1
+C00603,66,74335.77,0.4928,0.2726,1,40,Card,Central,Not applicable,0
+C00604,22,124914.15,0.3016,0.1029,1,0,Card,North,Not applicable,0
+C00605,56,36790.56,0.324,0.5645,0,22,Mortgage,East,Not applicable,0
+C00606,34,92833.69,0.6598,0.5263,3,1,Card,East,Recovered,1
+C00607,58,45528.26,0.1692,0.2179,1,32,Personal Loan,East,Not applicable,0
+C00608,68,32415.05,0.7328,0.4735,0,38,Mortgage,West,Not applicable,0
+C00609,34,56199.1,0.366,0.2602,0,3,Mortgage,East,Not applicable,0
+C00610,36,59836.22,0.4618,0.3088,0,15,Personal Loan,Central,Not applicable,0
+C00611,41,46119.68,0.393,0.1448,2,20,Card,East,Not applicable,0
+C00612,40,33079.07,0.2451,0.5229,3,7,Card,North,Not applicable,0
+C00613,61,36387.29,0.7556,0.2698,1,34,Personal Loan,Central,Not applicable,0
+C00614,23,88526.53,0.3417,0.2552,0,0,Mortgage,Central,Not applicable,0
+C00615,34,59221.07,0.5423,0.6869,2,7,Personal Loan,North,Not applicable,0
+C00616,23,29097.25,0.2048,0.6534,3,0,Card,West,Not applicable,0
+C00617,54,42838.15,0.1937,0.3993,1,20,Mortgage,North,Not applicable,0
+C00618,34,52750.84,0.1502,0.2495,1,10,Mortgage,East,Not applicable,0
+C00619,52,76306.75,0.3769,0.4006,3,32,Card,Central,Not applicable,0
+C00620,27,37275.87,0.5215,0.4771,0,1,Card,North,Not applicable,0
+C00621,32,128474.56,0.6808,0.2699,0,11,Card,East,Not applicable,0
+C00622,30,58434.71,0.3919,0.5908,1,0,Personal Loan,North,Open,1
+C00623,59,42294.37,0.0776,0.4816,0,28,Card,East,Not applicable,0
+C00624,48,55511.89,0.4431,0.0933,0,15,Personal Loan,Central,Not applicable,0
+C00625,25,41923.85,0.3332,0.4615,0,0,Card,Central,Not applicable,0
+C00626,65,50207.99,0.7187,0.4696,0,34,Card,Central,Not applicable,0
+C00627,37,105492.02,0.148,0.2615,0,7,Personal Loan,Central,Not applicable,0
+C00628,70,99409.21,0.1023,0.5346,1,47,Card,West,Not applicable,0
+C00629,45,58162.31,0.7444,0.2068,1,13,Card,East,Not applicable,0
+C00630,44,29045.31,0.2815,0.3995,1,15,Card,East,Not applicable,0
+C00631,34,59724.75,0.6197,0.1587,0,9,Personal Loan,Central,Not applicable,0
+C00632,41,81248.31,0.459,0.1374,0,11,Personal Loan,West,Not applicable,0
+C00633,47,23293.05,0.6933,0.1707,0,27,Mortgage,West,Not applicable,0
+C00634,49,121145.35,0.6395,0.1602,0,15,Card,North,Not applicable,0
+C00635,51,97586.2,0.2041,0.1762,2,28,Card,West,Not applicable,0
+C00636,55,49505.31,0.5135,0.3355,2,24,Card,North,Open,1
+C00637,37,45035.35,0.8291,0.7591,1,9,Card,East,Not applicable,0
+C00638,51,33694.78,0.7099,0.4067,0,22,Card,West,Not applicable,0
+C00639,31,34170.4,0.4994,0.2974,2,10,Personal Loan,North,Recovered,1
+C00640,28,62529.13,0.6237,0.5502,1,7,Card,East,Not applicable,0
+C00641,31,36642.73,0.3346,0.0329,3,2,Card,Central,Not applicable,0
+C00642,50,,0.7787,0.1577,2,21,Personal Loan,Central,Not applicable,0
+C00643,45,87611.9,0.4165,0.0752,0,25,Mortgage,Central,Not applicable,0
+C00644,69,89616.49,0.634,0.2285,2,42,Personal Loan,East,Not applicable,0
+C00645,68,63733.95,0.743,0.2988,2,47,Card,Central,Recovered,1
+C00646,32,51662.94,0.408,0.0838,1,7,Card,West,Not applicable,0
+C00647,48,29152.33,0.2685,0.141,2,26,Mortgage,North,Not applicable,0
+C00648,57,51197.62,0.6929,0.2531,1,27,Card,West,Not applicable,0
+C00649,61,53266.13,0.3141,0.2705,1,31,Personal Loan,East,Not applicable,0
+C00650,27,38484.85,0.728,0.3575,0,2,Card,East,Not applicable,0
+C00651,24,29374.71,0.2686,0.4904,1,0,Personal Loan,West,Not applicable,0
+C00652,52,49544.08,0.3881,0.1805,1,31,Personal Loan,East,Not applicable,0
+C00653,26,87832.09,0.3663,0.175,0,0,Mortgage,North,Not applicable,0
+C00654,40,22209.1,0.295,0.1568,0,11,Mortgage,East,Not applicable,0
+C00655,52,91849.6,0.8987,0.3659,0,29,Personal Loan,West,Open,1
+C00656,65,49824.89,0.5746,0.5632,2,35,Personal Loan,Central,Recovered,1
+C00657,33,49755.29,0.0462,0.3501,2,0,Card,North,Not applicable,0
+C00658,46,67269.49,0.2139,0.2652,1,17,Personal Loan,Central,Not applicable,0
+C00659,46,34407.93,0.5809,0.3142,0,12,Card,Central,Not applicable,0
+C00660,23,39535.28,0.4735,0.2243,0,0,Personal Loan,Central,Not applicable,0
+C00661,55,73058.13,0.4901,0.3764,1,30,Mortgage,Central,Not applicable,0
+C00662,44,27252.08,0.3297,0.1,0,13,Card,North,Not applicable,0
+C00663,53,92084.77,0.5928,0.3184,0,32,Card,North,Recovered,1
+C00664,31,71145.56,0.3786,0.3624,1,8,Mortgage,North,Not applicable,0
+C00665,70,33670.39,0.513,0.0716,1,36,Card,West,Not applicable,0
+C00666,68,42582.22,0.408,0.2489,1,42,Card,Central,Not applicable,0
+C00667,30,43166.85,0.257,0.1807,2,4,Personal Loan,North,Not applicable,0
+C00668,59,111672.48,0.5841,0.3399,1,30,Personal Loan,Central,Not applicable,0
+C00669,70,23735.07,0.4497,0.0649,0,47,Mortgage,East,Not applicable,0
+C00670,67,,0.3873,0.1294,0,45,Card,East,Not applicable,0
+C00671,54,68565.63,0.5967,0.1365,0,32,Personal Loan,Central,Not applicable,0
+C00672,22,59932.82,0.3676,0.3836,0,0,Mortgage,West,Not applicable,0
+C00673,46,17459.81,0.7005,0.2485,1,26,Card,North,Not applicable,0
+C00674,47,52366.01,0.4539,0.1489,0,22,Card,Central,Not applicable,0
+C00675,46,35621.04,0.3892,0.3766,2,22,Card,North,Not applicable,0
+C00676,54,28559.02,0.7811,0.347,2,22,Personal Loan,West,Not applicable,0
+C00677,51,53507.98,0.4823,0.072,0,24,Mortgage,East,Not applicable,0
+C00678,58,100609.57,0.3566,0.5147,2,31,Personal Loan,West,Not applicable,0
+C00679,34,32064.1,0.4331,0.0251,0,8,Personal Loan,Central,Not applicable,0
+C00680,65,72643.12,0.4994,0.1387,0,40,Card,East,Not applicable,0
+C00681,33,96688.32,0.307,0.2221,2,10,Personal Loan,Central,Not applicable,0
+C00682,44,66067.04,0.4791,0.2218,1,14,Card,Central,Not applicable,0
+C00683,30,28836.05,0.4526,0.4355,1,0,Card,West,Not applicable,0
+C00684,50,41119.8,0.4985,0.4227,1,16,Personal Loan,East,Recovered,1
+C00685,21,69067.04,0.2426,0.4259,1,0,Card,West,Not applicable,0
+C00686,62,38774.31,0.2938,0.1453,1,31,Card,North,Not applicable,0
+C00687,64,45347.94,0.5935,0.8344,0,42,Personal Loan,East,Not applicable,0
+C00688,33,35658.33,0.2945,0.6486,3,2,Mortgage,North,Not applicable,0
+C00689,29,42161.01,0.3884,0.3542,2,2,Mortgage,West,Not applicable,0
+C00690,48,34185.29,0.7492,0.3188,1,21,Personal Loan,West,Open,1
+C00691,27,73090.46,0.3718,0.3173,0,0,Mortgage,West,Not applicable,0
+C00692,59,37782.29,0.3794,0.2073,2,37,Mortgage,Central,Not applicable,0
+C00693,42,33580.78,0.1464,0.1149,1,8,Personal Loan,West,Not applicable,0
+C00694,41,61518.36,0.4229,0.2218,0,18,Personal Loan,West,Not applicable,0
+C00695,55,86851.27,0.6528,0.3954,0,35,Personal Loan,East,Not applicable,0
+C00696,29,70468.9,0.3121,0.4766,0,8,Personal Loan,North,Not applicable,0
+C00697,67,18162.33,0.4452,0.5336,0,45,Personal Loan,East,Not applicable,0
+C00698,47,32634.74,0.8334,0.2308,1,17,Card,West,Not applicable,0
+C00699,39,93325.94,0.7577,0.3196,0,6,Personal Loan,East,Not applicable,0
+C00700,56,48239.81,0.0514,0.2964,1,32,Mortgage,East,Not applicable,0
+C00701,53,37795.35,0.3251,0.2375,0,33,Card,Central,Not applicable,0
+C00702,56,64978.46,0.0546,0.4319,0,26,Personal Loan,East,Not applicable,0
+C00703,68,45759.7,0.1223,0.2064,0,41,Mortgage,Central,Not applicable,0
+C00704,56,72742.85,0.7115,0.0924,1,30,Card,East,Recovered,1
+C00705,35,43624.62,0.5767,0.5616,2,13,Personal Loan,Central,Recovered,1
+C00706,45,89135.54,0.7458,0.0953,1,13,Card,East,Not applicable,0
+C00707,55,82889.86,0.3374,0.3356,0,23,Card,North,Not applicable,0
+C00708,67,110466.02,0.3561,0.0192,2,46,Card,East,Not applicable,0
+C00709,37,84931.72,0.449,0.6132,3,3,Mortgage,Central,Not applicable,0
+C00710,62,65760.2,0.8045,0.08,2,34,Mortgage,Central,Not applicable,0
+C00711,42,38437.95,0.3544,0.3337,3,22,Personal Loan,East,Recovered,1
+C00712,49,34885.33,0.5357,0.2204,1,28,Card,West,Not applicable,0
+C00713,32,55366.12,0.1767,0.4659,3,0,Card,West,Recovered,1
+C00714,61,53264.44,0.2545,0.5418,0,35,Personal Loan,West,Not applicable,0
+C00715,35,52459.95,0.1173,0.1646,2,4,Mortgage,West,Not applicable,0
+C00716,34,27249.08,0.6207,0.4494,0,7,Mortgage,West,Not applicable,0
+C00717,32,39334.36,0.2508,0.5077,0,10,Card,East,Not applicable,0
+C00718,65,16879.7,0.2763,0.2581,0,43,Personal Loan,North,Not applicable,0
+C00719,51,73098.02,0.453,0.2833,0,27,Personal Loan,Central,Not applicable,0
+C00720,41,19958.85,0.4318,0.1804,2,8,Card,West,Not applicable,0
+C00721,69,62252.58,0.4492,0.711,1,46,Personal Loan,North,Not applicable,0
+C00722,49,28503.5,0.559,0.1243,2,24,Mortgage,Central,Not applicable,0
+C00723,70,65909.62,0.3349,0.0909,2,46,Card,Central,Not applicable,0
+C00724,43,29436.05,0.2486,0.3739,2,15,Card,West,Not applicable,0
+C00725,68,107474.5,0.569,0.1925,1,40,Card,North,Not applicable,0
+C00726,23,57349.95,0.4417,0.2689,1,0,Card,Central,Not applicable,0
+C00727,57,58974.46,0.4459,0.7086,1,24,Card,East,Not applicable,0
+C00728,34,56770.01,0.5132,0.372,1,14,Card,Central,Not applicable,0
+C00729,54,91713.59,0.7071,0.2837,0,29,Mortgage,Central,Not applicable,0
+C00730,50,41259.03,0.1981,0.1458,1,21,Personal Loan,Central,Not applicable,0
+C00731,39,48104.5,0.2536,0.2794,1,18,Card,East,Not applicable,0
+C00732,39,32171.87,0.3139,0.1523,1,16,Card,East,Not applicable,0
+C00733,32,58654.21,0.4902,0.2764,1,8,Card,East,Not applicable,0
+C00734,41,88499.4,0.3765,0.5778,2,21,Mortgage,West,Not applicable,0
+C00735,41,65740.79,0.4675,0.2127,1,18,Personal Loan,North,Not applicable,0
+C00736,41,31700.05,0.7236,0.5966,0,7,Mortgage,East,Recovered,1
+C00737,59,60575.03,0.312,0.1385,1,35,Card,North,Not applicable,0
+C00738,64,26282.99,0.708,0.2447,1,36,Mortgage,West,Not applicable,0
+C00739,57,82646.36,0.4833,0.1195,0,27,Card,Central,Not applicable,0
+C00740,25,39257.33,0.6105,0.0839,1,5,Personal Loan,East,Recovered,1
+C00741,67,76183.82,0.3109,0.1535,2,43,Card,East,Not applicable,0
+C00742,61,32712.34,0.2004,0.2824,2,36,Personal Loan,Central,Not applicable,0
+C00743,41,42212.83,0.4524,0.1016,2,9,Personal Loan,East,Not applicable,0
+C00744,51,51956.08,0.5681,0.5156,0,19,Personal Loan,East,Not applicable,0
+C00745,68,59534.23,0.6505,0.168,0,42,Mortgage,East,Not applicable,0
+C00746,64,21172.97,0.2473,0.2302,6,41,Card,Central,Not applicable,0
+C00747,69,36272.48,0.2066,0.2224,2,38,Card,Central,Not applicable,0
+C00748,65,55253.15,0.9124,0.5082,2,33,Card,Central,Not applicable,0
+C00749,55,51744.94,0.3549,0.1911,2,32,Card,Central,Not applicable,0
+C00750,22,74109.93,0.4161,0.2405,3,0,Card,Central,Not applicable,0
+C00751,36,27347.28,0.7066,0.0486,3,13,Personal Loan,East,Not applicable,0
+C00752,28,61054.36,0.6734,0.1257,1,0,Personal Loan,East,Open,1
+C00753,40,71836.45,0.3619,0.1118,1,15,Mortgage,West,Not applicable,0
+C00754,36,104101.28,0.5413,0.2409,3,2,Personal Loan,North,Recovered,1
+C00755,57,56712.61,0.2246,0.1178,1,37,Personal Loan,North,Not applicable,0
+C00756,57,67917.42,0.1345,0.513,2,36,Personal Loan,Central,Not applicable,0
+C00757,37,,0.5403,0.5527,0,15,Personal Loan,Central,Not applicable,0
+C00758,37,41043.48,0.5769,0.5126,1,5,Card,North,Not applicable,0
+C00759,34,104755.22,0.5669,0.6386,1,3,Personal Loan,Central,Not applicable,0
+C00760,42,33602.97,0.679,0.4941,0,19,Personal Loan,East,Open,1
+C00761,24,16800.82,0.5612,0.6157,0,1,Card,East,Recovered,1
+C00762,37,,0.3617,0.5659,0,4,Card,East,Recovered,1
+C00763,69,47439.07,0.838,0.2663,0,37,Personal Loan,North,Recovered,1
+C00764,32,46927.74,0.7598,0.1087,0,9,Card,West,Not applicable,0
+C00765,35,21175.02,0.2202,0.2745,0,5,Card,North,Not applicable,0
+C00766,58,42154.13,0.7119,0.345,1,37,Mortgage,North,Not applicable,0
+C00767,47,47384.45,0.0426,0.4869,0,26,Personal Loan,Central,Not applicable,0
+C00768,38,88126.73,0.7723,0.658,1,9,Card,North,Not applicable,0
+C00769,54,71798.92,0.2544,0.7294,2,21,Personal Loan,East,Not applicable,0
+C00770,24,118406.36,0.3972,0.6672,0,4,Mortgage,Central,Not applicable,0
+C00771,43,28734.11,0.2764,0.2543,0,16,Card,Central,Not applicable,0
+C00772,51,39299.51,0.0709,0.1303,1,26,Mortgage,East,Not applicable,0
+C00773,65,33444.02,0.3762,0.5518,0,40,Personal Loan,North,Not applicable,0
+C00774,26,62219.75,0.8784,0.3431,1,0,Card,North,Not applicable,0
+C00775,42,39386.65,0.7429,0.7095,1,9,Mortgage,Central,Not applicable,0
+C00776,42,70775.99,0.3111,0.398,1,12,Card,East,Not applicable,0
+C00777,26,36123.18,0.3184,0.0471,0,0,Card,East,Not applicable,0
+C00778,24,34386.76,0.7044,0.2265,1,0,Card,Central,Not applicable,0
+C00779,65,69886.41,0.3617,0.172,0,39,Card,East,Not applicable,0
+C00780,44,43261.63,0.2529,0.7557,3,10,Personal Loan,North,Open,1
+C00781,59,55570.59,0.2548,0.3238,3,33,Card,North,Recovered,1
+C00782,39,59109.35,0.8013,0.2614,0,15,Card,East,Not applicable,0
+C00783,55,232012.37,0.2041,0.0405,0,25,Card,Central,Not applicable,0
+C00784,48,80240.07,0.2683,0.0886,1,14,Personal Loan,East,Not applicable,0
+C00785,34,52150.49,0.5488,0.3922,0,4,Card,Central,Not applicable,0
+C00786,58,71118.84,0.5852,0.5027,0,33,Card,East,Not applicable,0
+C00787,55,76511.58,0.4956,0.3174,2,33,Card,West,Not applicable,0
+C00788,27,27777.58,0.611,0.1549,1,0,Personal Loan,North,Not applicable,0
+C00789,55,,0.3292,0.2099,2,21,Personal Loan,East,Recovered,1
+C00790,39,43795.82,0.2662,0.2241,1,5,Card,East,Not applicable,0
+C00791,64,28255.51,0.3742,0.1108,0,43,Card,East,Not applicable,0
+C00792,29,35063.31,0.5388,0.2823,3,0,Card,East,Not applicable,0
+C00793,41,63208.49,0.3629,0.2318,3,12,Card,West,Not applicable,0
+C00794,55,26429.06,0.9264,0.1616,0,30,Card,West,Not applicable,0
+C00795,43,49576.94,0.4889,0.449,2,15,Personal Loan,Central,Open,1
+C00796,60,54294.54,0.5657,0.3302,0,29,Card,East,Not applicable,0
+C00797,30,53009.96,0.1154,0.2167,1,6,Mortgage,Central,Not applicable,0
+C00798,32,44681.44,0.3711,0.2585,1,5,Card,North,Not applicable,0
+C00799,36,24806.83,0.539,0.2743,1,6,Card,East,Not applicable,0
+C00800,43,39495.93,0.0094,0.2012,1,21,Personal Loan,Central,Not applicable,0
+C00801,40,32789.8,0.5473,0.2911,1,15,Personal Loan,East,Not applicable,0
+C00802,29,45122.81,0.8197,0.5494,0,1,Card,East,Not applicable,0
+C00803,39,38036.25,0.5858,0.4006,1,7,Personal Loan,Central,Not applicable,0
+C00804,45,61358.52,0.3549,0.3312,1,19,Personal Loan,Central,Not applicable,0
+C00805,52,23495.47,0.3536,0.0806,0,18,Mortgage,North,Not applicable,0
+C00806,69,26184.63,0.4278,0.3119,2,35,Mortgage,West,Not applicable,0
+C00807,33,99578.16,0.6413,0.3364,1,10,Mortgage,East,Not applicable,0
+C00808,35,40262.69,0.1246,0.4637,0,5,Mortgage,West,Not applicable,0
+C00809,59,55051.17,0.6521,0.1028,2,37,Mortgage,West,Not applicable,0
+C00810,34,76981.95,0.5703,0.4974,3,12,Card,West,Not applicable,0
+C00811,34,51624.53,0.7405,0.3191,1,8,Card,Central,Not applicable,0
+C00812,47,53622.3,0.6501,0.5152,3,19,Mortgage,Central,Not applicable,0
+C00813,50,,0.0936,0.5875,0,20,Card,Central,Not applicable,0
+C00814,63,32072.99,0.5177,0.3823,0,41,Mortgage,West,Not applicable,0
+C00815,57,23603.47,0.1718,0.1351,0,23,Card,North,Not applicable,0
+C00816,32,56564.17,0.3351,0.3973,3,2,Card,East,Not applicable,0
+C00817,52,43968.19,0.5586,0.5278,4,19,Personal Loan,North,Open,1
+C00818,27,26892.75,0.3188,0.3768,1,6,Card,Central,Recovered,1
+C00819,61,65995.4,0.7756,0.4734,0,35,Card,Central,Not applicable,0
+C00820,31,,0.5521,0.4923,0,2,Personal Loan,North,Recovered,1
+C00821,35,67583.9,0.202,0.1097,0,6,Card,Central,Not applicable,0
+C00822,40,180984.9,0.239,0.5936,1,18,Mortgage,East,Not applicable,0
+C00823,52,57086.36,0.2638,0.6573,2,21,Card,Central,Not applicable,0
+C00824,41,30634.49,0.205,0.1738,0,20,Personal Loan,East,Not applicable,0
+C00825,40,48147.2,0.5997,0.0901,1,11,Card,Central,Not applicable,0
+C00826,58,64721.63,0.4151,0.3303,1,28,Card,North,Not applicable,0
+C00827,34,83858.85,0.5277,0.1041,1,12,Mortgage,North,Not applicable,0
+C00828,45,90229.77,0.331,0.4048,2,13,Mortgage,Central,Not applicable,0
+C00829,25,40128.53,0.1722,0.4825,1,2,Personal Loan,North,Not applicable,0
+C00830,41,90097.14,0.4327,0.0347,1,13,Personal Loan,Central,Recovered,1
+C00831,38,50018.84,0.1913,0.2522,0,13,Card,North,Not applicable,0
+C00832,43,35705.83,0.3484,0.1707,1,10,Personal Loan,East,Not applicable,0
+C00833,66,34625.33,0.4792,0.1808,0,32,Mortgage,Central,Not applicable,0
+C00834,44,44632.79,0.693,0.1301,0,19,Mortgage,North,Not applicable,0
+C00835,44,53507.62,0.1853,0.3365,1,10,Personal Loan,East,Not applicable,0
+C00836,66,92604.17,0.7662,0.097,0,37,Personal Loan,West,Not applicable,0
+C00837,41,73682.52,0.4867,0.5157,5,16,Personal Loan,North,Recovered,1
+C00838,25,53793.8,0.837,0.3931,1,0,Card,West,Not applicable,0
+C00839,57,32365.29,0.7352,0.0819,0,36,Personal Loan,West,Not applicable,0
+C00840,51,46179.55,0.4365,0.0618,1,28,Personal Loan,North,Not applicable,0
+C00841,36,29778.04,0.1942,0.3631,3,12,Card,East,Not applicable,0
+C00842,48,64418.86,0.2541,0.1351,0,26,Personal Loan,Central,Not applicable,0
+C00843,31,29138.97,0.5342,0.4917,1,3,Card,Central,Not applicable,0
+C00844,67,53299.71,0.5762,0.4766,0,41,Card,Central,Not applicable,0
+C00845,63,43135.27,0.475,0.388,2,29,Card,West,Not applicable,0
+C00846,42,81217.37,0.9378,0.0809,3,17,Mortgage,Central,Not applicable,0
+C00847,35,53641.15,0.1241,0.1897,2,1,Personal Loan,West,Not applicable,0
+C00848,45,58367.49,0.2926,0.4293,2,25,Personal Loan,East,Not applicable,0
+C00849,41,38662.82,0.1312,0.6729,0,7,Card,West,Recovered,1
+C00850,33,31241.17,0.719,0.4276,0,4,Mortgage,North,Open,1
+C00851,60,41367.63,0.5865,0.5816,2,35,Mortgage,Central,Not applicable,0
+C00852,34,58090.06,0.7066,0.2803,3,5,Personal Loan,North,Open,1
+C00853,41,69949.77,0.1492,0.397,3,20,Mortgage,Central,Not applicable,0
+C00854,49,55416.46,0.6114,0.331,4,26,Personal Loan,North,Not applicable,0
+C00855,50,38290.24,0.2103,0.4757,1,21,Card,West,Not applicable,0
+C00856,40,37859.81,0.3659,0.3192,2,11,Card,West,Not applicable,0
+C00857,43,54240.21,0.5804,0.7096,1,20,Personal Loan,West,Not applicable,0
+C00858,61,20454.91,0.6548,0.451,0,37,Personal Loan,Central,Not applicable,0
+C00859,65,50562.1,0.1178,0.2317,2,42,Card,West,Not applicable,0
+C00860,52,40119.56,0.3057,0.0373,0,19,Card,East,Not applicable,0
+C00861,33,103653.98,0.4,0.2598,0,1,Card,West,Not applicable,0
+C00862,35,56844.85,0.1437,0.2972,3,13,Personal Loan,Central,Not applicable,0
+C00863,21,41349.29,0.4173,0.0773,0,0,Card,East,Not applicable,0
+C00864,29,27378.72,0.3678,0.2239,0,0,Card,East,Not applicable,0
+C00865,48,31463.87,0.1538,0.5467,2,22,Personal Loan,West,Not applicable,0
+C00866,46,97578.72,0.1401,0.2,0,20,Card,East,Not applicable,0
+C00867,44,41128.1,0.4412,0.2875,4,18,Card,Central,Not applicable,0
+C00868,35,32816.49,0.4315,0.2756,2,11,Mortgage,West,Recovered,1
+C00869,64,76338.06,0.5103,0.4273,0,42,Card,Central,Not applicable,0
+C00870,67,65487.62,0.3233,0.3501,2,44,Card,West,Not applicable,0
+C00871,49,45535.62,0.4536,0.1976,2,22,Personal Loan,West,Not applicable,0
+C00872,58,87016.05,0.3325,0.5341,0,32,Personal Loan,East,Not applicable,0
+C00873,63,70956.58,0.4085,0.6634,0,35,Card,East,Not applicable,0
+C00874,42,48653.43,0.5711,0.2339,1,18,Card,North,Not applicable,0
+C00875,49,45252.19,0.4173,0.1949,3,15,Personal Loan,East,Not applicable,0
+C00876,62,41594.29,0.4976,0.2412,3,32,Mortgage,West,Not applicable,0
+C00877,61,75085.29,0.5611,0.3037,1,32,Personal Loan,North,Open,1
+C00878,21,30599.58,0.2933,0.5466,0,0,Card,West,Not applicable,0
+C00879,44,100628.08,0.3943,0.4066,0,15,Personal Loan,North,Not applicable,0
+C00880,60,37550.09,0.4869,0.3396,2,40,Card,Central,Not applicable,0
+C00881,61,10849.65,0.1838,0.4012,1,36,Personal Loan,North,Not applicable,0
+C00882,29,37067.89,0.2741,0.1078,0,5,Card,Central,Not applicable,0
+C00883,69,44546.13,0.6194,0.1368,2,49,Personal Loan,East,Not applicable,0
+C00884,49,24327.17,0.7381,0.4027,0,18,Card,North,Recovered,1
+C00885,63,14248.5,0.4743,0.3439,0,41,Mortgage,Central,Not applicable,0
+C00886,28,46614.43,0.3871,0.2781,1,5,Card,Central,Not applicable,0
+C00887,33,84755.78,0.3336,0.0795,2,7,Personal Loan,Central,Not applicable,0
+C00888,59,54283.59,0.2366,0.6175,2,37,Card,North,Not applicable,0
+C00889,25,26701.81,0.2206,0.2524,2,0,Card,North,Not applicable,0
+C00890,59,32315.16,0.1673,0.276,0,34,Card,Central,Not applicable,0
+C00891,50,34218.37,0.6782,0.1757,1,17,Personal Loan,West,Not applicable,0
+C00892,21,35788.32,0.4728,0.7238,3,1,Card,Central,Open,1
+C00893,52,50525.7,0.2265,0.5755,0,27,Personal Loan,North,Not applicable,0
+C00894,43,91237.08,0.5615,0.3544,1,21,Mortgage,Central,Not applicable,0
+C00895,66,41002.11,0.8419,0.5228,0,32,Card,North,Not applicable,0
+C00896,44,31877.95,0.2051,0.2586,0,15,Personal Loan,North,Not applicable,0
+C00897,60,67212.57,0.5992,0.6913,0,36,Mortgage,West,Not applicable,0
+C00898,26,23569.35,0.5773,0.1152,0,0,Card,Central,Not applicable,0
+C00899,35,40771.43,0.5765,0.3955,0,10,Card,North,Not applicable,0
+C00900,38,39413.28,0.5477,0.3442,1,6,Personal Loan,North,Not applicable,0
+C00901,35,37755.61,0.5163,0.1755,0,5,Mortgage,Central,Not applicable,0
+C00902,33,45301.02,0.6887,0.0344,1,8,Mortgage,East,Not applicable,0
+C00903,37,50450.0,0.5799,0.226,1,5,Mortgage,Central,Not applicable,0
+C00904,30,48066.89,0.3855,0.4685,0,0,Mortgage,North,Not applicable,0
+C00905,70,77304.92,0.4531,0.218,1,37,Personal Loan,North,Not applicable,0
+C00906,70,24959.67,0.4326,0.4037,3,43,Card,Central,Not applicable,0
+C00907,36,51409.86,0.7445,0.3903,1,5,Card,West,Not applicable,0
+C00908,31,45494.38,0.4923,0.3308,1,0,Personal Loan,East,Not applicable,0
+C00909,69,30292.06,0.392,0.0921,1,37,Personal Loan,East,Not applicable,0
+C00910,32,29872.47,0.2835,0.3094,2,3,Card,West,Recovered,1
+C00911,30,92980.86,0.5292,0.2669,0,5,Card,East,Not applicable,0
+C00912,48,78878.12,0.2436,0.7419,1,15,Card,West,Recovered,1
+C00913,32,61355.81,0.7486,0.731,3,11,Card,West,Not applicable,0
+C00914,49,24770.79,0.0612,0.2081,4,18,Card,North,Not applicable,0
+C00915,36,57061.07,0.8346,0.1391,0,4,Personal Loan,North,Not applicable,0
+C00916,62,28699.0,0.5765,0.1809,2,33,Personal Loan,East,Not applicable,0
+C00917,63,126453.05,0.7104,0.5055,3,33,Personal Loan,West,Not applicable,0
+C00918,35,55665.93,0.6033,0.1432,3,4,Card,West,Not applicable,0
+C00919,27,34069.06,0.7432,0.2423,2,2,Card,Central,Open,1
+C00920,54,77253.3,0.5109,0.4398,1,33,Mortgage,North,Not applicable,0
+C00921,36,,0.8158,0.2672,3,16,Card,West,Recovered,1
+C00922,29,86475.71,0.4782,0.4055,2,5,Personal Loan,Central,Not applicable,0
+C00923,66,58709.37,0.4882,0.3685,0,45,Personal Loan,West,Not applicable,0
+C00924,50,41684.48,0.5582,0.4572,1,19,Card,North,Not applicable,0
+C00925,51,69874.11,0.4175,0.222,2,20,Personal Loan,West,Not applicable,0
+C00926,36,122985.97,0.5194,0.1646,1,13,Personal Loan,Central,Recovered,1
+C00927,63,57855.09,0.915,0.5374,0,37,Card,West,Not applicable,0
+C00928,60,48019.21,0.5612,0.4166,0,33,Mortgage,East,Not applicable,0
+C00929,59,61273.1,0.5181,0.1644,2,27,Mortgage,Central,Not applicable,0
+C00930,62,60545.43,0.2567,0.3202,1,32,Card,North,Not applicable,0
+C00931,59,59059.72,0.8127,0.2832,1,38,Card,North,Not applicable,0
+C00932,65,,0.7353,0.2167,0,36,Mortgage,West,Not applicable,0
+C00933,39,68613.96,0.6411,0.3112,0,16,Card,East,Not applicable,0
+C00934,45,42745.28,0.0716,0.1374,1,20,Card,Central,Not applicable,0
+C00935,53,69656.75,0.351,0.188,0,29,Mortgage,East,Not applicable,0
+C00936,46,18446.12,0.2571,0.3288,0,15,Card,North,Not applicable,0
+C00937,55,45606.69,0.2698,0.1744,2,28,Mortgage,West,Open,1
+C00938,21,82249.48,0.9706,0.1269,1,0,Card,West,Recovered,1
+C00939,61,35638.06,0.4656,0.2175,0,35,Card,Central,Not applicable,0
+C00940,37,58933.91,0.5702,0.5951,2,6,Personal Loan,North,Recovered,1
+C00941,40,30840.28,0.1908,0.2752,1,16,Card,Central,Not applicable,0
+C00942,64,29773.24,0.2832,0.151,2,35,Personal Loan,North,Not applicable,0
+C00943,65,42373.54,0.1752,0.1906,2,32,Card,East,Not applicable,0
+C00944,23,64004.73,0.691,0.072,1,0,Card,West,Not applicable,0
+C00945,45,31428.89,0.222,0.4155,0,16,Personal Loan,West,Not applicable,0
+C00946,27,97303.37,0.2207,0.4371,1,0,Mortgage,East,Not applicable,0
+C00947,31,33823.63,0.724,0.2745,0,10,Mortgage,West,Not applicable,0
+C00948,28,53570.2,0.5534,0.5518,2,0,Personal Loan,West,Recovered,1
+C00949,62,141461.65,0.8225,0.3227,1,30,Mortgage,Central,Not applicable,0
+C00950,48,69147.24,0.6309,0.0487,1,28,Personal Loan,North,Open,1
+C00951,41,41284.42,0.351,0.613,0,8,Card,East,Not applicable,0
+C00952,63,68882.47,0.6898,0.2501,1,30,Card,West,Not applicable,0
+C00953,35,48083.22,0.7136,0.1531,1,3,Card,East,Not applicable,0
+C00954,40,35817.93,0.3631,0.2669,1,10,Mortgage,East,Not applicable,0
+C00955,36,73884.57,0.3467,0.5124,0,16,Mortgage,Central,Not applicable,0
+C00956,44,85346.26,0.2731,0.4014,2,21,Card,West,Not applicable,0
+C00957,45,81536.32,0.5707,0.2274,1,11,Card,West,Not applicable,0
+C00958,70,66284.0,0.6887,0.4832,2,39,Personal Loan,Central,Open,1
+C00959,66,42782.79,0.0293,0.1237,2,34,Card,East,Not applicable,0
+C00960,57,,0.5514,0.2553,3,33,Card,East,Not applicable,0
+C00961,67,26139.38,0.4219,0.1237,2,33,Personal Loan,North,Not applicable,0
+C00962,64,,0.6178,0.4483,0,36,Card,North,Not applicable,0
+C00963,36,78969.8,0.8073,0.5474,0,14,Card,East,Not applicable,0
+C00964,39,74082.91,0.6809,0.5013,2,17,Card,North,Not applicable,0
+C00965,68,43544.79,0.6159,0.4206,2,40,Mortgage,West,Not applicable,0
+C00966,33,67258.99,0.6756,0.4033,0,11,Card,Central,Not applicable,0
+C00967,28,29833.45,0.6013,0.0297,1,0,Card,East,Not applicable,0
+C00968,24,37388.11,0.7762,0.1182,0,0,Personal Loan,Central,Not applicable,0
+C00969,56,33108.95,0.7352,0.2331,1,34,Card,North,Not applicable,0
+C00970,26,70168.66,0.8165,0.1997,1,0,Personal Loan,East,Open,1
+C00971,51,41176.35,0.816,0.5207,2,24,Card,North,Not applicable,0
+C00972,27,52529.0,0.6,0.1068,1,0,Personal Loan,North,Open,1
+C00973,69,38462.61,0.6535,0.4536,0,40,Card,East,Not applicable,0
+C00974,70,67097.5,0.6504,0.5393,2,44,Mortgage,North,Not applicable,0
+C00975,27,40025.36,0.2695,0.298,0,0,Card,Central,Not applicable,0
+C00976,50,75400.94,0.5746,0.2177,1,27,Personal Loan,Central,Not applicable,0
+C00977,34,,0.8925,0.5314,1,13,Card,Central,Not applicable,0
+C00978,66,66864.09,0.0827,0.1934,3,33,Card,West,Not applicable,0
+C00979,43,38470.62,0.8459,0.2065,2,15,Card,North,Not applicable,0
+C00980,46,101931.1,0.3759,0.3135,0,24,Personal Loan,Central,Not applicable,0
+C00981,53,88503.83,0.2223,0.2992,2,32,Card,West,Not applicable,0
+C00982,51,75242.45,0.3852,0.1576,0,31,Card,North,Not applicable,0
+C00983,37,36427.05,0.3479,0.7046,1,3,Card,North,Not applicable,0
+C00984,45,56911.94,0.4822,0.2827,1,23,Card,North,Not applicable,0
+C00985,44,36740.52,0.4737,0.1468,1,10,Card,West,Not applicable,0
+C00986,59,72768.83,0.4242,0.5334,0,29,Mortgage,Central,Not applicable,0
+C00987,55,75082.58,0.3026,0.4382,1,28,Personal Loan,Central,Not applicable,0
+C00988,53,34250.94,0.2599,0.3897,1,29,Personal Loan,East,Not applicable,0
+C00989,35,16171.51,0.7452,0.6747,0,7,Card,West,Not applicable,0
+C00990,28,25682.82,0.524,0.1875,0,4,Card,East,Not applicable,0
+C00991,56,53035.72,0.3947,0.1863,1,32,Mortgage,North,Not applicable,0
+C00992,37,33016.59,0.2668,0.3573,0,16,Card,Central,Not applicable,0
+C00993,49,56606.13,0.2146,0.3419,1,27,Card,Central,Not applicable,0
+C00994,49,133077.67,0.4771,0.3778,2,22,Card,East,Not applicable,0
+C00995,68,57579.49,0.276,0.233,1,42,Personal Loan,West,Not applicable,0
+C00996,70,29143.93,0.7029,0.3796,3,50,Personal Loan,Central,Open,1
+C00997,57,54527.1,0.8887,0.3288,2,36,Card,North,Open,1
+C00998,40,100465.62,0.0736,0.0926,2,8,Card,Central,Not applicable,0
+C00999,21,67918.16,0.4353,0.4672,2,0,Card,Central,Not applicable,0
+C01000,58,49573.51,0.276,0.4578,3,27,Mortgage,West,Not applicable,0
+C01001,64,50409.72,0.3452,0.5032,1,38,Card,Central,Not applicable,0
+C01002,25,67782.11,0.8283,0.3416,1,5,Personal Loan,West,Open,1
+C01003,31,51864.6,0.5787,0.3719,1,9,Card,East,Not applicable,0
+C01004,56,73092.46,0.3876,0.2399,1,36,Mortgage,Central,Not applicable,0
+C01005,51,71855.56,0.8425,0.3485,1,19,Mortgage,North,Not applicable,0
+C01006,52,76455.86,0.7748,0.1001,1,22,Personal Loan,West,Not applicable,0
+C01007,38,51256.39,0.6686,0.1638,0,10,Card,West,Not applicable,0
+C01008,59,47442.93,0.2788,0.0765,2,28,Card,North,Not applicable,0
+C01009,55,42676.51,0.4138,0.5518,0,22,Personal Loan,North,Not applicable,0
+C01010,36,44334.95,0.2506,0.3763,1,6,Personal Loan,Central,Not applicable,0
+C01011,56,84258.16,0.4648,0.2442,1,31,Card,West,Not applicable,0
+C01012,49,32523.01,0.7178,0.1929,2,23,Mortgage,Central,Not applicable,0
+C01013,26,27038.76,0.347,0.3753,0,0,Personal Loan,West,Recovered,1
+C01014,43,70744.37,0.5374,0.1891,1,10,Mortgage,West,Not applicable,0
+C01015,54,95263.23,0.3953,0.1947,1,20,Card,North,Not applicable,0
+C01016,49,37336.29,0.0316,0.4991,2,18,Personal Loan,Central,Not applicable,0
+C01017,56,57379.44,0.8506,0.3349,2,30,Card,North,Open,1
+C01018,38,49015.45,0.9413,0.5004,2,12,Card,North,Recovered,1
+C01019,27,53314.04,0.23,0.3436,1,0,Mortgage,East,Not applicable,0
+C01020,33,59001.56,0.7777,0.3816,1,0,Personal Loan,North,Not applicable,0
+C01021,52,42138.81,0.8863,0.4571,0,28,Card,North,Not applicable,0
+C01022,28,41127.47,0.7058,0.5684,1,0,Card,West,Not applicable,0
+C01023,62,26417.05,0.4091,0.2569,1,41,Personal Loan,East,Not applicable,0
+C01024,51,66639.84,0.2443,0.3673,0,19,Personal Loan,West,Not applicable,0
+C01025,22,26054.66,0.1802,0.149,1,0,Personal Loan,West,Not applicable,0
+C01026,26,60012.14,0.819,0.2541,0,0,Card,North,Not applicable,0
+C01027,47,56284.42,0.2185,0.5305,2,19,Personal Loan,West,Not applicable,0
+C01028,67,77043.46,0.7584,0.3851,2,47,Personal Loan,East,Not applicable,0
+C01029,43,27676.26,0.2863,0.2772,1,15,Card,West,Not applicable,0
+C01030,54,38041.62,0.2432,0.3378,0,32,Personal Loan,North,Not applicable,0
+C01031,33,24698.12,0.3002,0.6276,1,8,Personal Loan,East,Not applicable,0
+C01032,21,44544.73,0.2818,0.3141,0,0,Card,North,Not applicable,0
+C01033,67,61756.11,0.4554,0.3217,0,39,Card,North,Not applicable,0
+C01034,56,48287.48,0.4349,0.4309,0,27,Card,West,Recovered,1
+C01035,38,30620.77,0.1986,0.3642,1,15,Card,Central,Not applicable,0
+C01036,52,62307.84,0.3537,0.4598,1,25,Card,East,Not applicable,0
+C01037,34,14819.37,0.4136,0.0941,3,2,Personal Loan,East,Not applicable,0
+C01038,44,73483.97,0.4464,0.542,1,11,Card,West,Not applicable,0
+C01039,35,43873.43,0.3009,0.2773,1,15,Card,West,Not applicable,0
+C01040,68,34327.21,0.6032,0.4296,1,38,Card,Central,Not applicable,0
+C01041,22,47522.7,0.113,0.2334,2,0,Mortgage,Central,Not applicable,0
+C01042,65,43978.31,0.1322,0.3339,1,40,Card,Central,Not applicable,0
+C01043,46,61103.04,0.4566,0.1638,1,22,Card,East,Not applicable,0
+C01044,57,65158.86,0.3416,0.3133,3,27,Personal Loan,East,Not applicable,0
+C01045,65,27183.09,0.839,0.1325,1,33,Card,Central,Not applicable,0
+C01046,65,38082.62,0.7923,0.2596,1,34,Personal Loan,West,Not applicable,0
+C01047,32,,0.2469,0.6362,1,2,Personal Loan,Central,Recovered,1
+C01048,61,59003.52,0.2636,0.2781,0,34,Card,North,Not applicable,0
+C01049,51,38467.19,0.3214,0.1156,2,17,Card,West,Not applicable,0
+C01050,44,60334.43,0.471,0.3944,1,18,Personal Loan,West,Not applicable,0
+C01051,47,43666.85,0.3309,0.2881,1,16,Card,East,Not applicable,0
+C01052,60,24162.06,0.5855,0.2013,1,33,Personal Loan,North,Not applicable,0
+C01053,59,77995.97,0.6438,0.5526,2,33,Card,North,Not applicable,0
+C01054,25,55742.2,0.8697,0.1687,2,0,Mortgage,Central,Recovered,1
+C01055,27,42495.01,0.3052,0.1092,2,0,Mortgage,North,Not applicable,0
+C01056,37,30555.89,0.4417,0.3762,0,11,Card,West,Open,1
+C01057,36,45838.79,0.8712,0.4368,0,3,Personal Loan,West,Not applicable,0
+C01058,69,39722.74,0.7114,0.2441,0,37,Card,North,Not applicable,0
+C01059,47,50486.11,0.6755,0.2959,0,19,Card,West,Open,1
+C01060,66,26428.19,0.691,0.0741,1,37,Personal Loan,Central,Not applicable,0
+C01061,70,65901.14,0.3215,0.5994,1,38,Personal Loan,West,Not applicable,0
+C01062,53,27172.9,0.0645,0.0549,0,29,Card,West,Not applicable,0
+C01063,25,26196.21,0.2813,0.1456,1,0,Card,North,Not applicable,0
+C01064,26,35534.06,0.4367,0.3172,4,3,Card,West,Not applicable,0
+C01065,65,28347.06,0.5966,0.5368,1,41,Card,Central,Not applicable,0
+C01066,24,30805.2,0.5739,0.2884,0,1,Card,North,Not applicable,0
+C01067,29,57048.78,0.578,0.275,2,0,Personal Loan,West,Recovered,1
+C01068,33,35086.62,0.7891,0.289,1,6,Card,West,Not applicable,0
+C01069,68,36854.59,0.4107,0.2094,4,46,Mortgage,East,Not applicable,0
+C01070,55,42688.04,0.5045,0.4667,2,25,Personal Loan,North,Not applicable,0
+C01071,24,85062.68,0.3594,0.1867,1,0,Card,East,Not applicable,0
+C01072,49,52734.42,0.3509,0.2233,2,16,Card,West,Not applicable,0
+C01073,69,53631.67,0.1349,0.1475,1,36,Personal Loan,North,Not applicable,0
+C01074,60,30773.27,0.6171,0.3052,3,39,Personal Loan,Central,Open,1
+C01075,63,107988.46,0.8914,0.4275,0,39,Card,East,Not applicable,0
+C01076,21,58206.11,0.4465,0.3902,2,0,Mortgage,West,Not applicable,0
+C01077,35,28714.11,0.4793,0.393,1,8,Card,East,Not applicable,0
+C01078,66,45148.1,0.566,0.4377,1,35,Mortgage,East,Not applicable,0
+C01079,69,48857.99,0.3183,0.3111,1,44,Mortgage,West,Not applicable,0
+C01080,50,50577.23,0.5333,0.0952,1,16,Personal Loan,Central,Not applicable,0
+C01081,49,63713.08,0.2191,0.4751,0,22,Personal Loan,Central,Not applicable,0
+C01082,40,69431.31,0.7271,0.1704,0,11,Personal Loan,East,Not applicable,0
+C01083,37,22390.93,0.0801,0.1809,1,14,Card,Central,Not applicable,0
+C01084,23,34808.04,0.5495,0.4756,3,2,Personal Loan,North,Open,1
+C01085,42,50323.6,0.7184,0.14,2,22,Card,Central,Not applicable,0
+C01086,38,61471.8,0.5059,0.5814,1,8,Personal Loan,West,Not applicable,0
+C01087,32,33097.01,0.6009,0.0912,0,11,Card,East,Not applicable,0
+C01088,62,41562.58,0.1563,0.5424,1,32,Mortgage,Central,Not applicable,0
+C01089,48,146990.45,0.6056,0.5028,1,20,Personal Loan,West,Not applicable,0
+C01090,29,29720.75,0.881,0.0634,1,0,Personal Loan,North,Not applicable,0
+C01091,58,63556.29,0.1849,0.0807,2,32,Card,West,Not applicable,0
+C01092,30,21103.18,0.5743,0.2528,0,4,Personal Loan,North,Not applicable,0
+C01093,24,61505.57,0.5002,0.1275,2,0,Personal Loan,Central,Not applicable,0
+C01094,48,63782.91,0.5426,0.1835,3,20,Card,West,Not applicable,0
+C01095,31,73839.13,0.5157,0.1094,1,0,Card,Central,Not applicable,0
+C01096,25,40940.07,0.4654,0.3635,2,4,Mortgage,North,Recovered,1
+C01097,52,65356.55,0.3605,0.185,0,31,Personal Loan,West,Not applicable,0
+C01098,68,37609.77,0.1448,0.3298,0,44,Card,West,Not applicable,0
+C01099,32,30464.45,0.2389,0.2515,2,6,Card,East,Not applicable,0
+C01100,38,31241.37,0.6503,0.1513,1,14,Personal Loan,Central,Not applicable,0
+C01101,57,54059.71,0.3126,0.2172,0,32,Card,East,Not applicable,0
+C01102,70,35426.55,0.4861,0.2006,2,38,Personal Loan,West,Recovered,1
+C01103,70,73126.42,0.157,0.3517,0,43,Personal Loan,North,Not applicable,0
+C01104,32,55519.08,0.2771,0.2393,2,4,Personal Loan,North,Not applicable,0
+C01105,35,52670.78,0.5229,0.5363,1,10,Card,North,Not applicable,0
+C01106,50,37441.02,0.4319,0.283,1,17,Personal Loan,North,Not applicable,0
+C01107,47,62756.58,0.7014,0.4143,0,20,Mortgage,East,Not applicable,0
+C01108,51,76335.92,0.4445,0.3828,0,21,Personal Loan,North,Not applicable,0
+C01109,66,42581.26,0.1182,0.1119,1,39,Mortgage,Central,Not applicable,0
+C01110,39,93374.53,0.1886,0.1717,2,18,Personal Loan,East,Not applicable,0
+C01111,34,65156.49,0.396,0.1263,4,0,Personal Loan,Central,Not applicable,0
+C01112,49,36212.28,0.2665,0.0407,1,17,Card,Central,Not applicable,0
+C01113,52,57369.1,0.5008,0.1442,1,28,Personal Loan,East,Recovered,1
+C01114,35,20229.29,0.5107,0.2697,3,3,Personal Loan,North,Recovered,1
+C01115,40,55528.85,0.0381,0.4376,1,19,Card,North,Not applicable,0
+C01116,31,48720.21,0.5023,0.5709,0,9,Card,East,Not applicable,0
+C01117,52,86172.79,0.6787,0.4995,0,28,Personal Loan,West,Not applicable,0
+C01118,55,80421.46,0.5263,0.0806,2,29,Card,West,Not applicable,0
+C01119,52,39003.53,0.4618,0.3852,0,31,Personal Loan,East,Not applicable,0
+C01120,63,81256.36,0.6472,0.252,1,32,Card,North,Not applicable,0
+C01121,41,57611.81,0.5478,0.1126,0,12,Card,North,Not applicable,0
+C01122,22,24460.7,0.4611,0.2894,1,0,Mortgage,North,Not applicable,0
+C01123,32,57903.68,0.5041,0.5658,1,4,Card,West,Not applicable,0
+C01124,70,65028.84,0.5026,0.3037,1,44,Personal Loan,Central,Not applicable,0
+C01125,63,33640.96,0.1439,0.2625,1,39,Mortgage,West,Not applicable,0
+C01126,62,67086.37,0.4825,0.2947,1,42,Mortgage,West,Not applicable,0
+C01127,27,29016.8,0.696,0.205,0,3,Personal Loan,North,Not applicable,0
+C01128,62,48016.69,0.5789,0.2096,2,30,Mortgage,East,Not applicable,0
+C01129,28,75109.3,0.4161,0.1537,0,0,Personal Loan,West,Not applicable,0
+C01130,51,78079.78,0.4932,0.1898,1,25,Personal Loan,North,Not applicable,0
+C01131,35,118053.89,0.5963,0.298,1,12,Card,Central,Not applicable,0
+C01132,40,26578.02,0.63,0.3011,1,15,Personal Loan,Central,Not applicable,0
+C01133,69,34631.89,0.3764,0.3961,0,44,Personal Loan,North,Not applicable,0
+C01134,57,61886.8,0.5519,0.5704,3,23,Card,North,Not applicable,0
+C01135,67,32915.33,0.7119,0.3575,0,33,Mortgage,Central,Recovered,1
+C01136,41,29033.09,0.6923,0.33,1,10,Mortgage,West,Recovered,1
+C01137,55,21224.97,0.2028,0.4271,0,24,Card,North,Not applicable,0
+C01138,29,69136.41,0.7708,0.6497,0,7,Mortgage,East,Not applicable,0
+C01139,37,28856.44,0.4352,0.0977,2,6,Mortgage,West,Not applicable,0
+C01140,62,62015.5,0.652,0.3262,0,29,Card,Central,Not applicable,0
+C01141,45,56356.97,0.2606,0.549,3,13,Personal Loan,West,Not applicable,0
+C01142,41,38608.79,0.8077,0.4228,3,17,Personal Loan,East,Recovered,1
+C01143,36,41085.44,0.5654,0.3784,0,8,Mortgage,East,Not applicable,0
+C01144,45,39537.27,0.2955,0.5305,1,24,Card,East,Not applicable,0
+C01145,47,66888.25,0.0527,0.0659,3,24,Personal Loan,West,Not applicable,0
+C01146,66,31638.7,0.5082,0.3173,0,35,Card,East,Not applicable,0
+C01147,23,49570.81,0.8733,0.2343,0,0,Mortgage,North,Not applicable,0
+C01148,45,28594.66,0.3342,0.049,0,20,Card,Central,Not applicable,0
+C01149,35,30970.29,0.3256,0.0766,0,1,Personal Loan,East,Not applicable,0
+C01150,46,42597.21,0.0389,0.3068,0,12,Card,East,Not applicable,0
+C01151,63,47975.71,0.2096,0.2881,0,39,Card,West,Not applicable,0
+C01152,62,48737.81,0.9255,0.2255,3,33,Card,Central,Not applicable,0
+C01153,28,164808.24,0.811,0.6268,0,3,Mortgage,North,Open,1
+C01154,59,41594.57,0.687,0.4982,1,32,Card,Central,Not applicable,0
+C01155,58,53263.69,0.3931,0.5566,0,37,Personal Loan,North,Not applicable,0
+C01156,61,31453.56,0.1887,0.15,4,27,Mortgage,West,Not applicable,0
+C01157,33,47336.01,0.6492,0.2551,0,12,Card,East,Not applicable,0
+C01158,29,19212.63,0.8758,0.4893,1,3,Card,West,Recovered,1
+C01159,58,33358.43,0.3221,0.5946,1,37,Personal Loan,West,Open,1
+C01160,52,29455.45,0.4207,0.244,1,28,Personal Loan,Central,Not applicable,0
+C01161,38,50037.47,0.5961,0.2999,0,9,Personal Loan,Central,Recovered,1
+C01162,65,35368.78,0.5766,0.5176,0,40,Mortgage,Central,Not applicable,0
+C01163,66,52028.75,0.8953,0.342,1,44,Mortgage,East,Not applicable,0
+C01164,26,30617.66,0.2981,0.4068,1,0,Card,Central,Not applicable,0
+C01165,70,39506.02,0.57,0.5181,3,41,Mortgage,West,Recovered,1
+C01166,31,26414.52,0.3667,0.2672,1,0,Mortgage,West,Open,1
+C01167,30,40999.23,0.8719,0.5425,0,1,Card,Central,Not applicable,0
+C01168,24,59297.02,0.6933,0.2363,1,2,Personal Loan,West,Not applicable,0
+C01169,60,58180.76,0.894,0.1537,2,31,Mortgage,Central,Not applicable,0
+C01170,30,59465.43,0.3864,0.0857,3,4,Card,North,Not applicable,0
+C01171,67,48357.96,0.3926,0.3197,3,44,Card,West,Not applicable,0
+C01172,45,56947.5,0.3762,0.1826,1,14,Personal Loan,North,Recovered,1
+C01173,30,65409.38,0.3888,0.2269,0,9,Personal Loan,Central,Not applicable,0
+C01174,22,51026.85,0.2568,0.0187,1,0,Card,East,Not applicable,0
+C01175,62,66075.29,0.3935,0.3241,1,40,Card,East,Not applicable,0
+C01176,40,15716.96,0.2595,0.2969,1,19,Card,East,Not applicable,0
+C01177,49,,0.4089,0.2608,1,24,Personal Loan,North,Not applicable,0
+C01178,41,73159.55,0.3756,0.4815,0,19,Personal Loan,West,Not applicable,0
+C01179,60,49561.36,0.6083,0.2745,3,37,Card,North,Not applicable,0
+C01180,56,45478.12,0.52,0.0653,0,24,Card,North,Open,1
+C01181,57,61622.83,0.2771,0.2474,1,27,Card,East,Not applicable,0
+C01182,48,43886.25,0.2691,0.2217,1,14,Card,East,Not applicable,0
+C01183,68,28584.45,0.3867,0.4243,2,47,Mortgage,Central,Not applicable,0
+C01184,57,80864.27,0.7877,0.0842,0,33,Card,Central,Not applicable,0
+C01185,28,85854.71,0.7582,0.0685,1,0,Personal Loan,West,Not applicable,0
+C01186,41,128031.98,0.4942,0.4666,2,13,Card,Central,Not applicable,0
+C01187,29,51345.17,0.3587,0.3585,1,0,Card,North,Not applicable,0
+C01188,46,47039.93,0.3463,0.1261,1,17,Card,West,Not applicable,0
+C01189,49,24029.38,0.3276,0.2573,2,17,Card,Central,Not applicable,0
+C01190,60,31666.75,0.7998,0.2374,2,34,Card,Central,Not applicable,0
+C01191,25,93627.02,0.5835,0.1536,2,0,Card,West,Not applicable,0
+C01192,58,58520.47,0.132,0.2342,1,35,Card,West,Not applicable,0
+C01193,32,120951.44,0.4918,0.4397,4,6,Mortgage,North,Not applicable,0
+C01194,64,45583.25,0.7766,0.357,2,33,Card,North,Recovered,1
+C01195,68,52504.88,0.3405,0.5768,1,34,Personal Loan,West,Not applicable,0
+C01196,69,56912.19,0.3128,0.2118,1,49,Card,North,Not applicable,0
+C01197,69,55300.17,0.623,0.5606,0,49,Mortgage,East,Not applicable,0
+C01198,48,56318.45,0.494,0.2857,0,23,Card,West,Not applicable,0
+C01199,49,59732.89,0.3374,0.1406,3,21,Personal Loan,West,Not applicable,0
+C01200,66,78718.58,0.1106,0.1337,0,38,Personal Loan,West,Not applicable,0
+C01201,23,26720.05,0.1044,0.5538,3,2,Personal Loan,West,Not applicable,0
+C01202,69,123862.05,0.6322,0.3099,0,35,Card,East,Not applicable,0
+C01203,66,32588.72,0.3886,0.1578,0,36,Personal Loan,Central,Not applicable,0
+C01204,56,88384.72,0.5324,0.4047,1,30,Card,Central,Not applicable,0
+C01205,47,50839.89,0.6362,0.0544,3,13,Personal Loan,North,Not applicable,0
+C01206,25,118219.43,0.3674,0.2456,2,0,Personal Loan,Central,Not applicable,0
+C01207,59,41957.63,0.3208,0.4605,4,31,Personal Loan,East,Not applicable,0
+C01208,48,31955.59,0.5557,0.2709,2,18,Card,East,Not applicable,0
+C01209,61,103465.72,0.0766,0.4445,0,41,Personal Loan,East,Not applicable,0
+C01210,29,90400.53,0.6424,0.2294,1,1,Card,West,Not applicable,0
+C01211,50,37620.28,0.4035,0.2862,1,28,Personal Loan,West,Not applicable,0
+C01212,69,65267.76,0.5994,0.159,1,38,Card,East,Not applicable,0
+C01213,53,27008.44,0.5348,0.377,2,19,Personal Loan,East,Open,1
+C01214,60,51557.33,0.3348,0.1734,0,36,Mortgage,Central,Recovered,1
+C01215,61,31991.61,0.7305,0.2274,1,36,Personal Loan,West,Recovered,1
+C01216,65,25793.92,0.6261,0.0466,1,41,Card,East,Not applicable,0
+C01217,27,33025.03,0.4015,0.1284,2,0,Card,East,Not applicable,0
+C01218,51,18292.67,0.3409,0.2537,2,23,Mortgage,East,Not applicable,0
+C01219,21,41729.52,0.3425,0.5543,0,0,Mortgage,Central,Not applicable,0
+C01220,38,100276.91,0.5687,0.5701,1,16,Card,West,Not applicable,0
+C01221,57,49480.36,0.3896,0.0864,1,33,Mortgage,North,Not applicable,0
+C01222,43,74915.45,0.5991,0.1062,0,18,Card,Central,Not applicable,0
+C01223,22,32884.65,0.2844,0.1505,0,0,Card,North,Not applicable,0
+C01224,34,67385.21,0.8257,0.3722,1,10,Personal Loan,West,Not applicable,0
+C01225,54,36861.07,0.2524,0.1161,1,24,Card,East,Not applicable,0
+C01226,54,81635.17,0.7997,0.1634,0,25,Card,West,Not applicable,0
+C01227,63,33117.06,0.1775,0.1218,0,38,Personal Loan,Central,Not applicable,0
+C01228,31,36702.72,0.3465,0.4109,0,2,Personal Loan,West,Not applicable,0
+C01229,59,96299.76,0.7832,0.3179,1,36,Card,West,Not applicable,0
+C01230,22,79202.67,0.3736,0.1641,2,0,Mortgage,North,Not applicable,0
+C01231,32,71769.63,0.6637,0.0191,0,0,Personal Loan,North,Not applicable,0
+C01232,67,35469.01,0.3264,0.4171,2,39,Mortgage,North,Not applicable,0
+C01233,24,37504.52,0.5537,0.0642,1,4,Card,North,Open,1
+C01234,43,46823.06,0.4369,0.3701,1,22,Mortgage,Central,Not applicable,0
+C01235,59,89303.36,0.4006,0.276,1,37,Card,East,Not applicable,0
+C01236,42,28470.25,0.3897,0.1815,2,11,Personal Loan,Central,Not applicable,0
+C01237,49,37068.85,0.3849,0.2431,0,29,Card,Central,Not applicable,0
+C01238,32,16851.24,0.4363,0.2899,1,0,Personal Loan,West,Not applicable,0
+C01239,63,54794.68,0.7357,0.3289,3,39,Card,West,Not applicable,0
+C01240,44,55203.37,0.6837,0.4599,0,15,Card,Central,Not applicable,0
+C01241,43,94495.48,0.6879,0.2361,0,12,Card,Central,Not applicable,0
+C01242,58,44830.67,0.4792,0.4546,2,24,Card,West,Not applicable,0
+C01243,26,19480.36,0.5914,0.1886,4,0,Card,North,Open,1
+C01244,51,88147.63,0.27,0.2309,2,25,Mortgage,North,Not applicable,0
+C01245,36,54122.29,0.63,0.1482,0,16,Personal Loan,North,Open,1
+C01246,29,123924.74,0.3926,0.5615,2,8,Personal Loan,Central,Not applicable,0
+C01247,60,28548.5,0.5971,0.9034,0,37,Mortgage,North,Not applicable,0
+C01248,30,46213.39,0.3894,0.2484,1,0,Card,North,Not applicable,0
+C01249,63,76386.45,0.1469,0.5781,0,30,Card,Central,Not applicable,0
+C01250,59,47458.02,0.6075,0.1736,0,30,Personal Loan,Central,Not applicable,0
+C01251,63,70361.61,0.699,0.5292,0,38,Card,West,Not applicable,0
+C01252,22,47247.0,0.8069,0.5479,0,0,Personal Loan,North,Open,1
+C01253,22,19648.75,0.4225,0.2722,2,0,Card,Central,Not applicable,0
+C01254,50,151231.0,0.4611,0.6094,0,18,Personal Loan,West,Not applicable,0
+C01255,26,30579.34,0.0819,0.2956,0,0,Card,North,Not applicable,0
+C01256,64,51299.3,0.7391,0.3969,1,44,Card,Central,Open,1
+C01257,26,32274.12,0.177,0.3458,0,0,Card,East,Not applicable,0
+C01258,45,25013.8,0.6485,0.1014,2,14,Personal Loan,North,Open,1
+C01259,70,39293.73,0.4293,0.4823,1,47,Card,North,Not applicable,0
+C01260,52,94553.07,0.7233,0.0949,0,31,Mortgage,Central,Not applicable,0
+C01261,34,74834.17,0.7372,0.4096,0,13,Personal Loan,West,Open,1
+C01262,64,42771.84,0.6609,0.0989,3,31,Personal Loan,West,Not applicable,0
+C01263,35,30238.81,0.4882,0.225,1,8,Mortgage,East,Not applicable,0
+C01264,44,38808.89,0.3555,0.4119,0,10,Card,North,Not applicable,0
+C01265,60,53010.96,0.5562,0.7132,2,27,Personal Loan,West,Not applicable,0
+C01266,46,54506.5,0.7769,0.0653,0,23,Card,East,Not applicable,0
+C01267,24,22746.18,0.8737,0.3719,1,2,Card,West,Not applicable,0
+C01268,30,53624.17,0.6685,0.0767,1,5,Card,East,Not applicable,0
+C01269,59,44849.25,0.1948,0.5359,0,38,Card,North,Recovered,1
+C01270,61,16659.95,0.4637,0.7802,2,40,Card,Central,Not applicable,0
+C01271,34,49806.55,0.1244,0.3758,3,8,Card,East,Not applicable,0
+C01272,38,95233.24,0.7798,0.6021,1,6,Card,North,Not applicable,0
+C01273,54,64897.33,0.1953,0.3834,2,32,Personal Loan,East,Not applicable,0
+C01274,47,45213.55,0.4407,0.3447,1,22,Card,West,Not applicable,0
+C01275,58,50815.05,0.1514,0.0862,3,33,Mortgage,Central,Not applicable,0
+C01276,38,37793.27,0.2692,0.1586,2,4,Card,East,Not applicable,0
+C01277,32,28251.27,0.7261,0.2628,1,5,Card,North,Recovered,1
+C01278,30,48601.62,0.8264,0.2855,2,2,Card,Central,Not applicable,0
+C01279,53,28653.24,0.7757,0.1813,2,31,Personal Loan,Central,Not applicable,0
+C01280,44,106320.42,0.5292,0.462,0,12,Card,West,Not applicable,0
+C01281,58,98116.68,0.5326,0.304,1,31,Personal Loan,Central,Not applicable,0
+C01282,47,50707.52,0.6861,0.0659,1,16,Mortgage,East,Not applicable,0
+C01283,50,52590.55,0.5036,0.2259,2,23,Personal Loan,West,Not applicable,0
+C01284,59,44078.81,0.6653,0.3946,2,32,Card,North,Not applicable,0
+C01285,24,51481.08,0.2933,0.5464,2,3,Personal Loan,East,Not applicable,0
+C01286,25,40285.82,0.5965,0.4231,2,0,Card,Central,Recovered,1
+C01287,29,32981.37,0.1638,0.2172,2,9,Card,West,Not applicable,0
+C01288,22,22154.12,0.3546,0.4779,2,0,Personal Loan,Central,Not applicable,0
+C01289,58,54911.82,0.6816,0.1895,2,26,Card,Central,Not applicable,0
+C01290,30,40587.27,0.7901,0.2805,2,1,Card,North,Recovered,1
+C01291,38,107043.16,0.3382,0.0548,1,18,Mortgage,Central,Not applicable,0
+C01292,34,38782.9,0.5243,0.4026,2,13,Card,East,Not applicable,0
+C01293,62,113290.86,0.6935,0.6897,0,35,Personal Loan,North,Recovered,1
+C01294,52,85414.77,0.7642,0.7249,0,18,Card,East,Not applicable,0
+C01295,63,56670.02,0.3706,0.2591,2,42,Personal Loan,North,Not applicable,0
+C01296,50,20596.24,0.4416,0.186,0,22,Personal Loan,West,Open,1
+C01297,60,25255.18,0.4915,0.2605,1,35,Mortgage,North,Not applicable,0
+C01298,70,40171.87,0.795,0.0812,0,40,Personal Loan,West,Not applicable,0
+C01299,22,100702.76,0.7151,0.1641,0,0,Personal Loan,Central,Not applicable,0
+C01300,55,40806.89,0.3933,0.2143,2,28,Personal Loan,West,Not applicable,0
+C01301,59,81681.81,0.6125,0.2147,1,27,Personal Loan,North,Not applicable,0
+C01302,70,30375.22,0.7798,0.5317,0,49,Mortgage,West,Not applicable,0
+C01303,30,39590.2,0.8034,0.2524,0,2,Card,East,Not applicable,0
+C01304,41,83947.72,0.6208,0.1189,1,21,Personal Loan,North,Recovered,1
+C01305,39,58083.06,0.2575,0.1497,1,6,Personal Loan,West,Not applicable,0
+C01306,46,29477.82,0.3094,0.352,1,22,Card,North,Not applicable,0
+C01307,33,47871.95,0.5408,0.5435,2,6,Mortgage,Central,Not applicable,0
+C01308,58,48359.92,0.4964,0.5025,1,37,Card,Central,Not applicable,0
+C01309,41,72761.39,0.7354,0.3009,1,14,Personal Loan,Central,Recovered,1
+C01310,56,32092.58,0.3172,0.2689,2,23,Personal Loan,East,Not applicable,0
+C01311,49,86598.29,0.1331,0.296,1,18,Personal Loan,East,Not applicable,0
+C01312,62,69445.44,0.484,0.4633,1,37,Card,Central,Not applicable,0
+C01313,36,43186.59,0.6767,0.4069,2,11,Card,East,Open,1
+C01314,40,52551.28,0.5805,0.3319,2,13,Card,East,Not applicable,0
+C01315,36,108128.15,0.1057,0.2853,0,8,Personal Loan,West,Not applicable,0
+C01316,48,50181.5,0.6614,0.2787,3,24,Personal Loan,West,Recovered,1
+C01317,48,18731.31,0.3944,0.2617,1,23,Card,East,Not applicable,0
+C01318,42,76843.4,0.6071,0.3481,0,20,Mortgage,East,Not applicable,0
+C01319,38,29412.37,0.5188,0.1282,0,5,Personal Loan,East,Not applicable,0
+C01320,41,37088.85,0.3242,0.0259,2,9,Personal Loan,North,Not applicable,0
+C01321,32,23195.31,0.1241,0.2131,2,0,Personal Loan,North,Not applicable,0
+C01322,54,85761.84,0.3618,0.3459,1,25,Mortgage,Central,Not applicable,0
+C01323,41,46740.33,0.189,0.4036,2,15,Mortgage,West,Not applicable,0
+C01324,53,61132.88,0.3908,0.2559,1,24,Personal Loan,Central,Not applicable,0
+C01325,64,51152.27,0.4591,0.3011,0,37,Card,East,Not applicable,0
+C01326,61,38652.57,0.2202,0.5894,0,33,Mortgage,North,Not applicable,0
+C01327,47,88652.35,0.1962,0.6479,1,25,Mortgage,Central,Not applicable,0
+C01328,23,49426.41,0.2078,0.048,3,0,Card,North,Not applicable,0
+C01329,70,20072.33,0.8185,0.5927,1,42,Card,East,Not applicable,0
+C01330,47,36141.87,0.6496,0.4247,4,15,Personal Loan,North,Not applicable,0
+C01331,67,38605.49,0.6502,0.7863,0,39,Card,Central,Not applicable,0
+C01332,49,60901.94,0.2515,0.2593,1,21,Personal Loan,Central,Not applicable,0
+C01333,58,34161.64,0.1732,0.6002,0,31,Personal Loan,Central,Not applicable,0
+C01334,36,85831.77,0.3365,0.185,2,5,Card,West,Not applicable,0
+C01335,38,42625.85,0.6162,0.1676,0,14,Card,West,Not applicable,0
+C01336,57,41739.4,0.2599,0.3789,1,30,Card,West,Not applicable,0
+C01337,57,41018.25,0.5475,0.2315,0,24,Card,North,Not applicable,0
+C01338,61,87889.8,0.5229,0.097,1,38,Personal Loan,East,Not applicable,0
+C01339,30,98324.81,0.0826,0.2341,2,6,Personal Loan,North,Not applicable,0
+C01340,42,54675.49,0.655,0.4064,2,17,Card,North,Not applicable,0
+C01341,36,54428.41,0.2477,0.3195,0,8,Card,North,Not applicable,0
+C01342,50,39922.67,0.7514,0.6711,3,21,Personal Loan,North,Not applicable,0
+C01343,57,42510.45,0.6537,0.3735,0,23,Personal Loan,West,Not applicable,0
+C01344,62,58314.97,0.4506,0.0963,0,37,Personal Loan,North,Not applicable,0
+C01345,50,92071.9,0.8034,0.2734,2,17,Personal Loan,North,Not applicable,0
+C01346,22,,0.808,0.2984,2,0,Card,West,Open,1
+C01347,44,44121.78,0.7803,0.2243,4,22,Personal Loan,Central,Open,1
+C01348,31,53691.52,0.5945,0.1969,1,2,Personal Loan,West,Not applicable,0
+C01349,28,63454.63,0.5634,0.2524,1,0,Mortgage,East,Not applicable,0
+C01350,36,54963.74,0.4145,0.3871,1,11,Personal Loan,North,Not applicable,0
+C01351,40,35447.97,0.3023,0.0613,2,16,Card,East,Not applicable,0
+C01352,68,130505.47,0.1787,0.1131,0,44,Personal Loan,Central,Not applicable,0
+C01353,39,51326.92,0.1594,0.1407,1,10,Card,West,Not applicable,0
+C01354,25,43916.87,0.7419,0.1821,0,1,Card,Central,Not applicable,0
+C01355,38,25149.54,0.7157,0.3947,1,6,Card,Central,Open,1
+C01356,48,57674.15,0.3233,0.3858,1,18,Mortgage,Central,Not applicable,0
+C01357,55,91389.68,0.1576,0.0748,0,33,Card,Central,Not applicable,0
+C01358,25,57431.28,0.3173,0.2471,0,4,Card,Central,Not applicable,0
+C01359,59,118821.14,0.2886,0.2467,1,26,Mortgage,East,Not applicable,0
+C01360,45,63837.9,0.7627,0.43,1,15,Card,North,Not applicable,0
+C01361,63,28450.33,0.5262,0.1816,2,41,Mortgage,North,Not applicable,0
+C01362,42,50441.67,0.7203,0.3088,1,16,Card,North,Not applicable,0
+C01363,34,34514.24,0.2879,0.4113,0,13,Personal Loan,North,Not applicable,0
+C01364,35,57431.0,0.2593,0.62,0,1,Personal Loan,East,Not applicable,0
+C01365,58,53385.31,0.7165,0.5101,0,35,Personal Loan,Central,Not applicable,0
+C01366,39,73699.68,0.446,0.1445,0,19,Card,Central,Not applicable,0
+C01367,50,56650.31,0.0694,0.3482,2,26,Personal Loan,North,Not applicable,0
+C01368,36,45129.49,0.8615,0.34,1,12,Personal Loan,North,Not applicable,0
+C01369,38,117538.05,0.6781,0.3418,2,17,Mortgage,Central,Not applicable,0
+C01370,22,57563.16,0.7023,0.2585,2,1,Card,West,Not applicable,0
+C01371,21,32840.78,0.3554,0.6529,3,1,Personal Loan,North,Recovered,1
+C01372,58,36913.05,0.3983,0.2936,1,27,Card,Central,Not applicable,0
+C01373,64,34056.65,0.222,0.4522,1,33,Card,Central,Not applicable,0
+C01374,68,51139.81,0.2674,0.3702,2,34,Mortgage,East,Not applicable,0
+C01375,61,39195.57,0.636,0.2945,0,36,Card,East,Not applicable,0
+C01376,69,115153.99,0.1878,0.0872,0,46,Personal Loan,East,Not applicable,0
+C01377,31,17667.39,0.5446,0.2756,0,0,Personal Loan,Central,Not applicable,0
+C01378,64,41316.29,0.2125,0.2671,1,38,Mortgage,Central,Not applicable,0
+C01379,27,55744.41,0.4884,0.2347,1,0,Card,Central,Not applicable,0
+C01380,28,44117.07,0.6547,0.3531,0,0,Personal Loan,West,Not applicable,0
+C01381,42,80697.46,0.7956,0.3879,0,11,Card,Central,Recovered,1
+C01382,45,95725.31,0.7479,0.4349,0,20,Card,North,Not applicable,0
+C01383,45,39167.86,0.7951,0.2475,0,11,Personal Loan,Central,Recovered,1
+C01384,27,37618.52,0.1048,0.2938,2,2,Mortgage,Central,Not applicable,0
+C01385,69,37441.23,0.2328,0.1492,3,39,Mortgage,North,Not applicable,0
+C01386,69,59957.61,0.7241,0.3204,1,44,Personal Loan,West,Not applicable,0
+C01387,64,27653.76,0.2112,0.6176,1,36,Card,East,Not applicable,0
+C01388,70,45273.48,0.5668,0.5008,1,47,Mortgage,West,Not applicable,0
+C01389,66,66923.66,0.1352,0.1781,1,37,Card,Central,Not applicable,0
+C01390,45,34844.86,0.2545,0.2209,0,20,Card,Central,Not applicable,0
+C01391,42,28335.68,0.215,0.4212,0,22,Personal Loan,East,Not applicable,0
+C01392,44,52207.96,0.285,0.3289,1,24,Mortgage,East,Not applicable,0
+C01393,51,35602.35,0.3279,0.4097,1,17,Personal Loan,Central,Not applicable,0
+C01394,37,38810.45,0.2255,0.3315,1,17,Mortgage,Central,Not applicable,0
+C01395,24,56433.61,0.2521,0.1112,2,4,Personal Loan,East,Not applicable,0
+C01396,60,57919.08,0.8353,0.1292,0,26,Mortgage,West,Not applicable,0
+C01397,65,32039.99,0.4866,0.2944,1,38,Personal Loan,West,Not applicable,0
+C01398,52,33502.0,0.4591,0.6606,0,31,Card,Central,Not applicable,0
+C01399,53,56169.17,0.6024,0.6555,0,33,Mortgage,North,Recovered,1
+C01400,27,34357.18,0.2311,0.0769,2,0,Card,West,Not applicable,0
+C01401,68,49443.31,0.7629,0.2924,0,36,Personal Loan,Central,Not applicable,0
+C01402,43,39671.05,0.322,0.4496,0,13,Personal Loan,West,Not applicable,0
+C01403,39,40636.21,0.6466,0.2677,1,11,Personal Loan,North,Not applicable,0
+C01404,60,50579.15,0.4825,0.5936,2,36,Card,Central,Not applicable,0
+C01405,68,47869.4,0.7331,0.1343,1,35,Card,West,Not applicable,0
+C01406,36,66933.55,0.0579,0.3582,1,5,Card,North,Not applicable,0
+C01407,68,62824.9,0.1676,0.1007,0,37,Card,East,Not applicable,0
+C01408,36,56633.25,0.5492,0.3249,1,6,Card,West,Not applicable,0
+C01409,45,21512.94,0.1551,0.139,1,12,Card,East,Not applicable,0
+C01410,70,29443.31,0.3191,0.3468,1,36,Card,North,Not applicable,0
+C01411,30,84951.12,0.3047,0.4596,0,10,Card,West,Not applicable,0
+C01412,25,103353.85,0.2431,0.182,0,0,Personal Loan,North,Not applicable,0
+C01413,37,18568.66,0.1005,0.2214,0,5,Card,East,Not applicable,0
+C01414,54,38869.6,0.5153,0.1669,0,29,Mortgage,West,Not applicable,0
+C01415,44,64021.34,0.4488,0.3055,2,14,Card,North,Not applicable,0
+C01416,32,,0.2341,0.1979,0,3,Card,Central,Not applicable,0
+C01417,46,34545.0,0.3608,0.0582,0,12,Card,West,Recovered,1
+C01418,43,53472.36,0.2879,0.4726,3,11,Card,East,Not applicable,0
+C01419,67,37059.89,0.7422,0.0728,2,41,Personal Loan,East,Recovered,1
+C01420,60,38760.28,0.5954,0.095,0,26,Personal Loan,West,Not applicable,0
+C01421,51,23940.66,0.5743,0.3056,0,28,Mortgage,Central,Not applicable,0
+C01422,29,58472.5,0.1786,0.1211,0,7,Card,East,Not applicable,0
+C01423,31,46560.2,0.7202,0.0523,0,6,Card,East,Recovered,1
+C01424,30,,0.521,0.5993,0,3,Card,Central,Recovered,1
+C01425,69,32686.79,0.5386,0.2565,0,45,Personal Loan,Central,Not applicable,0
+C01426,48,53843.48,0.864,0.7605,1,25,Personal Loan,East,Not applicable,0
+C01427,58,68818.76,0.6451,0.3598,1,27,Personal Loan,West,Not applicable,0
+C01428,66,116803.02,0.4019,0.8816,0,34,Card,East,Not applicable,0
+C01429,42,38950.13,0.8896,0.2882,3,21,Mortgage,Central,Not applicable,0
+C01430,36,93228.36,0.5283,0.2706,0,7,Card,West,Not applicable,0
+C01431,41,27010.65,0.122,0.4023,0,20,Card,North,Not applicable,0
+C01432,27,42014.53,0.4046,0.0763,0,0,Card,Central,Not applicable,0
+C01433,69,80231.21,0.091,0.3737,1,49,Card,West,Not applicable,0
+C01434,52,29717.8,0.5498,0.3982,0,25,Card,East,Not applicable,0
+C01435,46,49616.92,0.7409,0.1996,2,26,Card,Central,Not applicable,0
+C01436,49,48430.66,0.1487,0.4196,1,20,Personal Loan,East,Not applicable,0
+C01437,46,30906.62,0.2638,0.3346,0,15,Personal Loan,North,Not applicable,0
+C01438,43,61903.62,0.2636,0.211,0,14,Card,East,Not applicable,0
+C01439,36,108618.17,0.6549,0.0307,2,13,Card,North,Not applicable,0
+C01440,52,23241.26,0.7169,0.1968,3,21,Card,East,Open,1
+C01441,48,,0.4889,0.5364,0,27,Card,North,Not applicable,0
+C01442,54,50441.99,0.2401,0.4623,0,33,Mortgage,Central,Not applicable,0
+C01443,34,52388.93,0.4338,0.4217,0,3,Mortgage,East,Not applicable,0
+C01444,29,132057.84,0.124,0.4643,0,1,Personal Loan,West,Not applicable,0
+C01445,44,37375.03,0.5178,0.6926,2,10,Mortgage,Central,Not applicable,0
+C01446,47,42136.27,0.7641,0.3852,2,21,Mortgage,Central,Not applicable,0
+C01447,39,30446.3,0.6774,0.2581,2,8,Mortgage,West,Not applicable,0
+C01448,49,69772.05,0.2589,0.4354,0,27,Card,North,Not applicable,0
+C01449,38,47216.8,0.2663,0.733,1,10,Mortgage,Central,Not applicable,0
+C01450,44,45313.52,0.4981,0.3954,0,23,Personal Loan,East,Not applicable,0
+C01451,35,28562.33,0.4339,0.3302,0,11,Card,North,Not applicable,0
+C01452,29,69496.38,0.4105,0.7029,0,0,Card,North,Not applicable,0
+C01453,70,33877.2,0.3784,0.3713,0,42,Mortgage,Central,Not applicable,0
+C01454,34,49601.38,0.644,0.1887,3,11,Card,Central,Recovered,1
+C01455,49,70843.88,0.6847,0.5746,0,17,Card,East,Not applicable,0
+C01456,57,83159.86,0.4058,0.2884,1,34,Personal Loan,North,Not applicable,0
+C01457,45,32378.11,0.7519,0.3526,0,22,Mortgage,West,Not applicable,0
+C01458,61,33105.74,0.4982,0.1639,0,37,Card,Central,Not applicable,0
+C01459,36,69298.65,0.4331,0.2649,1,4,Mortgage,West,Not applicable,0
+C01460,21,64534.35,0.4788,0.5309,1,0,Mortgage,East,Not applicable,0
+C01461,43,44291.47,0.565,0.4092,0,23,Personal Loan,East,Not applicable,0
+C01462,46,121601.34,0.1463,0.1676,4,24,Card,East,Not applicable,0
+C01463,27,39015.79,0.2593,0.2137,0,0,Personal Loan,Central,Not applicable,0
+C01464,29,85908.76,0.3388,0.5371,1,9,Personal Loan,East,Not applicable,0
+C01465,34,38967.65,0.8207,0.3071,0,7,Card,North,Not applicable,0
+C01466,45,36311.83,0.2221,0.2696,1,23,Personal Loan,West,Not applicable,0
+C01467,53,41364.19,0.3577,0.4396,1,31,Personal Loan,West,Not applicable,0
+C01468,39,55734.95,0.8275,0.2142,0,10,Card,East,Not applicable,0
+C01469,25,36886.73,0.0866,0.3294,1,0,Personal Loan,North,Not applicable,0
+C01470,24,58905.33,0.5533,0.1302,0,1,Card,West,Not applicable,0
+C01471,53,54692.57,0.6528,0.2694,2,24,Personal Loan,West,Not applicable,0
+C01472,65,55140.5,0.7399,0.134,2,42,Personal Loan,East,Open,1
+C01473,44,40301.35,0.8798,0.3559,0,13,Card,East,Not applicable,0
+C01474,22,59515.86,0.2927,0.2397,1,0,Card,Central,Not applicable,0
+C01475,66,25201.79,0.0814,0.1024,1,36,Personal Loan,East,Not applicable,0
+C01476,69,,0.774,0.8337,0,39,Personal Loan,East,Open,1
+C01477,52,45160.94,0.8405,0.4827,1,24,Personal Loan,East,Recovered,1
+C01478,39,33148.27,0.8366,0.3714,2,15,Personal Loan,Central,Not applicable,0
+C01479,57,40784.69,0.9235,0.1159,0,27,Card,West,Not applicable,0
+C01480,24,88654.83,0.517,0.0954,2,3,Personal Loan,Central,Not applicable,0
+C01481,58,92948.28,0.54,0.2264,1,33,Card,Central,Not applicable,0
+C01482,53,45309.41,0.4566,0.6178,0,26,Personal Loan,West,Not applicable,0
+C01483,58,41802.38,0.24,0.309,2,37,Mortgage,East,Not applicable,0
+C01484,47,75428.71,0.5732,0.2495,1,16,Personal Loan,Central,Not applicable,0
+C01485,65,67346.88,0.0911,0.3338,1,43,Personal Loan,Central,Not applicable,0
+C01486,30,104019.32,0.8453,0.3003,0,5,Card,North,Not applicable,0
+C01487,45,43612.02,0.2432,0.1402,2,18,Card,East,Not applicable,0
+C01488,45,28059.12,0.6951,0.2887,2,11,Card,East,Not applicable,0
+C01489,40,35838.66,0.3897,0.0298,1,12,Personal Loan,Central,Not applicable,0
+C01490,40,54065.82,0.2895,0.3004,2,19,Mortgage,West,Open,1
+C01491,36,28339.27,0.2776,0.404,1,13,Mortgage,Central,Not applicable,0
+C01492,25,39028.26,0.364,0.2311,1,0,Card,North,Recovered,1
+C01493,34,121236.8,0.8207,0.4209,3,13,Card,East,Recovered,1
+C01494,56,26339.27,0.5246,0.2712,0,36,Card,Central,Not applicable,0
+C01495,37,37049.83,0.5958,0.1102,1,4,Mortgage,North,Not applicable,0
+C01496,63,47484.04,0.4258,0.2335,3,38,Card,Central,Not applicable,0
+C01497,45,28014.2,0.5623,0.2821,2,11,Card,East,Recovered,1
+C01498,54,27981.05,0.3358,0.1336,0,28,Card,North,Not applicable,0
+C01499,68,31461.1,0.577,0.3538,0,37,Card,Central,Not applicable,0
+C01500,44,33390.44,0.6551,0.046,1,20,Card,Central,Not applicable,0
+C01501,40,33304.3,0.4483,0.1343,2,19,Mortgage,North,Not applicable,0
+C01502,44,34892.4,0.1922,0.6537,0,18,Card,North,Not applicable,0
+C01503,54,44258.11,0.2834,0.2367,0,30,Personal Loan,West,Not applicable,0
+C01504,35,50814.3,0.8068,0.5029,0,5,Personal Loan,Central,Not applicable,0
+C01505,67,31172.16,0.1159,0.7759,0,42,Card,North,Not applicable,0
+C01506,51,31738.28,0.0861,0.3459,1,31,Card,East,Not applicable,0
+C01507,23,74656.25,0.579,0.1491,2,0,Card,Central,Not applicable,0
+C01508,21,56286.84,0.2382,0.3224,0,0,Card,West,Not applicable,0
+C01509,24,39304.76,0.5657,0.1796,2,4,Card,North,Not applicable,0
+C01510,67,46483.62,0.1065,0.0798,2,41,Personal Loan,East,Not applicable,0
+C01511,41,99622.52,0.7767,0.2557,0,21,Card,Central,Not applicable,0
+C01512,34,66926.14,0.5846,0.6244,1,10,Card,North,Open,1
+C01513,32,78153.96,0.0365,0.098,1,8,Card,East,Not applicable,0
+C01514,28,47056.8,0.5354,0.1569,0,2,Card,East,Not applicable,0
+C01515,42,106552.94,0.6529,0.0892,1,16,Personal Loan,North,Not applicable,0
+C01516,61,73575.28,0.7986,0.2775,0,29,Mortgage,North,Not applicable,0
+C01517,48,64893.04,0.7191,0.1507,1,28,Mortgage,West,Not applicable,0
+C01518,33,55072.33,0.2877,0.2001,0,13,Mortgage,Central,Not applicable,0
+C01519,66,64040.06,0.5429,0.1623,2,42,Card,Central,Not applicable,0
+C01520,59,,0.4809,0.303,1,31,Card,Central,Not applicable,0
+C01521,58,55475.07,0.4205,0.1265,0,34,Personal Loan,Central,Recovered,1
+C01522,46,,0.8278,0.162,2,18,Mortgage,West,Not applicable,0
+C01523,69,61629.82,0.6847,0.4956,1,39,Card,East,Recovered,1
+C01524,26,22950.16,0.5478,0.0679,2,3,Mortgage,Central,Not applicable,0
+C01525,38,63665.89,0.5672,0.3044,0,8,Mortgage,East,Not applicable,0
+C01526,27,36286.21,0.0705,0.1822,4,0,Card,West,Not applicable,0
+C01527,61,87716.72,0.2724,0.0616,0,32,Card,North,Not applicable,0
+C01528,39,64017.64,0.2143,0.101,0,7,Card,Central,Not applicable,0
+C01529,66,20311.54,0.3794,0.177,1,37,Mortgage,West,Not applicable,0
+C01530,23,74891.81,0.4298,0.3407,1,0,Personal Loan,North,Not applicable,0
+C01531,59,69181.54,0.1877,0.4195,3,30,Card,North,Not applicable,0
+C01532,29,25634.04,0.3555,0.165,1,5,Card,East,Recovered,1
+C01533,40,99739.59,0.5336,0.3179,1,9,Mortgage,North,Not applicable,0
+C01534,41,45280.78,0.5183,0.0427,0,21,Card,North,Not applicable,0
+C01535,46,31599.75,0.6129,0.3958,1,13,Personal Loan,West,Not applicable,0
+C01536,62,15761.24,0.8274,0.4386,1,42,Card,Central,Recovered,1
+C01537,58,52956.07,0.7624,0.4965,1,28,Personal Loan,West,Not applicable,0
+C01538,21,43412.56,0.2947,0.45,4,0,Card,West,Recovered,1
+C01539,52,75244.94,0.5613,0.1024,0,22,Card,West,Not applicable,0
+C01540,37,72870.37,0.5579,0.4984,0,6,Card,Central,Not applicable,0
+C01541,49,44433.56,0.3068,0.215,1,28,Mortgage,North,Not applicable,0
+C01542,49,49969.2,0.6514,0.4112,1,16,Card,North,Open,1
+C01543,68,74095.87,0.7219,0.4845,0,43,Card,North,Not applicable,0
+C01544,59,61431.07,0.2005,0.3835,2,27,Card,West,Not applicable,0
+C01545,64,48420.94,0.606,0.3677,0,38,Mortgage,North,Not applicable,0
+C01546,41,28526.97,0.7093,0.2597,3,19,Mortgage,Central,Open,1
+C01547,52,36157.74,0.552,0.1469,2,23,Card,North,Not applicable,0
+C01548,21,34575.82,0.3546,0.1719,0,0,Mortgage,West,Not applicable,0
+C01549,54,58315.11,0.0434,0.541,1,22,Personal Loan,Central,Not applicable,0
+C01550,59,36819.54,0.3946,0.6432,1,38,Card,East,Not applicable,0
+C01551,52,42227.47,0.4931,0.5048,0,30,Personal Loan,Central,Not applicable,0
+C01552,29,20009.98,0.4572,0.2413,1,9,Mortgage,East,Open,1
+C01553,37,51322.5,0.2572,0.2661,4,11,Personal Loan,North,Not applicable,0
+C01554,24,67403.57,0.483,0.1988,3,0,Personal Loan,East,Not applicable,0
+C01555,54,62786.11,0.5942,0.3107,0,21,Mortgage,West,Not applicable,0
+C01556,35,29732.02,0.5693,0.1927,0,15,Mortgage,East,Not applicable,0
+C01557,48,36362.52,0.8369,0.5318,0,14,Card,East,Recovered,1
+C01558,62,26505.92,0.2269,0.0945,0,38,Card,Central,Not applicable,0
+C01559,65,37823.12,0.6954,0.3237,3,33,Mortgage,North,Not applicable,0
+C01560,37,28459.72,0.4919,0.6859,2,9,Card,East,Not applicable,0
+C01561,22,74503.79,0.0246,0.7422,3,0,Personal Loan,East,Not applicable,0
+C01562,54,34689.75,0.1634,0.1984,0,27,Mortgage,Central,Not applicable,0
+C01563,29,48657.12,0.4431,0.0744,2,0,Card,East,Not applicable,0
+C01564,38,77004.0,0.3565,0.5048,0,18,Mortgage,Central,Not applicable,0
+C01565,56,62489.87,0.8434,0.1663,2,32,Personal Loan,Central,Not applicable,0
+C01566,61,51798.09,0.448,0.0328,2,37,Card,North,Not applicable,0
+C01567,39,51463.07,0.7198,0.3235,1,8,Personal Loan,West,Not applicable,0
+C01568,40,47940.93,0.5399,0.6128,1,18,Card,West,Not applicable,0
+C01569,30,44823.83,0.5699,0.2706,1,5,Mortgage,East,Not applicable,0
+C01570,30,105210.83,0.385,0.4312,2,9,Card,East,Not applicable,0
+C01571,48,111109.23,0.3181,0.2006,1,26,Personal Loan,North,Not applicable,0
+C01572,43,41544.11,0.5365,0.1371,2,22,Card,West,Not applicable,0
+C01573,21,53983.57,0.4376,0.2236,1,0,Personal Loan,Central,Open,1
+C01574,63,33010.29,0.4113,0.3745,2,29,Mortgage,North,Not applicable,0
+C01575,47,70225.77,0.2471,0.6059,2,27,Card,East,Not applicable,0
+C01576,27,93553.78,0.4878,0.5741,4,0,Card,West,Not applicable,0
+C01577,36,15472.61,0.1423,0.7753,0,11,Card,East,Not applicable,0
+C01578,30,34786.0,0.3592,0.3767,1,0,Card,Central,Not applicable,0
+C01579,40,44154.4,0.3746,0.637,1,9,Card,Central,Recovered,1
+C01580,21,55967.44,0.2672,0.1378,2,0,Personal Loan,East,Not applicable,0
+C01581,56,39632.86,0.2474,0.175,3,29,Mortgage,North,Not applicable,0
+C01582,46,33348.6,0.7054,0.1099,1,12,Mortgage,Central,Not applicable,0
+C01583,36,58183.22,0.3859,0.1648,1,10,Personal Loan,West,Not applicable,0
+C01584,36,98438.8,0.7273,0.3925,2,15,Card,North,Open,1
+C01585,36,23224.93,0.9472,0.4728,1,16,Card,North,Open,1
+C01586,24,76493.05,0.3202,0.4299,0,0,Mortgage,East,Not applicable,0
+C01587,41,32808.16,0.5491,0.3562,0,15,Card,East,Not applicable,0
+C01588,70,33631.95,0.2734,0.2735,0,50,Card,North,Not applicable,0
+C01589,43,38150.6,0.1764,0.4645,4,14,Card,North,Not applicable,0
+C01590,58,27961.88,0.7335,0.1093,2,31,Mortgage,West,Not applicable,0
+C01591,51,,0.4953,0.1737,0,17,Mortgage,Central,Not applicable,0
+C01592,24,25538.37,0.6221,0.4557,1,0,Card,West,Recovered,1
+C01593,58,23187.78,0.5272,0.3339,1,24,Personal Loan,West,Not applicable,0
+C01594,42,48425.15,0.5271,0.6907,1,16,Card,East,Not applicable,0
+C01595,32,35787.41,0.1064,0.1737,2,0,Card,North,Not applicable,0
+C01596,64,76943.8,0.161,0.3093,1,34,Mortgage,West,Not applicable,0
+C01597,47,51578.9,0.5569,0.3339,0,22,Card,Central,Not applicable,0
+C01598,61,29109.5,0.7354,0.4254,1,34,Card,East,Not applicable,0
+C01599,27,31638.01,0.6667,0.3999,2,5,Personal Loan,North,Not applicable,0

@@ -1,0 +1,1 @@
+Singapore lender portfolio analytics capstone. Use synthetic data only; retain human review for risk decisions.
