@@ -35,3 +35,10 @@ Destination: `1lPtcGI3nokN6zokEi2CdlBLFGOB_Lvo5`
 - Production write returned HTTP 200.
 - Readback verified all seven learner-facing fields: trainer slides, learner slides, Learner Guide, Lesson Plan, hands-on folder, WA and Case Study.
 - Full before/after payload verification passed: the intended flat and nested assessment links match, Case Study is enabled, the competing practical instrument is disabled, and every non-target field is unchanged.
+
+## GitHub — PASS
+
+- Repository: https://github.com/tertiarycourses/TGS-2019504643-AI-Vibe-Coding-for-Data-Analytics
+- Default branch `master` was updated from the verified v19 state using normal fast-forward pushes.
+- The remote tree contains the v20 PPTX/PDF, current Learner Guide, Lesson Plan, labs, slide map and v20 release reports.
+- The remote tree contains no assessment, answer key, `.env`, reference, build, archive, asset-source or scratch-render files.
