@@ -7,6 +7,7 @@ course_application/
 courseware/reference/
 courseware/build/
 courseware/assets/
+courseware/archive/
 scratch/
 **/.venv/
 **/__pycache__/

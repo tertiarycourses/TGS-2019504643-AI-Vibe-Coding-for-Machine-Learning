@@ -1,5 +1,14 @@
 # Changelog
 
+## v20.0 — 20 August 2026
+
+- Expanded the deck from 116 to 146 slides and strengthened the Day 1 morning foundation with a six-part roadmap, evidence chain, full scikit-learn capability map, estimator API, preprocessing and validation design.
+- Added substantive coverage of classification, regression, unsupervised learning, dimensionality reduction and anomaly detection, including algorithm families, selection criteria, metrics, diagnostics and governance.
+- Added editable residual-pattern, cluster-geometry and high-dimensional-to-2D PCA visuals.
+- Rebuilt all five lab portfolio pages with complete scenario, output and evidence summaries.
+- Removed all layout placeholders at slide creation and added hard build gates for blank slides, placeholder text and unauthored canvases.
+- Regenerated the Learner Guide, Lesson Plan and slide map against the final 146-slide sequence.
+
 ## v19.0 — 20 August 2026
 
 - Reframed the legacy Scikit-Learn course around evidence-led AI vibe coding.

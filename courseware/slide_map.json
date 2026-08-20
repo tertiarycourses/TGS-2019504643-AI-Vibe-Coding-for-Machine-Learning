@@ -1,93 +1,94 @@
 {
   "course": "TGS-2019504643",
-  "version": "v19.0",
+  "version": "v20.0",
   "topics": {
     "1": {
       "title": "AI Vibe Coding and Machine Learning Fundamentals",
-      "start": 22,
-      "end": 38
+      "start": 19,
+      "end": 41
     },
     "2": {
       "title": "Classification and Performance Evaluation",
-      "start": 39,
-      "end": 55
+      "start": 43,
+      "end": 65
     },
     "3": {
       "title": "Regression and Predictive Modelling",
-      "start": 56,
-      "end": 72
+      "start": 66,
+      "end": 90
     },
     "4": {
       "title": "Clustering, Segmentation and Anomaly Detection",
-      "start": 73,
-      "end": 89
+      "start": 92,
+      "end": 114
     },
     "5": {
       "title": "PCA, Validation and Responsible Delivery",
-      "start": 90,
-      "end": 106
+      "start": 115,
+      "end": 136
     }
   },
   "labs": {
     "1": {
       "title": "Prompt-to-Pandas Transaction Audit",
-      "start": 30,
-      "end": 33,
+      "start": 32,
+      "end": 35,
       "topic": 1
     },
     "2": {
       "title": "Financial EDA and Feature Engineering",
-      "start": 34,
-      "end": 37,
+      "start": 37,
+      "end": 40,
       "topic": 1
     },
     "3": {
       "title": "Credit Default Classification Pipeline",
-      "start": 47,
-      "end": 50,
+      "start": 56,
+      "end": 59,
       "topic": 2
     },
     "4": {
       "title": "Fraud Threshold and Cost-Sensitive Review",
-      "start": 51,
-      "end": 54,
+      "start": 61,
+      "end": 64,
       "topic": 2
     },
     "5": {
       "title": "Loan Loss Regression",
-      "start": 64,
-      "end": 67,
+      "start": 81,
+      "end": 84,
       "topic": 3
     },
     "6": {
       "title": "Regression Diagnostics and Regularisation",
-      "start": 68,
-      "end": 71,
+      "start": 86,
+      "end": 89,
       "topic": 3
     },
     "7": {
       "title": "Customer Segmentation with K-Means",
-      "start": 81,
-      "end": 84,
+      "start": 105,
+      "end": 108,
       "topic": 4
     },
     "8": {
       "title": "Credit Card Anomaly Detection",
-      "start": 85,
-      "end": 88,
+      "start": 109,
+      "end": 112,
       "topic": 4
     },
     "9": {
       "title": "PCA for Financial Risk Features",
-      "start": 98,
-      "end": 101,
+      "start": 128,
+      "end": 131,
       "topic": 5
     },
     "10": {
       "title": "Capstone \u2014 Financial Risk Analytics Delivery",
-      "start": 102,
-      "end": 105,
+      "start": 132,
+      "end": 135,
       "topic": 5
     }
-  }
+  },
+  "total_slides": 146
 }

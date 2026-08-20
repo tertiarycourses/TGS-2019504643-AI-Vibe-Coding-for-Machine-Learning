@@ -1,15 +1,15 @@
 # AI Vibe Coding for Data Analytics — Learner Guide
 
 **Course code:** TGS-2019504643
-**Version:** v19.0 · 20 August 2026
+**Version:** v20.0 · 20 August 2026
 
 ## Learning outcomes
 
-- LO1: Understand and apply machine learning concepts through an AI-assisted, test-driven coding workflow.
-- LO2: Understand and apply classification methods and evaluate business trade-offs.
-- LO3: Understand and apply regression methods for financial prediction.
-- LO4: Understand and apply clustering methods for segmentation and anomaly investigation.
-- LO5: Understand and apply PCA methods for dimensionality reduction and model diagnosis.
+- LO1: Build reproducible pandas and scikit-learn workflows through an AI-assisted, test-driven coding process.
+- LO2: Apply classification algorithms and evaluate probabilities, errors, thresholds, calibration, and business trade-offs.
+- LO3: Apply regression algorithms and diagnose baselines, residuals, regularisation, uncertainty, and segment error.
+- LO4: Apply unsupervised learning for clustering, customer segmentation, novelty detection, and anomaly investigation.
+- LO5: Apply PCA and related dimensionality-reduction methods within leakage-safe model-selection and delivery workflows.
 
 ## Environment setup
 
@@ -33,6 +33,60 @@ Prompt contracts · pandas · supervised vs unsupervised learning · validation 
 - **Problem type comes first:** Classification predicts a class, regression predicts a number, clustering groups without labels, and anomaly detection ranks unusual cases.
 - **Evidence beats plausible code:** Successful execution, schema assertions, hold-out metrics, and reconciled totals are stronger than an AI explanation.
 - **Protect sensitive data:** Use synthetic or de-identified records, minimise fields, avoid secrets in prompts, and document assumptions.
+
+### Scikit-learn reference
+
+#### The Scikit-Learn Capability Map
+
+- **Classification:** Predict a category or event probability: default, churn, fraud or approval.
+- **Regression:** Predict a continuous value: expected loss, recovery, spend or demand.
+- **Clustering:** Discover groups without labels and turn them into evidence-led segments.
+- **Dimensionality reduction:** Compress correlated features while retaining useful structure.
+- **Anomaly detection:** Rank unusual cases for investigation without declaring them fraudulent.
+- **Shared workflow:** Prepare → fit → evaluate → tune → inspect → persist → monitor.
+
+#### One Estimator API Across Model Families
+
+1. **Instantiate:** Set parameters
+2. **fit(X, y):** Learn from train
+3. **transform(X):** Change features
+4. **predict(X):** Return outputs
+5. **score / metrics:** Evaluate evidence
+
+**WHY IT MATTERS:** A stable API lets a vibe-coding prompt swap estimators without changing the evidence and validation contract.
+
+#### From a Pandas DataFrame to Model-Ready Features
+
+| Data type | Typical finance fields | Transformer | Control |
+| --- | --- | --- | --- |
+| Numeric | amount · income · tenure | Imputer + StandardScaler | Fit on training rows |
+| Categorical | product · channel · region | Imputer + OneHotEncoder | Handle unknown levels |
+| Date/time | transaction timestamp | Explicit feature function | No future information |
+| Identifier | customer_id · account_id | Exclude or group | Prevent memorisation |
+| Target | default_flag · loss_sgd | Separate y | Define observation window |
+
+**Decision note:** ColumnTransformer applies different preprocessing to each column family; Pipeline keeps those learned transformations with the estimator.
+
+#### Choose a Validation Design Before Training
+
+| Scoring reality | Splitter | Use when | Leakage control |
+| --- | --- | --- | --- |
+| Independent cases | train_test_split | Rows are exchangeable | Split before preprocessing |
+| Rare classes | StratifiedKFold | Preserve event rate | Tune inside each fold |
+| Repeated customers | GroupKFold | Entities recur | One entity per partition |
+| Future periods | TimeSeriesSplit | Deployment follows time | Train only on the past |
+| Final confirmation | Untouched hold-out | One last estimate | Never tune on this set |
+
+**Decision note:** Cross-validation estimates variability; the final hold-out remains untouched until model and threshold choices are complete.
+
+#### Prompt Contract for Scikit-Learn Code
+
+- **Decision:** State who uses the output, at what unit, and what action follows.
+- **Schema:** List target, feature types, identifiers, time fields, missingness and grain.
+- **Pipeline:** Require preprocessing and estimator inside one leakage-safe Pipeline.
+- **Evaluation:** Name baseline, splitter, metrics, threshold or clustering diagnostics.
+- **Evidence:** Require saved predictions, plots, metrics, assertions and a prompt log.
+- **Constraints:** Fix random states, paths, package versions, privacy rules and failure conditions.
 
 ### Lab 1 — Prompt-to-Pandas Transaction Audit
 
@@ -177,6 +231,59 @@ Credit default and fraud risk · pipelines · confusion matrix · thresholds · 
 - **Thresholds encode policy:** A lower threshold catches more risky cases but sends more legitimate cases for review.
 - **Probability needs calibration:** A score of 0.70 should mean roughly seven events in ten among cases scored near 0.70.
 
+### Scikit-learn reference
+
+#### Classification Algorithm Families
+
+| Estimator | Strength | Watch for | Finance use |
+| --- | --- | --- | --- |
+| LogisticRegression | Interpretable probability baseline | Linearity and calibration | Default risk |
+| DecisionTreeClassifier | Readable nonlinear rules | High variance | Eligibility triage |
+| RandomForestClassifier | Robust nonlinear ensemble | Larger and less transparent | Fraud ranking |
+| HistGradientBoostingClassifier | Strong tabular performance | Tuning and calibration | Delinquency |
+| SVC / KNN / Naive Bayes | Useful specialised baselines | Scaling or assumptions | Benchmarking |
+
+**Decision note:** Begin with a transparent baseline, then justify added complexity through cross-validated improvement and operational value.
+
+#### Imbalanced Classification Is a Capacity Problem
+
+- **Measure the base rate:** A 1% event rate makes 99% accuracy possible with no useful alerts.
+- **Use stratification:** Preserve event prevalence in train/test and cross-validation folds.
+- **Select metrics:** Use recall, precision, F1, PR-AUC and confusion-matrix counts.
+- **Weight carefully:** class_weight changes the loss; resampling changes the training distribution.
+- **Tune the threshold:** Match the operating point to losses and available review capacity.
+- **Audit groups:** Compare event capture and false-alert rates across meaningful segments.
+
+#### Confusion Matrix to Expected Business Cost
+
+| Outcome | Meaning | Operational effect | Example cost |
+| --- | --- | --- | --- |
+| True positive | Risk correctly flagged | Review or intervention | Review cost |
+| False positive | Safe case flagged | Customer friction | Review + opportunity cost |
+| False negative | Risk missed | Loss not prevented | Exposure × loss severity |
+| True negative | Safe case cleared | Straight-through processing | Low handling cost |
+
+**Decision note:** Choose the threshold that minimises expected cost subject to policy, customer-impact and investigation-capacity constraints.
+
+#### Discrimination, Calibration and Thresholding
+
+1. **Rank:** ROC-AUC · PR-AUC
+2. **Calibrate:** Do probabilities agree?
+3. **Set threshold:** Apply costs/capacity
+4. **Review matrix:** Count each error
+5. **Monitor:** Drift and outcomes
+
+**DO NOT CONFUSE THEM:** A model can rank well but produce poor probabilities; a well-calibrated score still needs an operating threshold.
+
+#### Beyond Binary Classification
+
+- **Multiclass:** Predict one of several exclusive outcomes; inspect per-class recall and support.
+- **Multilabel:** Predict multiple simultaneous tags; choose instance- and label-level metrics.
+- **Probability calibration:** Use calibration curves and out-of-fold calibration where probabilities drive action.
+- **Permutation importance:** Measure performance loss when a feature is shuffled on validation data.
+- **Partial dependence:** Inspect average model response while remembering correlated-feature caveats.
+- **Error slices:** Review misses by time, product, channel and customer segment before approval.
+
 ### Lab 3 — Credit Default Classification Pipeline
 
 **Alignment:** LO2 · A3/A5/A6 · K3/K6 — build a leakage-safe binary classification pipeline
@@ -299,6 +406,54 @@ Expected loss · linear models · residuals · MAE/RMSE/R2 · regularisation
 - **Regularisation controls variance:** Ridge shrinks coefficients; Lasso can set weak coefficients to zero; Elastic Net combines both.
 - **Intervals support decisions:** A point forecast without uncertainty may encourage overconfident lending or provisioning.
 
+### Scikit-learn reference
+
+#### Regression Algorithm Families
+
+| Estimator | Strength | Watch for | Finance use |
+| --- | --- | --- | --- |
+| DummyRegressor | Honest mean/median baseline | No relationships | Minimum benchmark |
+| LinearRegression | Transparent coefficients | Linearity and outliers | Expected loss |
+| Ridge / Lasso / ElasticNet | Regularised linear effects | Scaling and alpha | Risk factors |
+| RandomForestRegressor | Nonlinear interactions | Extrapolation and size | Recovery value |
+| HistGradientBoostingRegressor | Strong tabular learner | Tuning and interpretation | Spend or demand |
+
+**Decision note:** Complexity is justified only when hold-out improvement survives segment, stability and governance checks.
+
+#### Regression Metrics Answer Different Questions
+
+| Metric | Emphasis | Good for | Caution |
+| --- | --- | --- | --- |
+| MAE | Typical absolute miss | Direct SGD interpretation | Treats all misses linearly |
+| RMSE | Large misses | Tail-sensitive decisions | Harder to explain |
+| R² | Explained variation | Relative fit | Can be negative; not SGD |
+| MAPE | Relative error | Comparable percentages | Unstable near zero |
+| Quantile loss | Asymmetric risk | Provisioning ranges | Requires quantile choice |
+
+**Decision note:** Report at least one business-unit metric and compare it with a simple baseline on unseen data.
+
+#### Read Residuals as Diagnostic Evidence
+
+
+#### Regularise and Tune Without Optimism
+
+1. **Pipeline:** Scale + estimator
+2. **Parameter grid:** alpha · depth
+3. **Cross-validate:** Correct splitter
+4. **Select:** Metric + simplicity
+5. **Confirm:** Untouched hold-out
+
+**CONTROL:** All preprocessing and tuning must occur inside each training fold; the hold-out is used once after selection.
+
+#### Regression Delivery Requires More Than a Point Forecast
+
+- **Prediction interval:** Communicate a plausible range when the decision needs uncertainty.
+- **Quantile models:** Estimate downside and upside outcomes under asymmetric loss.
+- **Segment error:** Compare MAE and bias across product, geography, value and time.
+- **Extrapolation:** Tree models cannot safely infer beyond observed feature ranges.
+- **Target transform:** Log-like transformations can stabilise skew but require careful inverse interpretation.
+- **Monitoring:** Track input drift, residual drift, service levels and material business impact.
+
 ### Lab 5 — Loan Loss Regression
 
 **Alignment:** LO3 · A1/A2 · K2/K3 — select, train, and evaluate regression models for expected loss
@@ -420,6 +575,58 @@ K-Means · hierarchical clustering · silhouette · IsolationForest · diagnosis
 - **Anomaly detection ranks unusual cases:** IsolationForest isolates rare patterns efficiently; the score is a review priority, not proof of fraud.
 - **Segments require profiling:** Name clusters only after comparing feature means, sizes, value, risk, and plausible actions.
 
+### Scikit-learn reference
+
+#### Unsupervised Learning Algorithm Families
+
+| Method | Best for | Key choice | Main caution |
+| --- | --- | --- | --- |
+| KMeans | Compact numeric groups | Number of clusters | Scale and outliers |
+| AgglomerativeClustering | Nested structures | Linkage and cut | Cost on large data |
+| DBSCAN / HDBSCAN | Irregular groups + noise | Density settings | Varying density |
+| GaussianMixture | Overlapping soft groups | Components/covariance | Distribution assumptions |
+| BIRCH | Large numeric datasets | Threshold/branching | Order and parameter effects |
+
+**Decision note:** No clustering method discovers a uniquely true segmentation; compare stability, usefulness and actionability.
+
+#### Distance, Scale and Cluster Shape
+
+
+#### Validate Clusters Without a Target
+
+| Evidence | Question | Useful signal | Limitation |
+| --- | --- | --- | --- |
+| Inertia | Are points close to centroids? | Elbow across K | Always falls as K grows |
+| Silhouette | Are groups cohesive and separate? | Compare candidate K | Favours compact shapes |
+| Stability | Do groups persist? | Seeds/subsamples | Needs matching logic |
+| Profiles | Are groups meaningfully different? | Feature summaries | Can invite storytelling |
+| Actionability | Can the business act safely? | Pilot outcome | Requires owner and guardrails |
+
+**Decision note:** Use several forms of evidence; a single high silhouette score does not prove a useful customer strategy.
+
+#### Novelty Detection and Outlier Detection Are Different
+
+| Mode | Training data | Scoring purpose | Example |
+| --- | --- | --- | --- |
+| Outlier detection | Training data may contain anomalies | Find unusual training records | Historic transaction review |
+| Novelty detection | Training data represents normal behaviour | Score new unseen records | Live transaction monitoring |
+| Supervised rare-event model | Reliable labelled events exist | Predict known event probability | Confirmed fraud classifier |
+| Human investigation | Context and evidence | Confirm meaning and action | Case-management queue |
+
+**Decision note:** Choose novelty=True only for supported estimators and score new data; never treat an unsupervised flag as a confirmed fraud label.
+
+#### Anomaly Detection Algorithm Families
+
+| Estimator | Idea | Good fit | Watch for |
+| --- | --- | --- | --- |
+| IsolationForest | Rare points isolate quickly | Mixed unusual patterns | contamination is policy |
+| LocalOutlierFactor | Low local density | Local neighbourhood anomalies | Novelty mode differs |
+| OneClassSVM | Boundary around normal data | Clean moderate-sized data | Scaling and tuning |
+| EllipticEnvelope | Robust Gaussian covariance | Roughly elliptical data | Strong distribution assumption |
+| Supervised classifier | Learns confirmed labels | Sufficient reliable outcomes | Label delay and bias |
+
+**Decision note:** Evaluate investigation yield, false-positive burden, segment concentration and drift at the chosen review capacity.
+
 ### Lab 7 — Customer Segmentation with K-Means
 
 **Alignment:** LO4 · A6/A7 · K2/K7 — create, evaluate, and profile customer segments
@@ -534,6 +741,54 @@ Standardisation · explained variance · leakage · cross-validation · model ca
 - **Components need interpretation:** Loadings show which original variables contribute to each component and support defensible business labels.
 - **Validation must match deployment:** Use stratified, grouped, or time-based splits that reflect how future data will arrive.
 - **Delivery includes governance:** Document data lineage, prompt, code version, metrics, limitations, monitoring, and human review.
+
+### Scikit-learn reference
+
+#### Why Use Dimensionality Reduction?
+
+
+#### PCA Mechanics from Features to Components
+
+1. **Scale X:** Comparable units
+2. **Fit PCA:** Learn directions
+3. **Variance:** Rank components
+4. **Transform:** Create scores
+5. **Interpret:** Inspect loadings
+
+**TWO OUTPUTS:** Scores locate each record in component space; loadings show how original features contribute to each direction.
+
+#### Choose the Right Dimensionality-Reduction Method
+
+| Method | Best for | Preserves | Caution |
+| --- | --- | --- | --- |
+| PCA | Dense scaled numeric data | Maximum linear variance | Components may be hard to name |
+| TruncatedSVD | Sparse matrices/text | Linear variance without centring | Scale and interpretation |
+| NMF | Non-negative parts-based data | Additive components | Requires non-negative input |
+| FactorAnalysis | Latent factors + noise | Shared covariance | Distribution assumptions |
+| t-SNE | Exploratory visualisation | Local neighbourhoods | Not a production feature map |
+
+**Decision note:** Feature selection retains original variables; feature extraction creates new dimensions. Choose based on the downstream decision.
+
+#### Dimensionality Reduction Belongs Inside Validation
+
+| Stage | Correct action | Evidence | Failure avoided |
+| --- | --- | --- | --- |
+| Split | Choose stratified/group/time logic | Partition audit | Deployment mismatch |
+| Pipeline | Scale → PCA → estimator | Pipeline diagram | Preprocessing leakage |
+| Tune | Search components with model settings | CV results | Cherry-picked dimension |
+| Confirm | Evaluate untouched hold-out | Final metrics | Optimistic estimate |
+| Inspect | Review loadings and segment error | Model card | Uninterpretable harm |
+
+**Decision note:** PCA is an estimator: fit it only on training folds, then apply the learned transformation to validation and future records.
+
+#### Responsible Model Delivery and Persistence
+
+- **Persist the whole Pipeline:** Save preprocessing and estimator together with compatible package versions.
+- **Treat model files as code:** Only load trusted pickle/joblib artefacts; prefer safer formats where feasible.
+- **Record lineage:** Retain schema, data window, prompt, code commit, seed and dependency versions.
+- **Write a model card:** State intended use, metrics, limitations, exclusions and human-review boundary.
+- **Monitor:** Track input drift, output drift, realised outcomes, latency and review capacity.
+- **Retire safely:** Define owner, approval, rollback, replacement and evidence-retention controls.
 
 ### Lab 9 — PCA for Financial Risk Features
 
@@ -659,11 +914,17 @@ All pytest checks pass; manifest verification passes; outputs reconcile to sourc
 
 - **Prompt contract:** A natural-language specification with context, schema, outputs, constraints, tests, and evidence requirements.
 - **DataFrame:** pandas' two-dimensional labelled table.
+- **Estimator:** A scikit-learn object that learns from data through fit and may transform, predict, or score.
+- **ColumnTransformer:** A composite transformer that applies different preprocessing pipelines to selected column groups.
 - **Pipeline:** A scikit-learn chain that applies preprocessing and modelling consistently.
 - **Leakage:** Information unavailable at prediction time that improperly enters model training.
 - **Confusion matrix:** Counts of true/false positives and negatives for a classifier.
+- **Calibration:** Agreement between predicted probabilities and observed event frequencies.
 - **Residual:** Actual value minus predicted value in regression.
 - **Silhouette score:** A measure of cluster cohesion and separation ranging from -1 to 1.
+- **Novelty detection:** Learning a boundary from normal training data so new unseen records can be assessed.
+- **Outlier detection:** Identifying unusual records when the fitted dataset itself may contain outliers.
 - **Anomaly score:** A ranking of how unusual a record appears; not proof of wrongdoing.
+- **Dimensionality reduction:** Representing data with fewer derived dimensions while retaining selected structure.
 - **PCA loading:** The contribution of an original feature to a principal component.
 - **Model card:** A concise record of intended use, data, metrics, limitations, and monitoring.

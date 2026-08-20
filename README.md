@@ -6,12 +6,14 @@ This course teaches learners to use an AI coding assistant as part of a controll
 
 ## Courseware
 
-- [Trainer Slides — v19.0](courseware/AI%20Vibe%20Coding%20for%20Data%20Analytics-v19.0.pptx)
-- [Learner Slides — PDF](courseware/AI%20Vibe%20Coding%20for%20Data%20Analytics-v19.0.pdf)
+- [Trainer Slides — v20.0](courseware/AI%20Vibe%20Coding%20for%20Data%20Analytics-v20.0.pptx)
+- [Learner Slides — PDF](courseware/AI%20Vibe%20Coding%20for%20Data%20Analytics-v20.0.pdf)
 - [Learner Guide](courseware/LG-AI%20Vibe%20Coding%20for%20Data%20Analytics.pdf)
 - [Lesson Plan](courseware/LP-AI%20Vibe%20Coding%20for%20Data%20Analytics.pdf)
 
 The PowerPoint is concept-led and visual. Detailed procedures are in the Learner Guide and individual lab folders.
+
+The v20 deck contains 146 authored slides with no default PowerPoint placeholders. Its scikit-learn coverage includes the common estimator and Pipeline workflow, classification, regression, unsupervised clustering, dimensionality reduction with PCA, anomaly/novelty detection, model selection, diagnostics and responsible delivery.
 
 ## Hands-on labs
 
