@@ -24,3 +24,7 @@ courseware/**/AP-*
 # Challenge answers are trainer-only
 labs/challenge-*/solution/
 .playwright-mcp/
+
+# Local course notes and Drive file-id record: never public
+/CLAUDE.md
+courseware/pushed_links.json
