@@ -1,5 +1,31 @@
 # Hands-On Labs
 
+### Demonstration labs (run and compare)
+
+| Lab | Use case | Topic | Time |
+|---|---|---:|---:|
+| 1A | [Card fraud: compare algorithms and balancing](demo-1a-card-fraud-balancing/) | 1 | 25 min |
+| 1B | [Defect detection: overfitting and regularisation](demo-1b-defect-overfitting/) | 1 | 20 min |
+| 1C | [Resale flat prices: compare regressions](demo-1c-hdb-price-regression/) | 1 | 15 min |
+| 2A | [Customer segmentation: K-Means, elbow, hierarchy, neighbours](demo-2a-customer-segmentation/) | 2 | 25 min |
+| 2B | [Wind turbine: compress 24 sensors with PCA](demo-2b-turbine-pca/) | 2 | 20 min |
+| 3A | [Find strange card transactions](demo-3a-strange-transactions/) | 3 | 25 min |
+| 4A | [Neural network: predict machine failure](demo-4a-machine-failure-neural-net/) | 4 | 30 min |
+| 5A | [Taxi dispatch: Q-learning and Bellman](demo-5a-taxi-dispatch-qlearning/) | 5 | 25 min |
+| 5B | [CartPole: Q-learning against PPO](demo-5b-cartpole-q-vs-ppo/) | 5 | 20 min |
+
+### Challenge labs (write your own prompts)
+
+| Lab | Use case | Topic | Time |
+|---|---|---:|---:|
+| 1D | [Which subscribers are about to leave?](challenge-1d-telco-churn/) | 1 | 30 min |
+| 2C | [Group 800 stores by what they order](challenge-2c-wholesale-stores/) | 2 | 30 min |
+| 3B | [Whose login looks wrong?](challenge-3b-login-anomalies/) | 3 | 25 min |
+| 4B | [Which patients will miss their appointment?](challenge-4b-clinic-no-show/) | 4 | 30 min |
+| 5C | [Teach an agent when to restock](challenge-5c-inventory-restock/) | 5 | 30 min |
+
+### Assessment practice labs
+
 Ten progressive financial data-analytics labs. Each folder is self-contained and includes a detailed guide, prompt contract, starter and solution scripts, deterministic mock data, and automated acceptance tests.
 
 - [Lab 1: Prompt-to-Pandas Transaction Audit](lab-01-prompt-to-pandas-transaction-audit/README.md) — LO1 · A1/A2 · K1/K4 — specify, generate, test, and refine a pandas data-quality workflow

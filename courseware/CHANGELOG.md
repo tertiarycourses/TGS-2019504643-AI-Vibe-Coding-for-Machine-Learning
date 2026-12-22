@@ -1,5 +1,13 @@
 # Changelog
 
+## v21.0 — 23 December 2026
+
+- Restructured into five topics: supervised, unsupervised, anomaly detection, neural networks and reinforcement learning, in the Tertiary house slide design with 30 animated concept visuals.
+- Added nine Streamlit demonstration labs and five write-your-own-prompt challenge labs, each with raw data.
+- Added a topic quiz (with QR code) at the end of each topic.
+- Retitled the deck, Learner Guide and Lesson Plan to the registered title, AI Vibe Coding for Machine Learning.
+- Retained assessment practice Labs 1–10. Assessment instruments unchanged.
+
 ## v20.0 — 20 August 2026
 
 - Expanded the deck from 116 to 146 slides and strengthened the Day 1 morning foundation with a six-part roadmap, evidence chain, full scikit-learn capability map, estimator API, preprocessing and validation design.

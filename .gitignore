@@ -20,3 +20,7 @@ courseware/**/FG_*
 courseware/**/FG-*
 courseware/**/Assessment_Plan_*
 courseware/**/AP-*
+
+# Challenge answers are trainer-only
+labs/challenge-*/solution/
+.playwright-mcp/

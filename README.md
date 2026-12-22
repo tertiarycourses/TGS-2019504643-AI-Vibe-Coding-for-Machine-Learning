@@ -1,20 +1,20 @@
-# AI Vibe Coding for Data Analytics
+# AI Vibe Coding for Machine Learning
 
-Use an AI coding assistant inside a controlled, test-driven Python workflow to build, evaluate and deliver pandas and scikit-learn machine-learning solutions on realistic financial data.
+Use an AI coding assistant inside a controlled, test-driven Python workflow to build, compare and question machine-learning models on realistic business data.
 
 | Course detail | Information |
 |---|---|
 | Course code | `TGS-2019504643` |
 | Registered course title | AI Vibe Coding for Machine Learning |
 | Programme | WSQ |
-| Duration | 2 days, 16 hours (including 2 hours of assessment) |
+| Duration | 2 days, 16 hours (including 2.5 hours of assessment) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-ai-vibe-coding-for-machine-learning-scikit-learn.html) |
 | Funding | Up to 50% SkillsFuture course fee funding, or up to 70% for eligible SME employees and Singapore Citizens aged 40 and above. Eligibility and terms apply. |
-| Courseware | Version 20.0 |
+| Courseware | Version 21.0 |
 
 ## About the course
 
-This course teaches learners to use an AI coding assistant as part of a controlled analytics workflow: specify a prompt contract, generate Python, review it, run it against realistic synthetic financial data, verify the result with tests and metrics, and refine from evidence. The technical stack is Python, pandas and scikit-learn.
+Catch a fraud hiding in 30,000 card payments, watch a circuit-board model memorise its noise, compress 24 turbine sensors into three numbers and teach a taxi to drive with rewards. You run finished Streamlit demos, then solve a new problem with prompts you write yourself. The stack: Python, pandas, NumPy, scikit-learn, Streamlit and Gymnasium.
 
 ## Learning outcomes
 
@@ -26,52 +26,60 @@ This course teaches learners to use an AI coding assistant as part of a controll
 
 ## Topics covered
 
-1. AI Vibe Coding and Machine Learning Fundamentals
-2. Classification and Performance Evaluation
-3. Regression and Predictive Modelling
-4. Clustering, Segmentation and Anomaly Detection
-5. PCA, Validation and Responsible Delivery
+1. Supervised Learning: linear and logistic regression, KNN, trees, SVM, Random Forest, XGBoost, loss, overfitting, L1/L2 and evaluation
+2. Unsupervised Learning: K-Means, the elbow method, hierarchical clustering, neighbours and PCA
+3. Anomaly Detection: z-score, Isolation Forest, Local Outlier Factor and One-Class SVM
+4. Neural Networks: dense layers, back-propagation and overfitting cures
+5. Reinforcement Learning: Bellman equation, Q-learning and PPO in Gymnasium
 
 ## Courseware
 
-- [Trainer Slides — v20.0](courseware/AI%20Vibe%20Coding%20for%20Data%20Analytics-v20.0.pptx)
-- [Learner Slides — PDF](courseware/AI%20Vibe%20Coding%20for%20Data%20Analytics-v20.0.pdf)
-- [Learner Guide](courseware/LG-AI%20Vibe%20Coding%20for%20Data%20Analytics.pdf)
-- [Lesson Plan](courseware/LP-AI%20Vibe%20Coding%20for%20Data%20Analytics.pdf)
-
-The PowerPoint is concept-led and visual. Detailed procedures are in the Learner Guide and individual lab folders.
-
-The v20 deck contains 146 authored slides with no default PowerPoint placeholders. Its scikit-learn coverage includes the common estimator and Pipeline workflow, classification, regression, unsupervised clustering, dimensionality reduction with PCA, anomaly/novelty detection, model selection, diagnostics and responsible delivery.
+- [Trainer Slides — v21.0](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.0.pptx) (animated concept visuals)
+- [Learner Slides — PDF](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.0.pdf)
+- [Learner Guide](courseware/LG-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf)
+- [Lesson Plan](courseware/LP-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf)
 
 ## Hands-on labs
 
-| Lab | Financial analytics use case |
-|---:|---|
-| 1 | [Prompt-to-pandas transaction audit](labs/lab-01-prompt-to-pandas-transaction-audit/) |
-| 2 | [Financial EDA and feature engineering](labs/lab-02-financial-eda-and-feature-engineering/) |
-| 3 | [Credit-default classification Pipeline](labs/lab-03-credit-default-classification-pipeline/) |
-| 4 | [Fraud threshold and cost-sensitive review](labs/lab-04-fraud-threshold-and-cost-sensitive-review/) |
-| 5 | [Loan-loss regression](labs/lab-05-loan-loss-regression/) |
-| 6 | [Regression diagnostics and regularisation](labs/lab-06-regression-diagnostics-and-regularisation/) |
-| 7 | [Customer segmentation with K-Means](labs/lab-07-customer-segmentation-with-k-means/) |
-| 8 | [Credit-card anomaly detection](labs/lab-08-credit-card-anomaly-detection/) |
-| 9 | [PCA for financial risk features](labs/lab-09-pca-for-financial-risk-features/) |
-| 10 | [Governed financial-risk analytics capstone](labs/lab-10-capstone-financial-risk-analytics-delivery/) |
+### Demonstration labs (run and compare)
 
-Each folder contains its own README/PDF, realistic synthetic dataset, `requirements.txt`, starter and solution scripts, evidence template and automated test. Several labs also include a scoring script and saved example outputs.
+| Lab | Use case | Topic | Time |
+|---|---|---:|---:|
+| 1A | [Card fraud: compare algorithms and balancing](labs/demo-1a-card-fraud-balancing/) | 1 | 25 min |
+| 1B | [Defect detection: overfitting and regularisation](labs/demo-1b-defect-overfitting/) | 1 | 20 min |
+| 1C | [Resale flat prices: compare regressions](labs/demo-1c-hdb-price-regression/) | 1 | 15 min |
+| 2A | [Customer segmentation: K-Means, elbow, hierarchy, neighbours](labs/demo-2a-customer-segmentation/) | 2 | 25 min |
+| 2B | [Wind turbine: compress 24 sensors with PCA](labs/demo-2b-turbine-pca/) | 2 | 20 min |
+| 3A | [Find strange card transactions](labs/demo-3a-strange-transactions/) | 3 | 25 min |
+| 4A | [Neural network: predict machine failure](labs/demo-4a-machine-failure-neural-net/) | 4 | 30 min |
+| 5A | [Taxi dispatch: Q-learning and Bellman](labs/demo-5a-taxi-dispatch-qlearning/) | 5 | 25 min |
+| 5B | [CartPole: Q-learning against PPO](labs/demo-5b-cartpole-q-vs-ppo/) | 5 | 20 min |
 
-## Run a lab
+### Challenge labs (write your own prompts)
+
+| Lab | Use case | Topic | Time |
+|---|---|---:|---:|
+| 1D | [Which subscribers are about to leave?](labs/challenge-1d-telco-churn/) | 1 | 30 min |
+| 2C | [Group 800 stores by what they order](labs/challenge-2c-wholesale-stores/) | 2 | 30 min |
+| 3B | [Whose login looks wrong?](labs/challenge-3b-login-anomalies/) | 3 | 25 min |
+| 4B | [Which patients will miss their appointment?](labs/challenge-4b-clinic-no-show/) | 4 | 30 min |
+| 5C | [Teach an agent when to restock](labs/challenge-5c-inventory-restock/) | 5 | 30 min |
+
+### Assessment practice labs
+
+Labs 1–10 (financial analytics, with starter and solution scripts and automated tests) are listed in [labs/README.md](labs/README.md).
+
+## Run a demonstration lab
 
 ```bash
-cd labs/lab-01-prompt-to-pandas-transaction-audit
+cd labs/demo-1a-card-fraud-balancing
 python3 -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate          # Windows: .venv\Scripts\Activate.ps1
 python3 -m pip install -r requirements.txt
-python3 solution.py
-python3 -m pytest -q
+streamlit run app.py
 ```
 
-On Windows PowerShell, activate with `.venv\Scripts\Activate.ps1`.
+For Labs 1–10 run `python3 solution.py` and `python3 -m pytest -q` instead.
 
 ## Data and governance
 
