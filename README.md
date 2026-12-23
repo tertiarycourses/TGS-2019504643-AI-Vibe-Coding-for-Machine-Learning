@@ -36,8 +36,8 @@ Catch a fraud hiding in 30,000 card payments, watch a circuit-board model memori
 
 - [Trainer Slides — v21.1](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.1.pptx) (animated concept visuals)
 - [Learner Slides — PDF](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.1.pdf)
-- [Learner Guide](courseware/LG-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf)
-- [Lesson Plan](courseware/LP-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf)
+- [Learner Guide — PDF](courseware/LG-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf) · [Word](courseware/LG-AI%20Vibe%20Coding%20for%20Machine%20Learning.docx)
+- [Lesson Plan — PDF](courseware/LP-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf) · [Word](courseware/LP-AI%20Vibe%20Coding%20for%20Machine%20Learning.docx)
 
 ## Hands-on labs
 
