@@ -1,5 +1,9 @@
 # Changelog
 
+## v21.2 — 23 December 2026
+
+- Updated the course repository address in the deck and Learner Guide after the repository was renamed to TGS-2019504643-AI-Vibe-Coding-for-Machine-Learning. Content unchanged.
+
 ## v21.1 — 23 December 2026
 
 - Updated the Case Study description in the deck, Learner Guide and Lesson Plan: five questions, one per Learning Outcome, on the challenge lab data.

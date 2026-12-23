@@ -32,5 +32,5 @@ courseware/pushed_links.json
 # Office lock files
 ~$*
 
-# superseded deck, still open in PowerPoint
-/courseware/*-v21.0.pptx
+# local zip of labs/: holds the trainer-only challenge solutions
+/labs.zip
