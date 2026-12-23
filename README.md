@@ -10,7 +10,7 @@ Use an AI coding assistant inside a controlled, test-driven Python workflow to b
 | Duration | 2 days, 16 hours (including 2.5 hours of assessment) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-ai-vibe-coding-for-machine-learning-scikit-learn.html) |
 | Funding | Up to 50% SkillsFuture course fee funding, or up to 70% for eligible SME employees and Singapore Citizens aged 40 and above. Eligibility and terms apply. |
-| Courseware | Version 21.2 |
+| Courseware | Version 21.3 |
 
 ## About the course
 
@@ -34,8 +34,8 @@ Catch a fraud hiding in 30,000 card payments, watch a circuit-board model memori
 
 ## Courseware
 
-- [Trainer Slides — v21.2](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.2.pptx) (animated concept visuals)
-- [Learner Slides — PDF](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.2.pdf)
+- [Trainer Slides — v21.3](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.3.pptx) (animated concept visuals)
+- [Learner Slides — PDF](courseware/AI%20Vibe%20Coding%20for%20Machine%20Learning-v21.3.pdf)
 - [Learner Guide — PDF](courseware/LG-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf) · [Word](courseware/LG-AI%20Vibe%20Coding%20for%20Machine%20Learning.docx)
 - [Lesson Plan — PDF](courseware/LP-AI%20Vibe%20Coding%20for%20Machine%20Learning.pdf) · [Word](courseware/LP-AI%20Vibe%20Coding%20for%20Machine%20Learning.docx)
 

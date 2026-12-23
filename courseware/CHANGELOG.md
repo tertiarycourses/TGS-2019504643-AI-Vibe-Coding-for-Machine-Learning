@@ -1,5 +1,10 @@
 # Changelog
 
+## v21.3 — 23 December 2026
+
+- The slide deck now opens correctly in the iPhone, iPad and Mac file preview: cards, circles and pictures no longer land on the wrong slides. The design and animations in PowerPoint are unchanged.
+- Updated the assessment paper references in the Lesson Plan. Timetable, topics and labs unchanged.
+
 ## v21.2 — 23 December 2026
 
 - Updated the course repository address in the deck and Learner Guide after the repository was renamed to TGS-2019504643-AI-Vibe-Coding-for-Machine-Learning. Content unchanged.
