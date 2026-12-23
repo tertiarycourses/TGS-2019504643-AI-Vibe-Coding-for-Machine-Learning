@@ -1,5 +1,9 @@
 # Changelog
 
+## v21.1 — 23 December 2026
+
+- Updated the Case Study description in the deck, Learner Guide and Lesson Plan: five questions, one per Learning Outcome, on the challenge lab data.
+
 ## v21.0 — 23 December 2026
 
 - Restructured into five topics: supervised, unsupervised, anomaly detection, neural networks and reinforcement learning, in the Tertiary house slide design with 30 animated concept visuals.

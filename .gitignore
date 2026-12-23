@@ -28,3 +28,9 @@ labs/challenge-*/solution/
 # Local course notes and Drive file-id record: never public
 /CLAUDE.md
 courseware/pushed_links.json
+
+# Office lock files
+~$*
+
+# superseded deck, still open in PowerPoint
+/courseware/*-v21.0.pptx
